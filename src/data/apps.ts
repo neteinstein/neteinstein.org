@@ -370,7 +370,7 @@ const pensatempoApp: AppListing = {
   ],
   image: pensatempo,
   imageAlt:
-    'Pensatempo banner: the app icon, a clock inside a thought bubble, next to the title and the tagline "Quiz board game, 2–10 players"',
+    'Pensatempo banner: the app icon, a white die with coloured dots, next to the title and the tagline "Quiz board game, 2–10 players"',
   icon: pensatempoIcon,
   links: [
     { store: 'web', href: 'https://pensatempo.pedrovicente.pt/' },
