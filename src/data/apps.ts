@@ -342,7 +342,7 @@ const mathClashApp: AppListing = {
   imageAlt:
     'MathClash banner: the app icon, a blue and red square split by a diagonal with a plus and a times sign, next to the title and the tagline "Two players, one screen"',
   icon: mathClashIcon,
-  links: [{ store: 'web', href: 'https://neteinstein.github.io/MathClash/' }],
+  links: [{ store: 'web', href: 'https://mathclash.pedrovicente.pt/' }],
   // A launch video made with /brag (latent-spaces/brag) from real gameplay.
   videoFile: [{ src: mathClashDemoMp4, type: 'video/mp4' }],
 };
@@ -357,7 +357,7 @@ const memoryClashApp: AppListing = {
   imageAlt:
     'Memory Clash banner: the app icon next to the title and the tagline "Two players, one board"',
   icon: memoryClashIcon,
-  links: [{ store: 'web', href: 'https://neteinstein.github.io/MemoryClash/' }],
+  links: [{ store: 'web', href: 'https://memoryclash.pedrovicente.pt/' }],
   // A launch video made with /brag (latent-spaces/brag) from real gameplay.
   videoFile: [{ src: memoryClashDemoMp4, type: 'video/mp4' }],
 };
@@ -373,7 +373,7 @@ const multiquestApp: AppListing = {
     'MultiQuest banner: a die over a row of board squares and a question mark, next to the title and the tagline "Quiz board game, 2–6 players"',
   icon: multiquestIcon,
   links: [
-    { store: 'web', href: 'https://neteinstein.github.io/MultiQuest/' },
+    { store: 'web', href: 'https://multiquest.pedrovicente.pt/' },
     { store: 'github', href: 'https://github.com/neteinstein/MultiQuest' },
   ],
 };

@@ -135,7 +135,7 @@ export const recent: Recent[] = [
     image: multiquest,
     imageAlt:
       'MultiQuest banner: a die over a row of board squares and a question mark, next to the title and the tagline "Quiz board game, 2–6 players"',
-    links: [{ store: 'web', href: 'https://neteinstein.github.io/MultiQuest/' }],
+    links: [{ store: 'web', href: 'https://multiquest.pedrovicente.pt/' }],
   },
   {
     kind: 'New app',
