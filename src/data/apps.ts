@@ -329,7 +329,13 @@ const gameboxApp: AppListing = {
     'GameBox banner: a gift-box app icon with a balloon and a play button, the title, the tagline "Game night, sorted.", the chips In person and Digital, and two phones showing the home screen and the digital games',
   icon: gameboxIcon,
   platform: 'Android, iOS, Web',
-  links: [{ store: 'web', href: 'https://gamebox.pedrovicente.pt/' }],
+  links: [
+    {
+      store: 'google-play',
+      href: 'https://play.google.com/store/apps/details?id=org.neteinstein.gamebox',
+    },
+    { store: 'web', href: 'https://gamebox.pedrovicente.pt/' },
+  ],
 };
 
 const mathClashApp: AppListing = {
