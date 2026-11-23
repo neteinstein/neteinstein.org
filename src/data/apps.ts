@@ -39,6 +39,8 @@ import mathClash from '../assets/my-apps/math-clash-feature.webp';
 import mathClashIcon from '../assets/my-apps/math-clash-icon.webp';
 import memoryClash from '../assets/my-apps/memory-clash-feature.webp';
 import memoryClashIcon from '../assets/my-apps/memory-clash-icon.webp';
+import gamebox from '../assets/my-apps/gamebox-feature.webp';
+import gameboxIcon from '../assets/my-apps/gamebox-icon.webp';
 import multiquest from '../assets/my-apps/multiquest-feature.webp';
 import multiquestIcon from '../assets/my-apps/multiquest-icon.webp';
 import halloweenMinder from '../assets/my-apps/halloween-minder-feature.webp';
@@ -312,6 +314,25 @@ const moralHazardApp: AppListing = {
   icon: moralHazardIcon,
   status: 'Conceptual Phase',
   links: [],
+};
+
+const gameboxApp: AppListing = {
+  id: 'gamebox',
+  title: 'GameBox',
+  description: [
+    'Game night, sorted: every game on this site in one app. ',
+    { label: '365 party games', href: '/games' },
+    ' for the room you are in, to search and filter by place, age, group size or materials, plus the web games below to play together on one screen. Works offline, in English and Portuguese.',
+  ],
+  image: gamebox,
+  imageAlt:
+    'GameBox banner: a gift-box app icon with a balloon and a play button, the title, the tagline "Game night, sorted.", the chips In person and Digital, and two phones showing the home screen and the digital games',
+  icon: gameboxIcon,
+  platform: 'Android, iOS, Web',
+  links: [
+    { store: 'web', href: 'https://neteinstein.github.io/GameBox/' },
+    { store: 'github', href: 'https://github.com/neteinstein/GameBox' },
+  ],
 };
 
 const mathClashApp: AppListing = {
@@ -609,8 +630,14 @@ export const appPlatforms: AppPlatform[] = [
   },
 ];
 
-/** The sections of /my-games, which has no tabs: educational, festivity, then concept games. */
+/** The sections of /my-games, which has no tabs: the all-in-one app (featured), educational, festivity, then concept games. */
 export const gameGroups: AppGroup[] = [
+  {
+    id: 'all-in-one',
+    title: 'All-in-One',
+    category: 'GameApplication',
+    apps: [gameboxApp],
+  },
   {
     id: 'educational-games',
     title: 'Educational Games',

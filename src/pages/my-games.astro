@@ -78,9 +78,18 @@ const schema = [
   {gameGroups.map((group, groupIndex) => (
     <Section id={group.id} title={group.title}>
       <div class="grid gap-6 md:grid-cols-2 lg:gap-8" data-reveal-stagger>
-        {group.apps.map((app, index) => (
-          <AppCard app={app} index={offsets[groupIndex]! + index} />
-        ))}
+        {group.apps.map((app, index) => {
+          // The first game (GameBox, which holds all the others) gets the wide card, as LoopGain Teams does on /my-apps.
+          const featured = groupIndex === 0 && index === 0;
+          return (
+            <AppCard
+              app={app}
+              index={offsets[groupIndex]! + index}
+              featured={featured}
+              class:list={[featured && 'md:col-span-2']}
+            />
+          );
+        })}
       </div>
     </Section>
   ))}

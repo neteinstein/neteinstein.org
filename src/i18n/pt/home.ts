@@ -36,9 +36,8 @@ export const home: Catalog = {
   'A quiz board game for 2 to 6 players on one device: roll the die, get the question right and reach square 75 first.':
     'Um jogo de tabuleiro de perguntas para 2 a 6 jogadores no mesmo dispositivo: lança o dado, acerta na pergunta e chega primeiro à casa 75.',
   Talk: 'Palestra',
-  'Watch face': 'Mostrador de relógio',
-  'A battery-friendly Wear OS watch face: health bars around the bezel, the weather and your next meetings in the middle.':
-    'Um mostrador para Wear OS que poupa bateria: barras de saúde à volta do aro, e o tempo e as tuas próximas reuniões ao centro.',
+  'Game night, sorted: 365 party games for the room and web games to play together on one screen, in one app.':
+    'A noite de jogos resolvida: 365 jogos de grupo para a sala e jogos web para jogarem juntos num só ecrã, numa só app.',
   "Your phone's watchdog: finds the apps draining your battery or showing pop-up ads, in one daily report.":
     'O cão de guarda do teu telemóvel: encontra as apps que gastam a bateria ou mostram anúncios, num relatório diário.',
   "Encrypted DNS from your Mac's menu bar: one click and every app looks up sites over TLS.":
