@@ -12,7 +12,7 @@ import acorda from '../assets/what-i-do/improver/workshop-classroom.webp';
 import minderaJourneyMap from '../assets/what-i-do/tech-engineer/mindera-journey-map.webp';
 import perfsentient from '../assets/my-apps/perfsentient-feature.webp';
 import gamebox from '../assets/my-apps/gamebox-feature.webp';
-import multiquest from '../assets/my-apps/multiquest-feature.webp';
+import pensatempo from '../assets/my-apps/pensatempo-feature.webp';
 import privateDnsMacos from '../assets/my-apps/private-dns-macos-feature.webp';
 
 export const welcome = {
@@ -123,19 +123,19 @@ export const recent: Recent[] = [
     image: gamebox,
     imageAlt:
       'GameBox banner: a gift-box app icon with a balloon and a play button, the title, the tagline "Game night, sorted.", the chips In person and Digital, and two phones showing the home screen and the digital games',
-    links: [{ store: 'web', href: 'https://neteinstein.github.io/GameBox/' }],
+    links: [{ store: 'web', href: 'https://gamebox.pedrovicente.pt/' }],
   },
   {
     kind: 'New game',
     date: '2026-11',
-    title: 'MultiQuest',
-    href: '/my-games#multiquest',
+    title: 'Pensatempo',
+    href: '/my-games#pensatempo',
     description:
-      'A quiz board game for 2 to 6 players on one device: roll the die, get the question right and reach square 75 first.',
-    image: multiquest,
+      'A quiz board game for 2 to 10 players on one device: roll the die, get the question right and reach square 75 first.',
+    image: pensatempo,
     imageAlt:
-      'MultiQuest banner: a die over a row of board squares and a question mark, next to the title and the tagline "Quiz board game, 2–6 players"',
-    links: [{ store: 'web', href: 'https://neteinstein.github.io/MultiQuest/' }],
+      'Pensatempo banner: a die over a row of board squares and a question mark, next to the title and the tagline "Quiz board game, 2–10 players"',
+    links: [{ store: 'web', href: 'https://pensatempo.pedrovicente.pt/' }],
   },
   {
     kind: 'New app',
