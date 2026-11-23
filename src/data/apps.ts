@@ -376,11 +376,11 @@ const pensatempoApp: AppListing = {
   ],
   image: pensatempo,
   imageAlt:
-    'Pensatempo banner: a die over a row of board squares and a question mark, next to the title and the tagline "Quiz board game, 2–10 players"',
+    'Pensatempo banner: the app icon, a white die with coloured dots, next to the title and the tagline "Quiz board game, 2–10 players"',
   icon: pensatempoIcon,
   links: [
     { store: 'web', href: 'https://pensatempo.pedrovicente.pt/' },
-    { store: 'github', href: 'https://github.com/neteinstein/MultiQuest' },
+    { store: 'github', href: 'https://github.com/neteinstein/Pensatempo' },
   ],
 };
 
