@@ -131,10 +131,10 @@ export const recent: Recent[] = [
     title: 'Pensatempo',
     href: '/my-games#pensatempo',
     description:
-      'A quiz board game for 2 to 6 players on one device: roll the die, get the question right and reach square 75 first.',
+      'A quiz board game for 2 to 10 players on one device: roll the die, get the question right and reach square 75 first.',
     image: pensatempo,
     imageAlt:
-      'Pensatempo banner: a die over a row of board squares and a question mark, next to the title and the tagline "Quiz board game, 2–6 players"',
+      'Pensatempo banner: a die over a row of board squares and a question mark, next to the title and the tagline "Quiz board game, 2–10 players"',
     links: [{ store: 'web', href: 'https://pensatempo.pedrovicente.pt/' }],
   },
   {

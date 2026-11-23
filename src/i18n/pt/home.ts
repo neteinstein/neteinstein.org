@@ -33,8 +33,8 @@ export const home: Catalog = {
     'A minha palestra no Mindera AI Insights Event 2026: o que os nossos erros com IA nos ensinaram sobre construir software.',
   'New app': 'Nova app',
   'New game': 'Novo jogo',
-  'A quiz board game for 2 to 6 players on one device: roll the die, get the question right and reach square 75 first.':
-    'Um jogo de tabuleiro de perguntas para 2 a 6 jogadores no mesmo dispositivo: lança o dado, acerta na pergunta e chega primeiro à casa 75.',
+  'A quiz board game for 2 to 10 players on one device: roll the die, get the question right and reach square 75 first.':
+    'Um jogo de tabuleiro de perguntas para 2 a 10 jogadores no mesmo dispositivo: lança o dado, acerta na pergunta e chega primeiro à casa 75.',
   Talk: 'Palestra',
   'Game night, sorted: 365 party games for the room and web games to play together on one screen, in one app.':
     'A noite de jogos resolvida: 365 jogos de grupo para a sala e jogos web para jogarem juntos num só ecrã, numa só app.',

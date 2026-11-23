@@ -366,11 +366,11 @@ const pensatempoApp: AppListing = {
   id: 'pensatempo',
   title: 'Pensatempo',
   description: [
-    'A quiz board game for 2 to 6 players on one device: roll the die, answer questions on maths, Portuguese history, science, Portuguese and English, and be the first to land exactly on square 75. Each player picks their own difficulty.',
+    'A quiz board game for 2 to 10 players on one device: roll the die, answer questions on maths, Portuguese history, science, Portuguese and English, and be the first to land exactly on square 75. Each player picks their own difficulty.',
   ],
   image: pensatempo,
   imageAlt:
-    'Pensatempo banner: a die over a row of board squares and a question mark, next to the title and the tagline "Quiz board game, 2–6 players"',
+    'Pensatempo banner: a die over a row of board squares and a question mark, next to the title and the tagline "Quiz board game, 2–10 players"',
   icon: pensatempoIcon,
   links: [
     { store: 'web', href: 'https://pensatempo.pedrovicente.pt/' },
