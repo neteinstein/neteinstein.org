@@ -123,7 +123,7 @@ export const recent: Recent[] = [
     image: gamebox,
     imageAlt:
       'GameBox banner: a gift-box app icon with a balloon and a play button, the title, the tagline "Game night, sorted.", the chips In person and Digital, and two phones showing the home screen and the digital games',
-    links: [{ store: 'web', href: 'https://neteinstein.github.io/GameBox/' }],
+    links: [{ store: 'web', href: 'https://gamebox.pedrovicente.pt/' }],
   },
   {
     kind: 'New game',

@@ -330,7 +330,7 @@ const gameboxApp: AppListing = {
   icon: gameboxIcon,
   platform: 'Android, iOS, Web',
   links: [
-    { store: 'web', href: 'https://neteinstein.github.io/GameBox/' },
+    { store: 'web', href: 'https://gamebox.pedrovicente.pt/' },
     { store: 'github', href: 'https://github.com/neteinstein/GameBox' },
   ],
 };
