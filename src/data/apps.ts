@@ -41,8 +41,8 @@ import memoryClash from '../assets/my-apps/memory-clash-feature.webp';
 import memoryClashIcon from '../assets/my-apps/memory-clash-icon.webp';
 import gamebox from '../assets/my-apps/gamebox-feature.webp';
 import gameboxIcon from '../assets/my-apps/gamebox-icon.webp';
-import multiquest from '../assets/my-apps/multiquest-feature.webp';
-import multiquestIcon from '../assets/my-apps/multiquest-icon.webp';
+import pensatempo from '../assets/my-apps/pensatempo-feature.webp';
+import pensatempoIcon from '../assets/my-apps/pensatempo-icon.webp';
 import halloweenMinder from '../assets/my-apps/halloween-minder-feature.webp';
 import halloweenMinderIcon from '../assets/my-apps/halloween-minder-icon.webp';
 import podcastShorts from '../assets/my-apps/podcast-shorts-feature.webp';
@@ -362,18 +362,18 @@ const memoryClashApp: AppListing = {
   videoFile: [{ src: memoryClashDemoMp4, type: 'video/mp4' }],
 };
 
-const multiquestApp: AppListing = {
-  id: 'multiquest',
-  title: 'MultiQuest',
+const pensatempoApp: AppListing = {
+  id: 'pensatempo',
+  title: 'Pensatempo',
   description: [
     'A quiz board game for 2 to 6 players on one device: roll the die, answer questions on maths, Portuguese history, science, Portuguese and English, and be the first to land exactly on square 75. Each player picks their own difficulty.',
   ],
-  image: multiquest,
+  image: pensatempo,
   imageAlt:
-    'MultiQuest banner: a die over a row of board squares and a question mark, next to the title and the tagline "Quiz board game, 2–6 players"',
-  icon: multiquestIcon,
+    'Pensatempo banner: a die over a row of board squares and a question mark, next to the title and the tagline "Quiz board game, 2–6 players"',
+  icon: pensatempoIcon,
   links: [
-    { store: 'web', href: 'https://multiquest.pedrovicente.pt/' },
+    { store: 'web', href: 'https://pensatempo.pedrovicente.pt/' },
     { store: 'github', href: 'https://github.com/neteinstein/MultiQuest' },
   ],
 };
@@ -639,7 +639,7 @@ export const gameGroups: AppGroup[] = [
     id: 'educational-games',
     title: 'Educational Games',
     category: 'GameApplication',
-    apps: [mathClashApp, memoryClashApp, multiquestApp],
+    apps: [mathClashApp, memoryClashApp, pensatempoApp],
   },
   {
     id: 'festivity-games',
