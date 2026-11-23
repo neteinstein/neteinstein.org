@@ -10,8 +10,8 @@ import kid2 from '../assets/home/kids/kid-2.svg';
 import kid3 from '../assets/home/kids/kid-3.svg';
 import acorda from '../assets/what-i-do/improver/workshop-classroom.webp';
 import minderaJourneyMap from '../assets/what-i-do/tech-engineer/mindera-journey-map.webp';
-import dashface from '../assets/my-apps/dashface-feature.webp';
 import perfsentient from '../assets/my-apps/perfsentient-feature.webp';
+import gamebox from '../assets/my-apps/gamebox-feature.webp';
 import multiquest from '../assets/my-apps/multiquest-feature.webp';
 import privateDnsMacos from '../assets/my-apps/private-dns-macos-feature.webp';
 
@@ -114,6 +114,18 @@ export const glimpses: Glimpse[] = [
  */
 export const recent: Recent[] = [
   {
+    kind: 'New app',
+    date: '2026-11',
+    title: 'GameBox',
+    href: '/my-games#gamebox',
+    description:
+      'Game night, sorted: 365 party games for the room and web games to play together on one screen, in one app.',
+    image: gamebox,
+    imageAlt:
+      'GameBox banner: a gift-box app icon with a balloon and a play button, the title, the tagline "Game night, sorted.", the chips In person and Digital, and two phones showing the home screen and the digital games',
+    links: [{ store: 'web', href: 'https://neteinstein.github.io/GameBox/' }],
+  },
+  {
     kind: 'New game',
     date: '2026-11',
     title: 'MultiQuest',
@@ -158,23 +170,6 @@ export const recent: Recent[] = [
         href: 'https://play.google.com/store/apps/details?id=org.neteinstein.perfsentient',
       },
       { store: 'apk', href: 'https://github.com/neteinstein/Perfsentient/releases/latest' },
-    ],
-  },
-  {
-    kind: 'Watch face',
-    date: '2026-11',
-    title: 'Dashface',
-    href: '/my-apps#dashface',
-    description:
-      'A battery-friendly Wear OS watch face: health bars around the bezel, the weather and your next meetings in the middle.',
-    image: dashface,
-    imageAlt:
-      'Dashface banner: the tagline "Your day at a glance, on your wrist." next to a round watch face showing the weather for morning, afternoon and night, the time 10:08, the next two meetings, a skin temperature bar and, around the bezel, battery bars, a trail of footprints for steps, weather icons for stress and a heartbeat line for heart rate',
-    links: [
-      {
-        store: 'google-play',
-        href: 'https://play.google.com/store/apps/details?id=org.neteinstein.dashface',
-      },
     ],
   },
 ];

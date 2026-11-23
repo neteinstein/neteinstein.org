@@ -71,6 +71,14 @@ export const apps: Catalog = {
     'Jogos de humor negro sobre más escolhas: escolhe o mal menor, troca fatias da tua alma com o diabo ou escreve já o teu próprio epitáfio.',
   'Moral Hazard banner: a halo over a pair of devil horns, the tagline "Dark-humour games about poor choices." and cards for The Lesser Evil, Deal With the Devil and Epitaph Engraver':
     'Banner do Moral Hazard: uma auréola sobre um par de cornos de diabo, o slogan "Dark-humour games about poor choices." e cartas de The Lesser Evil, Deal With the Devil e Epitaph Engraver',
+  'All-in-One': 'Tudo numa só app',
+  'Game night, sorted: every game on this site in one app. ':
+    'A noite de jogos resolvida: todos os jogos deste site numa só app. ',
+  '365 party games': '365 jogos de grupo',
+  ' for the room you are in, to search and filter by place, age, group size or materials, plus the web games below to play together on one screen. Works offline, in English and Portuguese.':
+    ' para o espaço onde estás, para pesquisar e filtrar por local, idade, tamanho do grupo ou materiais, e os jogos web abaixo para jogarem juntos num só ecrã. Funciona offline, em português e inglês.',
+  'GameBox banner: a gift-box app icon with a balloon and a play button, the title, the tagline "Game night, sorted.", the chips In person and Digital, and two phones showing the home screen and the digital games':
+    'Banner do GameBox: um ícone de caixa de presente com um balão e um botão de play, o título, o slogan "Game night, sorted.", as etiquetas In person e Digital, e dois telemóveis a mostrar o ecrã inicial e os jogos digitais',
   'Educational Games': 'Jogos educativos',
   'Festivity Games': 'Jogos festivos',
   'In Concept': 'Em conceito',
