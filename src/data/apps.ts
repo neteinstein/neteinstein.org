@@ -380,7 +380,7 @@ const pensatempoApp: AppListing = {
   icon: pensatempoIcon,
   links: [
     { store: 'web', href: 'https://pensatempo.pedrovicente.pt/' },
-    { store: 'github', href: 'https://github.com/neteinstein/MultiQuest' },
+    { store: 'github', href: 'https://github.com/neteinstein/Pensatempo' },
   ],
 };
 
