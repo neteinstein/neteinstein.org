@@ -55,6 +55,7 @@ import invoice2sheetDemoWebm from '../assets/my-apps/invoice2sheet-demo.webm?url
 import privateDnsDemoMp4 from '../assets/my-apps/private-dns-changer-demo.mp4?url';
 import mathClashDemoMp4 from '../assets/my-apps/math-clash-demo.mp4?url';
 import memoryClashDemoMp4 from '../assets/my-apps/memory-clash-demo.mp4?url';
+import pensatempoDemoMp4 from '../assets/my-apps/pensatempo-demo.mp4?url';
 import halloweenMinderDemoMp4 from '../assets/my-apps/halloween-minder-demo.mp4?url';
 import podcastShortsDemoMp4 from '../assets/my-apps/podcast-shorts-demo.mp4?url';
 import calendarHubDemoMp4 from '../assets/my-apps/calendar-hub-demo.mp4?url';
@@ -372,13 +373,15 @@ const pensatempoApp: AppListing = {
   id: 'pensatempo',
   title: 'Pensatempo',
   description: [
-    'A quiz board game for 2 to 10 players on one device: roll the die, answer questions on maths, Portuguese history, science, Portuguese and English, and be the first to land exactly on square 75. Each player picks their own difficulty.',
+    'A quiz board game for 2 to 10 players, on one device or online with a phone each: roll the die, answer questions on maths, Portuguese history, science, Portuguese and English, and be the first to land exactly on square 75. Each player picks their own difficulty.',
   ],
   image: pensatempo,
   imageAlt:
     'Pensatempo banner: the app icon, a white die with coloured dots, next to the title and the tagline "Quiz board game, 2–10 players"',
   icon: pensatempoIcon,
   links: [{ store: 'web', href: 'https://pensatempo.pedrovicente.pt/' }],
+  // A launch video made with /brag (latent-spaces/brag) from real gameplay.
+  videoFile: [{ src: pensatempoDemoMp4, type: 'video/mp4' }],
 };
 
 const halloweenMinderApp: AppListing = {

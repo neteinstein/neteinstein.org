@@ -92,8 +92,8 @@ export const apps: Catalog = {
     'Banner do MathClash: o ícone da app, um quadrado azul e vermelho dividido na diagonal com um sinal de mais e um de vezes, junto ao título e ao slogan "Two players, one screen"',
   'Memory Clash banner: the app icon next to the title and the tagline "Two players, one board"':
     'Banner do Memory Clash: o ícone da app junto ao título e ao slogan "Two players, one board"',
-  'A quiz board game for 2 to 10 players on one device: roll the die, answer questions on maths, Portuguese history, science, Portuguese and English, and be the first to land exactly on square 75. Each player picks their own difficulty.':
-    'Um jogo de tabuleiro de perguntas para 2 a 10 jogadores no mesmo dispositivo: lança o dado, responde a perguntas de matemática, história de Portugal, ciências, português e inglês, e sê o primeiro a chegar exatamente à casa 75. Cada jogador escolhe a sua dificuldade.',
+  'A quiz board game for 2 to 10 players, on one device or online with a phone each: roll the die, answer questions on maths, Portuguese history, science, Portuguese and English, and be the first to land exactly on square 75. Each player picks their own difficulty.':
+    'Um jogo de tabuleiro de perguntas para 2 a 10 jogadores, no mesmo dispositivo ou online, cada um no seu telemóvel: lança o dado, responde a perguntas de matemática, história de Portugal, ciências, português e inglês, e sê o primeiro a chegar exatamente à casa 75. Cada jogador escolhe a sua dificuldade.',
   'Pensatempo banner: the app icon, a white die with coloured dots, next to the title and the tagline "Quiz board game, 2–10 players"':
     'Banner do Pensatempo: o ícone da app, um dado branco com pintas coloridas, junto ao título e ao slogan "Quiz board game, 2–10 players"',
   'Halloween Minder banner: a spooky maze with monsters and the title "Halloween Minder"':
