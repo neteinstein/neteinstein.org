@@ -378,10 +378,7 @@ const pensatempoApp: AppListing = {
   imageAlt:
     'Pensatempo banner: the app icon, a white die with coloured dots, next to the title and the tagline "Quiz board game, 2–10 players"',
   icon: pensatempoIcon,
-  links: [
-    { store: 'web', href: 'https://pensatempo.pedrovicente.pt/' },
-    { store: 'github', href: 'https://github.com/neteinstein/Pensatempo' },
-  ],
+  links: [{ store: 'web', href: 'https://pensatempo.pedrovicente.pt/' }],
 };
 
 const halloweenMinderApp: AppListing = {
