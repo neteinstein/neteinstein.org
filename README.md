@@ -1,7 +1,7 @@
 # neteinstein.org
 
 Personal site of [Pedro Vicente](https://www.pedrovicente.pt) (neteinstein) — a static
-[Astro](https://astro.build) site with a few React islands, deployed to **GitHub Pages** by
+[Astro](https://astro.build) site with a few React islands, deployed to **Cloudflare Pages** by
 GitHub Actions.
 
 It replaces the original Google Sites site (served at both `www.neteinstein.org` and
@@ -158,14 +158,16 @@ calls this out.
 
 ## Deployment
 
-**GitHub Pages**, built and deployed by GitHub Actions. There is no server: Pages serves `dist/`.
+**Cloudflare Pages** (free plan, project `pedrovicente`), built and deployed by GitHub Actions
+with Direct Upload. There is no server: Pages serves `dist/`. `public/_headers` sets the
+long-lived cache on `/_astro/*` and keeps `*.pages.dev` out of search results.
 
 | Workflow         | Trigger                  | Does                                                                                                                                            |
 | ---------------- | ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- |
 | `ci.yml`         | every PR, push to `main` | parallel jobs — static checks, unit tests, build + link checks, base-path build, browser smoke tests — summed up by the required `Validate` job |
 | `lighthouse.yml` | every PR, push to `main` | Lighthouse on sample pages (`lighthouserc.json`); a11y/SEO/perf must pass                                                                       |
 | `links.yml`      | Mondays, manual          | checks external links (`lychee.toml`), keeps a `broken-links` issue                                                                             |
-| `deploy.yml`     | push to `main`, manual   | builds with the Pages base path and deploys to Pages                                                                                            |
+| `deploy.yml`     | push to `main`, manual   | builds, checks internal links and uploads `dist/` to Cloudflare Pages                                                                           |
 | `automerge.yml`  | Dependabot PRs           | enables auto-merge for patch/minor updates once checks pass                                                                                     |
 
 Dependabot (`.github/dependabot.yml`) opens grouped weekly updates for npm and Actions;
@@ -175,25 +177,28 @@ manual). Auto-merge waits on the ruleset's required checks — keep `Validate` r
 
 ### Base path
 
-With the custom domain attached, deploys build without a base path. The machinery stays,
-because the site must keep working if it is ever served from
-`https://neteinstein.github.io/neteinstein.org/` again: the deploy workflow reads the base path
-from `actions/configure-pages` and builds with `BASE_PATH` set. Internal links therefore always
+Deploys build without a base path. The machinery stays, so the site can still be served from a
+sub-path (set `BASE_PATH` at build time). Internal links therefore always
 go through `withBase()` (`src/lib/url.ts`) in components; links in MDX are rewritten
 automatically. CI's `check:base` job fails any link that skips it. Canonical URLs always point
 at `https://www.pedrovicente.pt`.
 
-### Domains (setup done)
+### Domains
 
-The one-time setup is complete: Pages deploys from Actions on `main`, and
-`www.pedrovicente.pt` is the custom domain (HTTPS enforced). For reference, the DNS that makes
-it work:
+DNS for `pedrovicente.pt` is hosted on Cloudflare (nameservers moved from PTServidor; the
+domain stays registered there). The records that matter:
 
-- `www.pedrovicente.pt` → `CNAME` to `neteinstein.github.io`
-- `pedrovicente.pt` → `A` records `185.199.108.153` … `185.199.111.153` (GitHub redirects the
-  apex to `www`)
-- `www.neteinstein.org` / `neteinstein.org` → 301 redirect at the registrar to
-  `https://www.pedrovicente.pt`, path-preserving, since a Pages site has a single custom domain
+- `www.pedrovicente.pt` → custom domain of the Pages project (proxied `CNAME` to
+  `pedrovicente.pages.dev`)
+- `pedrovicente.pt` → proxied placeholder `A 192.0.2.1` plus a Redirect Rule sending the apex to
+  `https://www.pedrovicente.pt`, path and query preserved
+- Zoho Mail: `MX` `mx.zoho.eu` / `mx2.zoho.eu`, the SPF and verification `TXT`s and the
+  `zmail._domainkey` DKIM key — DNS only, never proxied
+- `www.neteinstein.org` / `neteinstein.org` → 301 redirect to `https://www.pedrovicente.pt`,
+  path-preserving
+
+Deploys need two repository secrets: `CLOUDFLARE_API_TOKEN` (an API token scoped to
+**Account → Cloudflare Pages → Edit**) and `CLOUDFLARE_ACCOUNT_ID`.
 
 Branch protection: keep `Validate` (the summary job of `ci.yml`) a required status check on
 `main` under **Settings → Rules → Rulesets** — deploys and Dependabot auto-merge both lean on

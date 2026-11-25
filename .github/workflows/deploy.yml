@@ -5,12 +5,10 @@ on:
     branches: [main]
   workflow_dispatch:
 
-# Least privilege for GitHub Pages: read the repo, publish Pages, and mint the
-# OIDC token deploy-pages uses to prove where the artifact came from.
+# The deploy authenticates to Cloudflare with a scoped API token, so the
+# GitHub token only needs to read the repo.
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 # Never let two production deploys race; queue them instead of cancelling, so
 # the last merge to land is the one that ends up live.
@@ -22,10 +20,13 @@ env:
   ASTRO_TELEMETRY_DISABLED: '1'
 
 jobs:
-  build:
-    name: Build
+  deploy:
+    name: Deploy to Cloudflare Pages
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
+    environment:
+      name: cloudflare-pages
+      url: https://www.pedrovicente.pt
 
     steps:
       - uses: actions/checkout@v7
@@ -35,41 +36,26 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
 
-      # Reports where Pages will serve the site. `base_path` is empty once the
-      # custom domain is attached, and `/<repo>` while the site still lives at
-      # `<owner>.github.io/<repo>/` — the build prefixes every link with it.
-      - name: Configure Pages
-        id: pages
-        uses: actions/configure-pages@v6
-
       - name: Install dependencies
         run: npm ci
 
+      # Served from the domain root, so no BASE_PATH.
       - name: Build
         run: npm run build
-        env:
-          BASE_PATH: ${{ steps.pages.outputs.base_path }}
 
       - name: Check internal links
         run: npm run check:links
-        env:
-          BASE_PATH: ${{ steps.pages.outputs.base_path }}
 
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v5
-        with:
-          path: dist/
-
-  deploy:
-    name: Deploy to GitHub Pages
-    needs: build
-    runs-on: ubuntu-24.04
-    timeout-minutes: 10
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-
-    steps:
+      # Direct Upload to the `pedrovicente` Pages project. The token needs only
+      # Account → Cloudflare Pages → Edit.
       - name: Deploy
-        id: deployment
-        uses: actions/deploy-pages@v5
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: >-
+            pages deploy dist
+            --project-name=pedrovicente
+            --branch=main
+            --commit-hash=${{ github.sha }}
+            --commit-dirty=false

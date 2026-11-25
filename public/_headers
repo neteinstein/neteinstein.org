@@ -1,0 +1,7 @@
+# Cloudflare Pages response headers. Astro fingerprints everything under
+# /_astro/, so those files never change once published.
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
