@@ -42,7 +42,7 @@ export const SITE = {
   tagline: 'Welcome to my little virtual home',
   description:
     'Pedro Vicente (neteinstein) — husband & father, Mobile Services Lead & Improver at Mindera, ' +
-    'podcast host, speaker and creator of the LoopGain feedback game.',
+    'podcast host, speaker and creator of the LoopGain game.',
   author: 'Pedro Vicente',
   /** OpenGraph fallback image. Relative to `public/`. */
   ogImage: '/og-default.jpg',

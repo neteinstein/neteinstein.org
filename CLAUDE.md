@@ -123,7 +123,8 @@ original, except `/friend-apps`, `/my-games`, `/donate` (linked from the footer,
 `/teams/icebreakers` and `/teams/workshops` (new, no original) and `/games`, which replaced `/tools` (now a redirect; its twin
 `tools/index.html` is written at build time so the static server finds it next to
 the `tools/` directory; `/tools/loopgain` redirects to `/my-apps#loopgain`). If a route must move, add
-an entry to `redirects` in `astro.config.mjs` in the same change.
+an entry to `redirects` in `astro.config.mjs` in the same change. Each entry is served as a real
+`301` on Cloudflare Pages via the generated `_redirects`.
 
 ## Content parity
 

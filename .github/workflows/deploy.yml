@@ -59,3 +59,9 @@ jobs:
             --branch=main
             --commit-hash=${{ github.sha }}
             --commit-dirty=false
+
+      # Ask Bing and the other IndexNow engines to recrawl. A failure here
+      # never fails the deploy: the sitemap still gets picked up eventually.
+      - name: Notify IndexNow
+        continue-on-error: true
+        run: npm run indexnow

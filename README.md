@@ -162,6 +162,12 @@ calls this out.
 with Direct Upload. There is no server: Pages serves `dist/`. `public/_headers` sets the
 long-lived cache on `/_astro/*` and keeps `*.pages.dev` out of search results.
 
+Search engines: `redirects` in `astro.config.mjs` become real `301`s through a generated
+`_redirects` (`src/integrations/cloudflare-redirects.ts`), with Astro's meta-refresh pages left
+as a fallback. After each deploy, `npm run indexnow` submits the sitemap's URLs to IndexNow
+(Bing, Yandex, Seznam, Naver); its key is the public `public/<key>.txt`. Google reads the sitemap
+from `robots.txt`; submit `https://www.pedrovicente.pt/sitemap-index.xml` once in Search Console.
+
 | Workflow         | Trigger                  | Does                                                                                                                                            |
 | ---------------- | ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- |
 | `ci.yml`         | every PR, push to `main` | parallel jobs — static checks, unit tests, build + link checks, base-path build, browser smoke tests — summed up by the required `Validate` job |

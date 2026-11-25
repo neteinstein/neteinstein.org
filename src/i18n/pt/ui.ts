@@ -3,8 +3,8 @@ import type { Catalog } from '..';
 /** Header, footer, navigation, the 404 page and the labels components share. */
 export const ui: Catalog = {
   // Site metadata (`src/config/site.ts`, JSON-LD)
-  'Pedro Vicente (neteinstein) — husband & father, Mobile Services Lead & Improver at Mindera, podcast host, speaker and creator of the LoopGain feedback game.':
-    'Pedro Vicente (neteinstein) — marido e pai, Mobile Services Lead & Improver na Mindera, podcaster, orador e criador do jogo de feedback LoopGain.',
+  'Pedro Vicente (neteinstein) — husband & father, Mobile Services Lead & Improver at Mindera, podcast host, speaker and creator of the LoopGain game.':
+    'Pedro Vicente (neteinstein) — marido e pai, Mobile Services Lead & Improver na Mindera, podcaster, orador e criador do jogo LoopGain.',
   'Mobile Services Lead & Improver': 'Mobile Services Lead & Improver',
   'Mobile Lead, Speaker & Improver': 'Mobile Lead, Orador e Improver',
 

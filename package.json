@@ -29,7 +29,8 @@
     "brand": "node scripts/generate-brand-assets.mjs",
     "draw:games": "node scripts/game-art/render.mjs",
     "draw:icebreakers": "node scripts/game-art/render.mjs --set icebreakers",
-    "check:parity": "node scripts/check-parity.mjs"
+    "check:parity": "node scripts/check-parity.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@astrojs/markdown-remark": "7.3.10",
