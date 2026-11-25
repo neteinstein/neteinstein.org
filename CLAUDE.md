@@ -1,7 +1,7 @@
 # Working in this repo
 
-Static Astro 7 site with React 19 islands, deployed to GitHub Pages by GitHub
-Actions. It replaces a Google Sites original, so **preserving URLs is a hard
+Static Astro 7 site with React 19 islands, deployed to Cloudflare Pages by GitHub
+Actions (`deploy.yml`, Direct Upload). It replaces a Google Sites original, so **preserving URLs is a hard
 requirement**.
 
 ## Conventions
@@ -106,7 +106,7 @@ which always wins.
 Every route under `src/pages/` maps to a URL that exists on the Google Sites
 original, except `/friend-apps`, `/my-games`, `/teams/icebreakers` and `/teams/workshops` (new, no
 original) and `/games`, which replaced `/tools` (now a redirect; its twin
-`tools/index.html` is written at build time so GitHub Pages serves it next to
+`tools/index.html` is written at build time so the static server finds it next to
 the `tools/` directory; `/tools/loopgain` redirects to `/my-apps#loopgain`). If a route must move, add
 an entry to `redirects` in `astro.config.mjs` in the same change.
 
