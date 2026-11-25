@@ -2,18 +2,18 @@
  * Home page content, ported from the Google Sites original
  * (https://www.neteinstein.org/ — crawl snapshot in `.crawl/report.json`).
  */
-import type { Glimpse, Role, Useful } from './types';
+import type { Glimpse, Recent, Role } from './types';
 
 import yellowBox from '../assets/home/yellow-box-podcast.webp';
-import portoGuide from '../assets/home/porto-guide.webp';
-import games from '../assets/home/games.webp';
-import myApps from '../assets/home/my-apps.webp';
-import teslaUtils from '../assets/home/tesla-utils.webp';
 import kid1 from '../assets/home/kids/kid-1.svg';
 import kid2 from '../assets/home/kids/kid-2.svg';
 import kid3 from '../assets/home/kids/kid-3.svg';
 import acorda from '../assets/what-i-do/improver/workshop-classroom.webp';
 import minderaJourneyMap from '../assets/what-i-do/tech-engineer/mindera-journey-map.webp';
+import perfsentient from '../assets/my-apps/perfsentient-feature.webp';
+import gamebox from '../assets/my-apps/gamebox-feature.webp';
+import pensatempo from '../assets/my-apps/pensatempo-feature.webp';
+import privateDnsMacos from '../assets/my-apps/private-dns-macos-feature.webp';
 
 export const welcome = {
   title: 'Welcome to my little virtual home',
@@ -108,35 +108,74 @@ export const glimpses: Glimpse[] = [
   },
 ];
 
-export const useful: Useful[] = [
+/**
+ * What's new on the site, newest first. The home page shows the latest four,
+ * so adding one pushes the oldest off — delete it here when that happens.
+ */
+export const recent: Recent[] = [
   {
-    title: 'Porto Guide',
-    href: '/porto/visit-porto',
-    description: 'A quick guide on places to visit, eat and have fun!',
-    image: portoGuide,
-    imageAlt: 'Illustration of the Ribeira do Porto skyline at dusk, with the Dom Luís bridge',
-  },
-  {
-    title: 'My Apps',
-    href: '/my-apps',
-    description: "I've been developing a number of free apps.",
-    image: myApps,
-    imageAlt: 'Illustration of the same app running in a browser window and on a phone',
-  },
-  {
-    title: 'Group Games',
-    href: '/games',
-    description: '365 group games for parties, camps and team building, ready to play and print.',
-    image: games,
-    imageAlt:
-      'Illustration of two people tossing a balloon to each other, framed like a card with a dice, a smiley and a star',
-  },
-  {
-    title: 'Tesla Utils',
-    href: '/tesla',
+    kind: 'New app',
+    date: '2026-11',
+    title: 'GameBox',
+    href: '/my-games#gamebox',
     description:
-      'If you have a Tesla, here you can find a list of utilities: some useful, some just for fun.',
-    image: teslaUtils,
-    imageAlt: 'The Tesla logo as a glossy sticker on a dark card',
+      'Game night, sorted: 365 party games for the room and web games to play together on one screen, in one app.',
+    image: gamebox,
+    imageAlt:
+      'GameBox banner: a gift-box app icon with a balloon and a play button, the title, the tagline "Game night, sorted.", the chips In person and Digital, and two phones showing the home screen and the digital games',
+    links: [
+      {
+        store: 'google-play',
+        href: 'https://play.google.com/store/apps/details?id=org.neteinstein.gamebox',
+      },
+      { store: 'web', href: 'https://gamebox.pedrovicente.pt/' },
+    ],
+  },
+  {
+    kind: 'New game',
+    date: '2026-11',
+    title: 'Pensatempo',
+    href: '/my-games#pensatempo',
+    description:
+      'A quiz board game for 2 to 10 players on one device: roll the die, get the question right and reach square 75 first.',
+    image: pensatempo,
+    imageAlt:
+      'Pensatempo banner: the app icon, a white die with coloured dots, next to the title and the tagline "Quiz board game, 2–10 players"',
+    links: [{ store: 'web', href: 'https://pensatempo.pedrovicente.pt/' }],
+  },
+  {
+    kind: 'New app',
+    date: '2026-11',
+    title: 'Private DNS for macOS',
+    href: '/my-apps#private-dns-macos',
+    description:
+      "Encrypted DNS from your Mac's menu bar: one click and every app looks up sites over TLS.",
+    image: privateDnsMacos,
+    imageAlt:
+      'Private DNS for macOS banner: the title "One click. Encrypted DNS." over a log of DNS lookups now encrypted with Cloudflare, and the menu bar menu showing "Private DNS: Cloudflare" and "Provider is answering"',
+    links: [
+      {
+        store: 'macos',
+        href: 'https://github.com/neteinstein/MacOS-MenuBar-DNS-Changer/blob/main/docs/download.md',
+      },
+    ],
+  },
+  {
+    kind: 'New app',
+    date: '2026-11',
+    title: 'Perfsentient',
+    href: '/my-apps#perfsentient',
+    description:
+      "Your phone's watchdog: finds the apps draining your battery or showing pop-up ads, in one daily report.",
+    image: perfsentient,
+    imageAlt:
+      'Perfsentient banner: a shield with a heartbeat line, the title, the tagline "Find the apps that slow your phone, show ads or drain your battery." and two phones showing today\'s health score and a list of flagged apps',
+    links: [
+      {
+        store: 'google-play',
+        href: 'https://play.google.com/store/apps/details?id=org.neteinstein.perfsentient',
+      },
+      { store: 'apk', href: 'https://github.com/neteinstein/Perfsentient/releases/latest' },
+    ],
   },
 ];

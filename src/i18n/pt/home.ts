@@ -31,20 +31,15 @@ export const home: Catalog = {
   Talks: 'Palestras',
   'My talk at the Mindera AI Insights Event 2026: what our AI mistakes taught us about building software.':
     'A minha palestra no Mindera AI Insights Event 2026: o que os nossos erros com IA nos ensinaram sobre construir software.',
-  'Porto Guide': 'Guia do Porto',
-  'A quick guide on places to visit, eat and have fun!':
-    'Um guia rápido de sítios para visitar, comer e divertir-se!',
-  'Illustration of the Ribeira do Porto skyline at dusk, with the Dom Luís bridge':
-    'Ilustração da Ribeira do Porto ao entardecer, com a Ponte D. Luís',
-  "I've been developing a number of free apps.": 'Tenho desenvolvido várias apps gratuitas.',
-  'Group Games': 'Jogos de Grupo',
-  '365 group games for parties, camps and team building, ready to play and print.':
-    '365 jogos de grupo para festas, campos de férias e team building, prontos a jogar e a imprimir.',
-  'Illustration of two people tossing a balloon to each other, framed like a card with a dice, a smiley and a star':
-    'Ilustração de duas pessoas a passar um balão uma à outra, num cartão com um dado, uma cara sorridente e uma estrela',
-  'Tesla Utils': 'Utilitários Tesla',
-  'If you have a Tesla, here you can find a list of utilities: some useful, some just for fun.':
-    'Se tens um Tesla, aqui encontras uma lista de utilitários: alguns úteis, outros só por diversão.',
-  'The Tesla logo as a glossy sticker on a dark card':
-    'O logótipo da Tesla como autocolante sobre um cartão escuro',
+  'New app': 'Nova app',
+  'New game': 'Novo jogo',
+  'A quiz board game for 2 to 10 players on one device: roll the die, get the question right and reach square 75 first.':
+    'Um jogo de tabuleiro de perguntas para 2 a 10 jogadores no mesmo dispositivo: lança o dado, acerta na pergunta e chega primeiro à casa 75.',
+  Talk: 'Palestra',
+  'Game night, sorted: 365 party games for the room and web games to play together on one screen, in one app.':
+    'A noite de jogos resolvida: 365 jogos de grupo para a sala e jogos web para jogarem juntos num só ecrã, numa só app.',
+  "Your phone's watchdog: finds the apps draining your battery or showing pop-up ads, in one daily report.":
+    'O cão de guarda do teu telemóvel: encontra as apps que gastam a bateria ou mostram anúncios, num relatório diário.',
+  "Encrypted DNS from your Mac's menu bar: one click and every app looks up sites over TLS.":
+    'DNS encriptado na barra de menus do teu Mac: um clique e todas as apps pesquisam os sites sobre TLS.',
 };

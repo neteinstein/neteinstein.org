@@ -39,6 +39,11 @@ export const apps: Catalog = {
   ' Toolbox - For Couples': ' Toolbox - Para Casais',
   'Couple Moments banner: the app icon, the tagline "Swipe your way to deeper conversations", the badges 100% private, 5 languages and 600+ prompts, and two question cards':
     'Banner do Couple Moments: o ícone da app, o slogan "Swipe your way to deeper conversations", os selos 100% private, 5 languages e 600+ prompts, e duas cartas de perguntas',
+  "A little CRM for friendship: remember what your friends love, their kids' birthdays and the last time you saw each other, and get a gentle nudge before it's been too long.":
+    'Um pequeno CRM para a amizade: lembra-te do que os teus amigos adoram, dos aniversários dos filhos deles e da última vez que estiveram juntos, e recebe um lembrete simpático antes que passe demasiado tempo.',
+  "Good Company banner: five phones showing the home screen, a friend's page, the I'm with… check-in, the Coming up agenda in dark mode and AI ideas":
+    'Banner do Good Company: cinco telemóveis a mostrar o ecrã inicial, a página de um amigo, o registo "I’m with…", a agenda "Coming up" em modo escuro e ideias geradas por IA',
+  'Alpha Testing': 'Em testes alfa',
   'Ever wanted to automatically forward your package delivery texts to your partner? Or anything else? Here you have it.':
     'Alguma vez quiseste reencaminhar automaticamente as SMS das entregas de encomendas para a tua cara-metade? Ou qualquer outra coisa? Aqui tens.',
   'SMS Toolbox banner: a speech-bubble app icon, the tagline "Back up & restore your texts with your own Gmail. Plus forwarding rules and scheduled SMS." and two phones showing the redirect rules and the Backup to Gmail screen':
@@ -66,6 +71,14 @@ export const apps: Catalog = {
     'Jogos de humor negro sobre más escolhas: escolhe o mal menor, troca fatias da tua alma com o diabo ou escreve já o teu próprio epitáfio.',
   'Moral Hazard banner: a halo over a pair of devil horns, the tagline "Dark-humour games about poor choices." and cards for The Lesser Evil, Deal With the Devil and Epitaph Engraver':
     'Banner do Moral Hazard: uma auréola sobre um par de cornos de diabo, o slogan "Dark-humour games about poor choices." e cartas de The Lesser Evil, Deal With the Devil e Epitaph Engraver',
+  'All-in-One': 'Tudo numa só app',
+  'Game night, sorted: every game on this site in one app. ':
+    'A noite de jogos resolvida: todos os jogos deste site numa só app. ',
+  '365 party games': '365 jogos de grupo',
+  ' for the room you are in, to search and filter by place, age, group size or materials, plus the web games below to play together on one screen. Works offline, in English and Portuguese.':
+    ' para o espaço onde estás, para pesquisar e filtrar por local, idade, tamanho do grupo ou materiais, e os jogos web abaixo para jogarem juntos num só ecrã. Funciona offline, em português e inglês.',
+  'GameBox banner: a gift-box app icon with a balloon and a play button, the title, the tagline "Game night, sorted.", the chips In person and Digital, and two phones showing the home screen and the digital games':
+    'Banner do GameBox: um ícone de caixa de presente com um balão e um botão de play, o título, o slogan "Game night, sorted.", as etiquetas In person e Digital, e dois telemóveis a mostrar o ecrã inicial e os jogos digitais',
   'Educational Games': 'Jogos educativos',
   'Festivity Games': 'Jogos festivos',
   'In Concept': 'Em conceito',
@@ -79,17 +92,35 @@ export const apps: Catalog = {
     'Banner do MathClash: o ícone da app, um quadrado azul e vermelho dividido na diagonal com um sinal de mais e um de vezes, junto ao título e ao slogan "Two players, one screen"',
   'Memory Clash banner: the app icon next to the title and the tagline "Two players, one board"':
     'Banner do Memory Clash: o ícone da app junto ao título e ao slogan "Two players, one board"',
+  'A quiz board game for 2 to 10 players, on one device or online with a phone each: roll the die, answer questions on maths, Portuguese history, science, Portuguese and English, and be the first to land exactly on square 75. Each player picks their own difficulty.':
+    'Um jogo de tabuleiro de perguntas para 2 a 10 jogadores, no mesmo dispositivo ou online, cada um no seu telemóvel: lança o dado, responde a perguntas de matemática, história de Portugal, ciências, português e inglês, e sê o primeiro a chegar exatamente à casa 75. Cada jogador escolhe a sua dificuldade.',
+  'Pensatempo banner: the app icon, a white die with coloured dots, next to the title and the tagline "Quiz board game, 2–10 players"':
+    'Banner do Pensatempo: o ícone da app, um dado branco com pintas coloridas, junto ao título e ao slogan "Quiz board game, 2–10 players"',
   'Halloween Minder banner: a spooky maze with monsters and the title "Halloween Minder"':
     'Banner do Halloween Minder: um labirinto assustador com monstros e o título "Halloween Minder"',
   'Conceptual Phase': 'Em fase concetual',
   'LoopGain Toolbox Apps': 'Apps da LoopGain Toolbox',
   'View it on GitHub': 'Ver no GitHub',
+  'Available in the Chrome Web Store': 'Disponível na Chrome Web Store',
+  'Install on macOS': 'Instalar no macOS',
+  'Install the APK': 'Instalar o APK',
+  'Get the add-on for Firefox': 'Obter o extra para Firefox',
   'Work Tools': 'Ferramentas de trabalho',
   Finance: 'Finanças',
   'Link to this app': 'Ligação para esta app',
   'Podcast Tools': 'Ferramentas de podcast',
   'My Mobile Apps': 'As minhas apps móveis',
+  'My Watch Apps': 'As minhas apps para relógio',
   'My macOS Apps': 'As minhas apps para macOS',
+  'Watch Faces': 'Mostradores de relógio',
+  'Your day at a glance, on your wrist: a battery-friendly Wear OS watch face with battery, steps, stress and heart rate around the bezel, and the weather, your next meetings and your skin temperature in the middle. No internet access, no analytics.':
+    'O teu dia num relance, no pulso: um mostrador para Wear OS que poupa bateria, com a bateria, os passos, o stress e o ritmo cardíaco à volta do aro, e o tempo, as tuas próximas reuniões e a temperatura da pele ao centro. Sem acesso à internet, sem analytics.',
+  "Your phone's watchdog: it finds the apps that drain your battery, show pop-up ads or hide their icon, and gives you one plain report a day with a health score and the evidence. Everything is worked out on the device and the app has no internet permission.":
+    'O cão de guarda do teu telemóvel: encontra as apps que gastam a bateria, mostram anúncios ou escondem o ícone, e dá-te um relatório simples por dia com uma pontuação de saúde e as provas. Tudo é calculado no dispositivo e a app não tem permissão de internet.',
+  'Perfsentient banner: a shield with a heartbeat line, the title, the tagline "Find the apps that slow your phone, show ads or drain your battery." and two phones showing today\'s health score and a list of flagged apps':
+    'Banner do Perfsentient: um escudo com uma linha de batimentos, o título, o slogan "Find the apps that slow your phone, show ads or drain your battery." e dois telemóveis com a pontuação de saúde de hoje e uma lista de apps sinalizadas',
+  'Dashface banner: the tagline "Your day at a glance, on your wrist." next to a round watch face showing the weather for morning, afternoon and night, the time 10:08, the next two meetings, a skin temperature bar and, around the bezel, battery bars, a trail of footprints for steps, weather icons for stress and a heartbeat line for heart rate':
+    'Banner do Dashface: o slogan "Your day at a glance, on your wrist." ao lado de um mostrador redondo com o tempo para a manhã, a tarde e a noite, a hora 10:08, as duas próximas reuniões, uma barra de temperatura da pele e, à volta do aro, barras de bateria, um rasto de pegadas para os passos, ícones de meteorologia para o stress e uma linha de batimentos para o ritmo cardíaco',
   'My AI Apps': 'As minhas apps de IA',
   'One command turns a full podcast episode into ready-to-post vertical shorts: Claude picks the moments that stand on their own, the crop follows whoever is talking and the captions light up word by word. Built at ':
     'Um só comando transforma um episódio inteiro de podcast em shorts verticais prontos a publicar: o Claude escolhe os momentos que se aguentam sozinhos, o enquadramento segue quem está a falar e as legendas acendem palavra a palavra. Feito na ',
@@ -97,6 +128,27 @@ export const apps: Catalog = {
     'Demo do AI Podcast Short Editor: um plano de podcast com duas pessoas e uma caixa amarela à volta de quem fala, transformado num short vertical com a legenda "So who decides what ships?", sob o título "Frames whoever\'s talking. Captions, word by word."',
   "A tiny macOS menu bar app that copies meetings from your secondary calendars into your main calendar, so colleagues stop booking you over meetings they can't see. Also provides full screen meeting reminder and more.":
     'Uma pequena app de barra de menus para macOS que copia as reuniões dos teus calendários secundários para o teu calendário principal, para os colegas deixarem de te marcar reuniões por cima de reuniões que não conseguem ver. Também tem lembretes de reuniões em ecrã inteiro e mais.',
-  'Calendar Sync demo: a client calendar next to the main calendar, where each meeting is copied as "[Calendar A] meeting name" with a Teams Join button, under the heading "Named by its calendar."':
-    'Demo do Calendar Sync: o calendário de um cliente ao lado do calendário principal, onde cada reunião é copiada como "[Calendar A] nome da reunião" com um botão Join do Teams, sob o título "Named by its calendar."',
+  'Calendar Hub demo: a client calendar next to the main calendar, where each meeting is copied as "[Calendar A] meeting name" with a Teams Join button, under the heading "Named by its calendar."':
+    'Demo do Calendar Hub: o calendário de um cliente ao lado do calendário principal, onde cada reunião é copiada como "[Calendar A] nome da reunião" com um botão Join do Teams, sob o título "Named by its calendar."',
+  'My Chrome Extensions': 'As minhas extensões para Chrome',
+  'My Browser Extensions': 'As minhas extensões para browser',
+  Security: 'Segurança',
+  Prompts: 'Prompts',
+  'A browser extension for Chrome and Firefox that warns you when a website looks like a scam: brand-new domains, look-alike brands, phishing forms, money-fraud wording and marketplace chat scams. Everything runs in your browser, in English, Portuguese, Spanish and French.':
+    'Uma extensão para Chrome e Firefox que te avisa quando um site parece uma burla: domínios acabados de registar, marcas imitadas, formulários de phishing, linguagem de fraude financeira e burlas em chats de marketplaces. Tudo corre no teu browser, em inglês, português, espanhol e francês.',
+  'Scam Detector banner: a red shield with an exclamation mark, the title and the tagline "Warns you before a fake login, a brand-new domain or a marketplace chat scam gets your money."':
+    'Banner do Scam Detector: um escudo vermelho com um ponto de exclamação, o título e o slogan "Warns you before a fake login, a brand-new domain or a marketplace chat scam gets your money."',
+  'Real-world AI prompts and scheduled routines that automate everyday life, ready to copy: a weekly email with seasonal meals and recipes, and a grocery list learned from your supermarket invoices. In English and Portuguese.':
+    'Prompts de IA e rotinas agendadas do mundo real que automatizam o dia a dia, prontos a copiar: um email semanal com refeições da época e receitas, e uma lista de compras aprendida a partir das faturas do supermercado. Em inglês e português.',
+  'Prompts Collection banner: a speech bubble with a command prompt, the title, the tagline "Real-world AI prompts and routines that automate everyday life." and cards for Weekly Meals and Weekly Groceries':
+    'Banner do Prompts Collection: um balão de fala com uma linha de comandos, o título, o slogan "Real-world AI prompts and routines that automate everyday life." e cartões para Weekly Meals e Weekly Groceries',
+  'Software Development': 'Desenvolvimento de software',
+  'Spec-driven development for companies where each function has a different AI: product defines the feature in Rovo or M365 Copilot, the ticket is the hand-off, and engineering takes it from tech proposal to code and living specs in GitHub Copilot. Built at ':
+    'Desenvolvimento orientado por especificações para empresas onde cada função tem uma IA diferente: o produto define a funcionalidade no Rovo ou no M365 Copilot, o ticket é a passagem de testemunho e a engenharia leva-a da proposta técnica ao código e a especificações vivas no GitHub Copilot. Feito na ',
+  'Enterprise Spec Driven Development banner: a four-tile app icon, the name "espec", the tagline "Spec-driven development for teams where each function has a different AI." and cards for Product, The ticket and Engineering':
+    'Banner do Enterprise Spec Driven Development: um ícone de quatro mosaicos, o nome "espec", o slogan "Spec-driven development for teams where each function has a different AI." e cartões para Product, The ticket e Engineering',
+  "Encrypted DNS from your Mac's menu bar: one click turns on DNS over TLS for every app, with the provider you picked from 24 (Cloudflare, Quad9, Mullvad, NextDNS or your own). Pause it, or set rules per Wi-Fi network. The macOS cousin of Private DNS Changer.":
+    'DNS encriptado na barra de menus do teu Mac: um clique liga o DNS sobre TLS para todas as apps, com o fornecedor que escolheste entre 24 (Cloudflare, Quad9, Mullvad, NextDNS ou o teu). Pausa-o, ou define regras por rede Wi-Fi. O primo para macOS do Private DNS Changer.',
+  'Private DNS for macOS banner: the title "One click. Encrypted DNS." over a log of DNS lookups now encrypted with Cloudflare, and the menu bar menu showing "Private DNS: Cloudflare" and "Provider is answering"':
+    'Banner do Private DNS for macOS: o título "One click. Encrypted DNS." sobre um registo de pesquisas DNS agora encriptadas com a Cloudflare, e o menu da barra de menus a mostrar "Private DNS: Cloudflare" e "Provider is answering"',
 };

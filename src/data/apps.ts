@@ -19,6 +19,10 @@ import familyMoments from '../assets/my-apps/family-moments-feature.webp';
 import familyMomentsIcon from '../assets/my-apps/family-moments-icon.webp';
 import coupleMoments from '../assets/my-apps/couple-moments-feature.webp';
 import coupleMomentsIcon from '../assets/my-apps/couple-moments-icon.webp';
+import goodCompany from '../assets/my-apps/good-company-feature.webp';
+import goodCompanyIcon from '../assets/my-apps/good-company-icon.webp';
+import perfsentient from '../assets/my-apps/perfsentient-feature.webp';
+import perfsentientIcon from '../assets/my-apps/perfsentient-icon.webp';
 import smsRedirect from '../assets/my-apps/sms-redirect-feature.webp';
 import smsRedirectIcon from '../assets/my-apps/sms-redirect-icon.webp';
 import allowedNames from '../assets/my-apps/allowed-names-feature.webp';
@@ -35,24 +39,47 @@ import mathClash from '../assets/my-apps/math-clash-feature.webp';
 import mathClashIcon from '../assets/my-apps/math-clash-icon.webp';
 import memoryClash from '../assets/my-apps/memory-clash-feature.webp';
 import memoryClashIcon from '../assets/my-apps/memory-clash-icon.webp';
+import gamebox from '../assets/my-apps/gamebox-feature.webp';
+import gameboxIcon from '../assets/my-apps/gamebox-icon.webp';
+import pensatempo from '../assets/my-apps/pensatempo-feature.webp';
+import pensatempoIcon from '../assets/my-apps/pensatempo-icon.webp';
 import halloweenMinder from '../assets/my-apps/halloween-minder-feature.webp';
 import halloweenMinderIcon from '../assets/my-apps/halloween-minder-icon.webp';
 import podcastShorts from '../assets/my-apps/podcast-shorts-feature.webp';
 import podcastShortsIcon from '../assets/my-apps/podcast-shorts-icon.webp';
-import calendarSync from '../assets/my-apps/calendar-sync-feature.webp';
-import calendarSyncIcon from '../assets/my-apps/calendar-sync-icon.webp';
-import smsToolboxLaunchMp4 from '../assets/my-apps/sms-toolbox-launch.mp4?url';
+import calendarHub from '../assets/my-apps/calendar-hub-feature.webp';
+import calendarHubIcon from '../assets/my-apps/calendar-hub-icon.webp';
+import smsToolboxNavigationMp4 from '../assets/my-apps/sms-toolbox-navigation.mp4?url';
 import invoice2sheetDemoMp4 from '../assets/my-apps/invoice2sheet-demo.mp4?url';
 import invoice2sheetDemoWebm from '../assets/my-apps/invoice2sheet-demo.webm?url';
 import privateDnsDemoMp4 from '../assets/my-apps/private-dns-changer-demo.mp4?url';
 import mathClashDemoMp4 from '../assets/my-apps/math-clash-demo.mp4?url';
 import memoryClashDemoMp4 from '../assets/my-apps/memory-clash-demo.mp4?url';
+import pensatempoDemoMp4 from '../assets/my-apps/pensatempo-demo.mp4?url';
 import halloweenMinderDemoMp4 from '../assets/my-apps/halloween-minder-demo.mp4?url';
 import podcastShortsDemoMp4 from '../assets/my-apps/podcast-shorts-demo.mp4?url';
-import calendarSyncDemoMp4 from '../assets/my-apps/calendar-sync-demo.mp4?url';
+import calendarHubDemoMp4 from '../assets/my-apps/calendar-hub-demo.mp4?url';
+import privateDnsMacos from '../assets/my-apps/private-dns-macos-feature.webp';
+import privateDnsMacosIcon from '../assets/my-apps/private-dns-macos-icon.webp';
+import privateDnsMacosDemoMp4 from '../assets/my-apps/private-dns-macos-demo.mp4?url';
+import scamDetector from '../assets/my-apps/scam-detector-feature.webp';
+import scamDetectorIcon from '../assets/my-apps/scam-detector-icon.webp';
+import promptsCollection from '../assets/my-apps/prompts-collection-feature.webp';
+import promptsCollectionIcon from '../assets/my-apps/prompts-collection-icon.webp';
+import espec from '../assets/my-apps/espec-feature.webp';
+import especIcon from '../assets/my-apps/espec-icon.webp';
+import especWorkflowMp4 from '../assets/my-apps/espec-workflow.mp4?url';
+import dashface from '../assets/my-apps/dashface-feature.webp';
+import dashfaceIcon from '../assets/my-apps/dashface-icon.webp';
+import perfsentientDemoMp4 from '../assets/my-apps/perfsentient-demo.mp4?url';
+import dashfaceDemoMp4 from '../assets/my-apps/dashface-demo.mp4?url';
 import googlePlayBadge from '../assets/my-apps/badge-google-play.webp';
 import webBadge from '../assets/my-apps/badge-web.webp';
 import githubBadge from '../assets/my-apps/badge-github.webp';
+import chromeBadge from '../assets/my-apps/badge-chrome.webp';
+import macosBadge from '../assets/my-apps/badge-macos.webp';
+import firefoxBadge from '../assets/my-apps/badge-firefox.webp';
+import apkBadge from '../assets/my-apps/badge-apk.webp';
 
 const REVOLUT = 'https://revolut.me/neteinstein';
 const BUY_ME_A_COFFEE = 'https://www.buymeacoffee.com/neteinstein';
@@ -76,6 +103,10 @@ export const storeBadges: Record<AppStore, AppStoreBadge> = {
   'google-play': { image: googlePlayBadge, alt: 'Get it on Google Play' },
   web: { image: webBadge, alt: 'Open it on Web' },
   github: { image: githubBadge, alt: 'View it on GitHub' },
+  chrome: { image: chromeBadge, alt: 'Available in the Chrome Web Store' },
+  macos: { image: macosBadge, alt: 'Install on macOS' },
+  firefox: { image: firefoxBadge, alt: 'Get the add-on for Firefox' },
+  apk: { image: apkBadge, alt: 'Install the APK' },
 };
 
 const loopgainTeams: AppListing = {
@@ -137,6 +168,43 @@ const loopgainCouples: AppListing = {
   ],
 };
 
+const goodCompanyApp: AppListing = {
+  id: 'good-company',
+  title: 'Good Company',
+  description: [
+    "A little CRM for friendship: remember what your friends love, their kids' birthdays and the last time you saw each other, and get a gentle nudge before it's been too long.",
+  ],
+  image: goodCompany,
+  imageAlt:
+    "Good Company banner: five phones showing the home screen, a friend's page, the I'm with… check-in, the Coming up agenda in dark mode and AI ideas",
+  icon: goodCompanyIcon,
+  platform: 'Android, iOS, Web',
+  status: 'Alpha Testing',
+  links: [{ store: 'github', href: 'https://github.com/neteinstein/Good-Company' }],
+};
+
+const perfsentientApp: AppListing = {
+  id: 'perfsentient',
+  title: 'Perfsentient',
+  description: [
+    "Your phone's watchdog: it finds the apps that drain your battery, show pop-up ads or hide their icon, and gives you one plain report a day with a health score and the evidence. Everything is worked out on the device and the app has no internet permission.",
+  ],
+  image: perfsentient,
+  imageAlt:
+    'Perfsentient banner: a shield with a heartbeat line, the title, the tagline "Find the apps that slow your phone, show ads or drain your battery." and two phones showing today\'s health score and a list of flagged apps',
+  icon: perfsentientIcon,
+  platform: 'Android',
+  links: [
+    {
+      store: 'google-play',
+      href: 'https://play.google.com/store/apps/details?id=org.neteinstein.perfsentient',
+    },
+    { store: 'apk', href: 'https://github.com/neteinstein/Perfsentient/releases/latest' },
+  ],
+  // The 20-second launch video from the repo's README.
+  videoFile: [{ src: perfsentientDemoMp4, type: 'video/mp4' }],
+};
+
 const smsToolbox: AppListing = {
   id: 'sms-redirect',
   title: 'SMS Toolbox',
@@ -152,9 +220,10 @@ const smsToolbox: AppListing = {
       store: 'google-play',
       href: 'https://play.google.com/store/apps/details?id=com.neteinstein.smsredirect',
     },
+    { store: 'apk', href: 'https://github.com/neteinstein/SMS-Redirect/blob/main/README.md' },
   ],
-  // The launch video from the app's repo (store-listing/video).
-  videoFile: [{ src: smsToolboxLaunchMp4, type: 'video/mp4' }],
+  // The navigation walkthrough from the app's repo (store-listing/video), silent, scaled to 720p.
+  videoFile: [{ src: smsToolboxNavigationMp4, type: 'video/mp4' }],
 };
 
 const allowedNamesApp: AppListing = {
@@ -248,6 +317,28 @@ const moralHazardApp: AppListing = {
   links: [],
 };
 
+const gameboxApp: AppListing = {
+  id: 'gamebox',
+  title: 'GameBox',
+  description: [
+    'Game night, sorted: every game on this site in one app. ',
+    { label: '365 party games', href: '/games' },
+    ' for the room you are in, to search and filter by place, age, group size or materials, plus the web games below to play together on one screen. Works offline, in English and Portuguese.',
+  ],
+  image: gamebox,
+  imageAlt:
+    'GameBox banner: a gift-box app icon with a balloon and a play button, the title, the tagline "Game night, sorted.", the chips In person and Digital, and two phones showing the home screen and the digital games',
+  icon: gameboxIcon,
+  platform: 'Android, iOS, Web',
+  links: [
+    {
+      store: 'google-play',
+      href: 'https://play.google.com/store/apps/details?id=org.neteinstein.gamebox',
+    },
+    { store: 'web', href: 'https://gamebox.pedrovicente.pt/' },
+  ],
+};
+
 const mathClashApp: AppListing = {
   id: 'math-clash',
   title: 'MathClash',
@@ -258,7 +349,7 @@ const mathClashApp: AppListing = {
   imageAlt:
     'MathClash banner: the app icon, a blue and red square split by a diagonal with a plus and a times sign, next to the title and the tagline "Two players, one screen"',
   icon: mathClashIcon,
-  links: [{ store: 'web', href: 'https://neteinstein.github.io/MathClash/' }],
+  links: [{ store: 'web', href: 'https://mathclash.pedrovicente.pt/' }],
   // A launch video made with /brag (latent-spaces/brag) from real gameplay.
   videoFile: [{ src: mathClashDemoMp4, type: 'video/mp4' }],
 };
@@ -273,9 +364,24 @@ const memoryClashApp: AppListing = {
   imageAlt:
     'Memory Clash banner: the app icon next to the title and the tagline "Two players, one board"',
   icon: memoryClashIcon,
-  links: [{ store: 'web', href: 'https://neteinstein.github.io/MemoryClash/' }],
+  links: [{ store: 'web', href: 'https://memoryclash.pedrovicente.pt/' }],
   // A launch video made with /brag (latent-spaces/brag) from real gameplay.
   videoFile: [{ src: memoryClashDemoMp4, type: 'video/mp4' }],
+};
+
+const pensatempoApp: AppListing = {
+  id: 'pensatempo',
+  title: 'Pensatempo',
+  description: [
+    'A quiz board game for 2 to 10 players, on one device or online with a phone each: roll the die, answer questions on maths, Portuguese history, science, Portuguese and English, and be the first to land exactly on square 75. Each player picks their own difficulty.',
+  ],
+  image: pensatempo,
+  imageAlt:
+    'Pensatempo banner: the app icon, a white die with coloured dots, next to the title and the tagline "Quiz board game, 2–10 players"',
+  icon: pensatempoIcon,
+  links: [{ store: 'web', href: 'https://pensatempo.pedrovicente.pt/' }],
+  // A launch video made with /brag (latent-spaces/brag) from real gameplay.
+  videoFile: [{ src: pensatempoDemoMp4, type: 'video/mp4' }],
 };
 
 const halloweenMinderApp: AppListing = {
@@ -312,23 +418,127 @@ const podcastShortsApp: AppListing = {
   videoFile: [{ src: podcastShortsDemoMp4, type: 'video/mp4' }],
 };
 
-const calendarSyncApp: AppListing = {
-  id: 'calendar-sync',
-  title: 'Calendar Sync',
+const calendarHubApp: AppListing = {
+  id: 'calendar-hub',
+  title: 'Calendar Hub',
   description: [
     "A tiny macOS menu bar app that copies meetings from your secondary calendars into your main calendar, so colleagues stop booking you over meetings they can't see. Also provides full screen meeting reminder and more.",
   ],
-  image: calendarSync,
+  image: calendarHub,
   imageAlt:
-    'Calendar Sync demo: a client calendar next to the main calendar, where each meeting is copied as "[Calendar A] meeting name" with a Teams Join button, under the heading "Named by its calendar."',
-  icon: calendarSyncIcon,
+    'Calendar Hub demo: a client calendar next to the main calendar, where each meeting is copied as "[Calendar A] meeting name" with a Teams Join button, under the heading "Named by its calendar."',
+  icon: calendarHubIcon,
   platform: 'macOS',
-  links: [{ store: 'github', href: 'https://github.com/neteinstein/Calendar-Sync' }],
+  links: [
+    {
+      store: 'macos',
+      href: 'https://github.com/neteinstein/Calendar-Hub/blob/main/docs/download.md',
+    },
+    { store: 'github', href: 'https://github.com/neteinstein/Calendar-Hub' },
+  ],
   // The demo from the repo's README, as published there.
-  videoFile: [{ src: calendarSyncDemoMp4, type: 'video/mp4' }],
+  videoFile: [{ src: calendarHubDemoMp4, type: 'video/mp4' }],
 };
 
-/** /my-apps's tabs — phone apps, Mac tools, then AI tools — each split into sections. */
+const privateDnsMacosApp: AppListing = {
+  id: 'private-dns-macos',
+  title: 'Private DNS for macOS',
+  description: [
+    "Encrypted DNS from your Mac's menu bar: one click turns on DNS over TLS for every app, with the provider you picked from 24 (Cloudflare, Quad9, Mullvad, NextDNS or your own). Pause it, or set rules per Wi-Fi network. The macOS cousin of Private DNS Changer.",
+  ],
+  image: privateDnsMacos,
+  imageAlt:
+    'Private DNS for macOS banner: the title "One click. Encrypted DNS." over a log of DNS lookups now encrypted with Cloudflare, and the menu bar menu showing "Private DNS: Cloudflare" and "Provider is answering"',
+  icon: privateDnsMacosIcon,
+  platform: 'macOS',
+  links: [
+    {
+      store: 'macos',
+      href: 'https://github.com/neteinstein/MacOS-MenuBar-DNS-Changer/blob/main/docs/download.md',
+    },
+    { store: 'github', href: 'https://github.com/neteinstein/MacOS-MenuBar-DNS-Changer' },
+  ],
+  // The 22-second demo from the repo's README, scaled down to 720p.
+  videoFile: [{ src: privateDnsMacosDemoMp4, type: 'video/mp4' }],
+};
+
+const scamDetectorApp: AppListing = {
+  id: 'scam-detector',
+  title: 'Scam Detector',
+  description: [
+    'A browser extension for Chrome and Firefox that warns you when a website looks like a scam: brand-new domains, look-alike brands, phishing forms, money-fraud wording and marketplace chat scams. Everything runs in your browser, in English, Portuguese, Spanish and French.',
+  ],
+  image: scamDetector,
+  imageAlt:
+    'Scam Detector banner: a red shield with an exclamation mark, the title and the tagline "Warns you before a fake login, a brand-new domain or a marketplace chat scam gets your money."',
+  icon: scamDetectorIcon,
+  platform: 'Chrome, Firefox',
+  links: [
+    {
+      store: 'chrome',
+      href: 'https://chromewebstore.google.com/detail/scam-detector/lgppgajjfgffahljkkgcnjjelnbgjaod?pli=1',
+    },
+    {
+      store: 'firefox',
+      href: 'https://addons.mozilla.org/addon/scam-detector-firefox/',
+    },
+  ],
+};
+
+const promptsCollectionApp: AppListing = {
+  id: 'prompts-collection',
+  title: 'Prompts Collection',
+  description: [
+    'Real-world AI prompts and scheduled routines that automate everyday life, ready to copy: a weekly email with seasonal meals and recipes, and a grocery list learned from your supermarket invoices. In English and Portuguese.',
+  ],
+  image: promptsCollection,
+  imageAlt:
+    'Prompts Collection banner: a speech bubble with a command prompt, the title, the tagline "Real-world AI prompts and routines that automate everyday life." and cards for Weekly Meals and Weekly Groceries',
+  icon: promptsCollectionIcon,
+  links: [{ store: 'github', href: 'https://github.com/neteinstein/prompts-collection' }],
+};
+
+const especApp: AppListing = {
+  id: 'espec',
+  title: 'Enterprise Spec Driven Development',
+  description: [
+    'Spec-driven development for companies where each function has a different AI: product defines the feature in Rovo or M365 Copilot, the ticket is the hand-off, and engineering takes it from tech proposal to code and living specs in GitHub Copilot. Built at ',
+    { label: 'Mindera', href: 'https://www.mindera.com' },
+    '.',
+  ],
+  image: espec,
+  imageAlt:
+    'Enterprise Spec Driven Development banner: a four-tile app icon, the name "espec", the tagline "Spec-driven development for teams where each function has a different AI." and cards for Product, The ticket and Engineering',
+  icon: especIcon,
+  links: [
+    { store: 'github', href: 'https://github.com/Mindera/Enterprise-Spec-Driven-Development' },
+  ],
+  // The workflow animation from the repo's README, as an H.264 video.
+  videoFile: [{ src: especWorkflowMp4, type: 'video/mp4' }],
+};
+
+const dashfaceApp: AppListing = {
+  id: 'dashface',
+  title: 'Dashface',
+  description: [
+    'Your day at a glance, on your wrist: a battery-friendly Wear OS watch face with battery, steps, stress and heart rate around the bezel, and the weather, your next meetings and your skin temperature in the middle. No internet access, no analytics.',
+  ],
+  image: dashface,
+  imageAlt:
+    'Dashface banner: the tagline "Your day at a glance, on your wrist." next to a round watch face showing the weather for morning, afternoon and night, the time 10:08, the next two meetings, a skin temperature bar and, around the bezel, battery bars, a trail of footprints for steps, weather icons for stress and a heartbeat line for heart rate',
+  icon: dashfaceIcon,
+  platform: 'Wear OS',
+  links: [
+    {
+      store: 'google-play',
+      href: 'https://play.google.com/store/apps/details?id=org.neteinstein.dashface',
+    },
+  ],
+  // The 22-second demo from the repo's README, as published there.
+  videoFile: [{ src: dashfaceDemoMp4, type: 'video/mp4' }],
+};
+
+/** /my-apps's tabs — phone apps, watch faces, Mac tools, browser extensions, then AI tools — each split into sections. */
 export const appPlatforms: AppPlatform[] = [
   {
     id: 'mobile',
@@ -344,7 +554,7 @@ export const appPlatforms: AppPlatform[] = [
         id: 'utils',
         title: 'Utils',
         category: 'UtilitiesApplication',
-        apps: [smsToolbox, privateDnsApp],
+        apps: [goodCompanyApp, perfsentientApp, smsToolbox, privateDnsApp],
       },
       {
         id: 'finance',
@@ -356,6 +566,18 @@ export const appPlatforms: AppPlatform[] = [
     ],
   },
   {
+    id: 'watch',
+    title: 'My Watch Apps',
+    groups: [
+      {
+        id: 'watch-faces',
+        title: 'Watch Faces',
+        category: 'LifestyleApplication',
+        apps: [dashfaceApp],
+      },
+    ],
+  },
+  {
     id: 'macos',
     title: 'My macOS Apps',
     groups: [
@@ -363,7 +585,25 @@ export const appPlatforms: AppPlatform[] = [
         id: 'work',
         title: 'Work Tools',
         category: 'BusinessApplication',
-        apps: [calendarSyncApp],
+        apps: [calendarHubApp],
+      },
+      {
+        id: 'macos-utils',
+        title: 'Utils',
+        category: 'UtilitiesApplication',
+        apps: [privateDnsMacosApp],
+      },
+    ],
+  },
+  {
+    id: 'chrome',
+    title: 'My Browser Extensions',
+    groups: [
+      {
+        id: 'security',
+        title: 'Security',
+        category: 'SecurityApplication',
+        apps: [scamDetectorApp],
       },
     ],
   },
@@ -377,17 +617,35 @@ export const appPlatforms: AppPlatform[] = [
         category: 'MultimediaApplication',
         apps: [podcastShortsApp],
       },
+      {
+        id: 'prompts',
+        title: 'Prompts',
+        category: 'LifestyleApplication',
+        apps: [promptsCollectionApp],
+      },
+      {
+        id: 'software-development',
+        title: 'Software Development',
+        category: 'DeveloperApplication',
+        apps: [especApp],
+      },
     ],
   },
 ];
 
-/** The sections of /my-games, which has no tabs: educational, festivity, then concept games. */
+/** The sections of /my-games, which has no tabs: the all-in-one app (featured), educational, festivity, then concept games. */
 export const gameGroups: AppGroup[] = [
+  {
+    id: 'all-in-one',
+    title: 'All-in-One',
+    category: 'GameApplication',
+    apps: [gameboxApp],
+  },
   {
     id: 'educational-games',
     title: 'Educational Games',
     category: 'GameApplication',
-    apps: [mathClashApp, memoryClashApp],
+    apps: [mathClashApp, memoryClashApp, pensatempoApp],
   },
   {
     id: 'festivity-games',
