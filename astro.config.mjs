@@ -8,15 +8,15 @@ import tailwindcss from '@tailwindcss/vite';
 
 import { SITE, navPages } from './src/config/site.ts';
 import { DEFAULT_LOCALE, LOCALES, LOCALE_INFO } from './src/i18n/config.ts';
+import cloudflareRedirects from './src/integrations/cloudflare-redirects.ts';
 import githubPages from './src/integrations/github-pages.ts';
 import ogCards from './src/integrations/og-cards.ts';
 import rehypeBaseLinks from './src/integrations/rehype-base-links.ts';
 
 /**
- * Empty on the custom domain. The deploy workflow sets it from
- * `actions/configure-pages` (e.g. `/neteinstein.org`) while the site is still
- * served from `<owner>.github.io/<repo>/`, and `npm run check:base` sets a
- * dummy value to catch links that skip `withBase()`.
+ * Empty on the custom domain, where Cloudflare Pages serves the site from the
+ * root. Set it to serve from a sub-path; `npm run check:base` sets a dummy
+ * value to catch links that skip `withBase()`.
  */
 const base = process.env.BASE_PATH || undefined;
 
@@ -46,6 +46,7 @@ export default defineConfig({
     }),
     ogCards({ site: SITE.url, siteTitle: SITE.title }),
     githubPages(),
+    cloudflareRedirects(),
   ],
 
   // MDX inherits this processor's plugins.
