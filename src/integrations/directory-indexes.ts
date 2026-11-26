@@ -4,19 +4,18 @@ import { fileURLToPath } from 'node:url';
 import type { AstroIntegration } from 'astro';
 
 /**
- * Build-output fixes for GitHub Pages' static file server.
+ * Build-output fix for the static file server.
  *
  * With `build.format: 'file'`, `/tools` builds to `tools.html` while its
- * children build into a `tools/` directory. GitHub Pages resolves `/x` to
- * `x.html` when that is the only candidate, but its behaviour when a same-named
- * directory *without* an index exists is undocumented — it may redirect to
- * `/x/` and 404. Writing a twin `x/index.html` makes both `/x` and `/x/`
- * resolve, whichever way the server decides. The page's canonical link still
- * points at `/x`.
+ * children build into a `tools/` directory. A static server resolves `/x` to
+ * `x.html` when that is the only candidate, but when a same-named directory
+ * *without* an index exists it may redirect to `/x/` and 404. Writing a twin
+ * `x/index.html` makes both `/x` and `/x/` resolve, whichever way the server
+ * decides. The page's canonical link still points at `/x`.
  */
-export default function githubPages(): AstroIntegration {
+export default function directoryIndexes(): AstroIntegration {
   return {
-    name: 'github-pages',
+    name: 'directory-indexes',
     hooks: {
       'astro:build:done': async ({ dir, logger }) => {
         const root = fileURLToPath(dir);

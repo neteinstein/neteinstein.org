@@ -1,6 +1,6 @@
 /**
  * Prefixes site-absolute links in Markdown/MDX (`[x](/tesla)`) with the deploy
- * base, so prose links keep working on the `*.github.io/<repo>/` preview, and
+ * base, so prose links keep working when built under a `BASE_PATH`, and
  * — in a translation under `src/content/pages/<locale>/` — with the locale, so
  * translated prose links to translated pages. The `.astro` equivalent is
  * `localHref()` from `useI18n()` in `src/i18n/index.ts`.

@@ -109,7 +109,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      # Rebuilds under a dummy base path, as the github.io preview is served,
+      # Rebuilds under a dummy base path, as a sub-path deploy would be served,
       # and fails on any internal link that skipped `withBase()`.
       - name: Check links under a base path
         run: npm run check:base

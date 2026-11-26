@@ -9,7 +9,7 @@ import tailwindcss from '@tailwindcss/vite';
 import { SITE, navPages } from './src/config/site.ts';
 import { DEFAULT_LOCALE, LOCALES, LOCALE_INFO } from './src/i18n/config.ts';
 import cloudflareRedirects from './src/integrations/cloudflare-redirects.ts';
-import githubPages from './src/integrations/github-pages.ts';
+import directoryIndexes from './src/integrations/directory-indexes.ts';
 import ogCards from './src/integrations/og-cards.ts';
 import rehypeBaseLinks from './src/integrations/rehype-base-links.ts';
 
@@ -45,7 +45,7 @@ export default defineConfig({
       },
     }),
     ogCards({ site: SITE.url, siteTitle: SITE.title }),
-    githubPages(),
+    directoryIndexes(),
     cloudflareRedirects(),
   ],
 

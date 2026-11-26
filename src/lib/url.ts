@@ -1,9 +1,9 @@
 /**
  * Deploy-base helpers.
  *
- * On the custom domain the site lives at `/`. Before the domain is attached,
- * GitHub Pages serves it from `https://<owner>.github.io/<repo>/`, and the
- * deploy workflow builds with `BASE_PATH=/<repo>` so the preview still works.
+ * On the custom domain the site lives at `/`, and deploys build without a
+ * base. The site can still be served from a sub-path by building with
+ * `BASE_PATH=/<sub-path>`.
  * Every internal link rendered from `.astro`/`.tsx` must go through
  * `withBase()`; links inside MDX are rewritten by `rehypeBaseLinks`.
  *

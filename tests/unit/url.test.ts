@@ -30,7 +30,7 @@ describe('withBase on the custom domain (no base path)', () => {
   });
 });
 
-describe('withBase on the github.io preview', () => {
+describe('withBase under a base path', () => {
   it('prefixes site-absolute paths with the base', async () => {
     const { withBase } = await urlWithBase('/neteinstein.org/');
     expect(withBase('/tesla')).toBe('/neteinstein.org/tesla');

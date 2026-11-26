@@ -7,9 +7,9 @@
  *
  * Environment:
  *   DIST       build directory to check (default `dist`)
- *   BASE_PATH  the deploy base the build used (e.g. `/neteinstein.org`). Every
+ *   BASE_PATH  the deploy base the build used (e.g. `/__base-check__`). Every
  *              internal link must then start with it — a link that doesn't
- *              skipped `withBase()` and would 404 on the github.io preview.
+ *              skipped `withBase()` and would 404 under a sub-path.
  */
 import { readdir, readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
@@ -38,7 +38,7 @@ async function htmlFiles(dir) {
 
 /**
  * Maps a site-absolute URL path to the file that serves it, mirroring Astro's
- * `build.format: 'file'` output and GitHub Pages' lookup order: `/tesla` is
+ * `build.format: 'file'` output and the static server's lookup order: `/tesla` is
  * served by `dist/tesla.html`, `/` by `dist/index.html`.
  */
 function candidatesFor(urlPath) {
