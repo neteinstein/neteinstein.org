@@ -8,7 +8,7 @@
  * Every `href` here is site-absolute and base-free (`/tesla`, not
  * `/neteinstein.org/tesla`). Components pass them through `withBase()` from
  * `src/lib/url.ts` when rendering, so the same config works on the custom
- * domain and on the `*.github.io/<repo>/` preview URL.
+ * domain and under a `BASE_PATH` sub-path.
  */
 
 export interface NavItem {
@@ -52,7 +52,7 @@ export const SITE = {
    * GoatCounter endpoint: the custom domain CNAMEd to `neteinstein.goatcounter.com`
    * (https://www.goatcounter.com/help/faq#custom-domain). Empty disables
    * analytics. Pageviews are only sent from the `url` host above, so local
-   * builds and the github.io preview never count.
+   * builds and previews never count.
    */
   goatcounter: 'https://stats.pedrovicente.pt',
 } as const;

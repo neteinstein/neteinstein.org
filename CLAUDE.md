@@ -30,8 +30,8 @@ requirement**.
   bug.
 - **Every internal link goes through `localHref()`** from `useI18n(Astro)`
   (`src/i18n/index.ts`), which wraps `withBase()` (`src/lib/url.ts`) and adds
-  the locale prefix on translated pages. The site must also work under the
-  `*.github.io/<repo>/` preview path; MDX links are rewritten by
+  the locale prefix on translated pages. The site must also work under a
+  `BASE_PATH` sub-path; MDX links are rewritten by
   `rehype-base-links`, and `npm run check:base` fails any link that skipped
   the helper.
 - **Every visible string is translatable.** English is written where it

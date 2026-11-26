@@ -97,7 +97,7 @@ After Astro renders the pages, its integrations finish the output in `dist/`:
 | `@astrojs/sitemap`        | Sitemap with `hreflang` alternates for EN and PT                                                |
 | `og-cards.ts`             | Draws a social card per page and language (`dist/og/<page>.jpg`) from its title and description |
 | `cloudflare-redirects.ts` | Turns the `redirects` map into a `_redirects` file, so Cloudflare serves real `301`s            |
-| `github-pages.ts`         | Writes `x/index.html` twins where a page shares a name with a directory                         |
+| `directory-indexes.ts`    | Writes `x/index.html` twins where a page shares a name with a directory                         |
 | `rehype-base-links.ts`    | Rewrites links in MDX to add the base path and locale prefix (runs during Markdown processing)  |
 
 ### Quality gates
