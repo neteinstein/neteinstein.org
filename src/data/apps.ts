@@ -83,7 +83,7 @@ import apkBadge from '../assets/my-apps/badge-apk.webp';
 
 const REVOLUT = 'https://revolut.me/neteinstein';
 const BUY_ME_A_COFFEE = 'https://www.buymeacoffee.com/neteinstein';
-const LOOPGAIN = 'https://www.loopgain.org';
+const LOOPGAIN = 'https://loopgain.pedrovicente.pt';
 
 /** Second line of the intro, under "Want to help me keep publishing apps for free?". */
 export const donate: RichText = [

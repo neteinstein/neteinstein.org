@@ -1005,7 +1005,7 @@ export const feedbackTalk: FeedbackTalk = {
             { role: 'Created by', names: ['Pedro Vicente', 'Maria C. F. Vicente'] },
             { role: 'Illustrations by', names: ['tastingdesign.com'] },
           ],
-          action: { label: 'www.loopgain.org', href: 'https://www.loopgain.org' },
+          action: { label: 'loopgain.pedrovicente.pt', href: 'https://loopgain.pedrovicente.pt' },
         },
       ],
     },
