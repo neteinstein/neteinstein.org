@@ -14,7 +14,7 @@ SMS Toolbox ("the App", "we", "us") is an Android app developed by [neteinstein]
 
 Everything else in this policy applies to both.
 
-**The short version:** we run no server and have no account system. Your messages, rules and schedules are processed and stored on your phone. If you turn on Gmail backup, your phone talks **directly to Google's Gmail servers**, using credentials you create, and your messages go to **your own** mailbox. They never pass through us. The App's source code is public at [github.com/neteinstein/SMS-Redirect](https://github.com/neteinstein/SMS-Redirect), so every statement in this policy can be checked against the code.
+**The short version:** we run no server and have no account system. Your messages, rules and schedules are processed and stored on your phone. If you turn on Gmail backup, your phone talks **directly to Google's Gmail servers**, using credentials you create, and your messages go to **your own** mailbox. They never pass through us.
 
 ## At a glance
 
@@ -126,7 +126,7 @@ This is the complete list:
 The App uses two Google [Firebase](https://firebase.google.com/) services to find bugs and understand which features are used:
 
 - **Crashlytics:** crash reports and non-fatal error reports, for example a message that failed to send. They include the device model, Android version and technical stack traces.
-- **Analytics:** usage events, for example that a rule was created, a message was forwarded, a scheduled message was sent or a setting was changed. Every event and parameter is listed in the open-source catalog `domain/analytics/AnalyticsEvents.kt`.
+- **Analytics:** usage events, for example that a rule was created, a message was forwarded, a scheduled message was sent or a setting was changed. Every event and parameter is listed in the App's analytics event catalog.
 
 These reports and events **never include phone numbers, contact names, email addresses, Gmail credentials or message text.** Firebase attaches an installation identifier to them. Firebase Analytics may also read your device's advertising ID; the App declares Android's `AD_ID` permission for this. We use it for analytics only, never for advertising. You can reset or delete your advertising ID at any time in Android Settings → Privacy → Ads.
 
@@ -142,7 +142,7 @@ Separately from Gmail backup, Settings → Export Configurations creates a file 
 
 ## 10. Updates
 
-The App does not check for or download updates itself, in either version. The Google Play version is updated by Google Play; to update the GitHub version, install a newer APK from the repository's releases page.
+The App does not check for or download updates itself, in either version. The Google Play version is updated by Google Play; to update the GitHub version, install a newer APK from its GitHub release.
 
 ## 11. Permissions and why the App needs them
 
