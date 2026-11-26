@@ -7,6 +7,105 @@ This is a static [Astro](https://astro.build) site with a few React islands, dep
 **Cloudflare Pages** by GitHub Actions. It replaces the original Google Sites site (served at both
 `www.neteinstein.org` and `www.pedrovicente.pt`), keeping every published URL intact.
 
+## Architecture
+
+### The big picture
+
+Everything is decided at build time. Astro reads content and data, renders every page in both
+languages to plain HTML, and a few build integrations post-process the output. What reaches the
+browser is static files on Cloudflare's CDN, with no server, database or API behind them.
+
+```mermaid
+flowchart LR
+  subgraph Source
+    MDX["Prose<br/>src/content/pages/*.mdx"]
+    DATA["Lists<br/>src/data/*.ts"]
+    CFG["Nav & metadata<br/>src/config/site.ts"]
+    I18N["PT catalogue<br/>src/i18n/pt/*.ts"]
+    IMG["Images<br/>src/assets/"]
+  end
+
+  subgraph Build["astro build"]
+    ROUTES["Routes<br/>src/pages/ + /pt mirror"]
+    COMP["Components & layouts<br/>.astro + 5 React islands"]
+    INT["Integrations<br/>og-cards · redirects · sitemap"]
+  end
+
+  subgraph Edge["Cloudflare Pages"]
+    DIST["dist/<br/>HTML · CSS · a little JS<br/>WebP · OG cards · _redirects"]
+  end
+
+  MDX & DATA & CFG & I18N & IMG --> ROUTES
+  ROUTES --> COMP --> INT --> DIST
+  DIST --> USER(("Visitor"))
+```
+
+### Layers
+
+| Layer          | Where                                      | Role                                                                                                |
+| -------------- | ------------------------------------------ | --------------------------------------------------------------------------------------------------- |
+| **Config**     | `src/config/site.ts`                       | Site metadata, the nav tree and social links. Header, footer, sitemap and JSON-LD all read it       |
+| **Content**    | `src/content/pages/*.mdx`, `src/data/*.ts` | Prose as MDX (zod-validated frontmatter) and structured lists as typed arrays, never inline copy    |
+| **Types**      | `src/data/types/<area>.ts`                 | The shape of every data list, so a malformed entry fails `typecheck`                                |
+| **Routes**     | `src/pages/`                               | One `.astro` file per URL, matching the Google Sites paths. `pt/[...slug].astro` mirrors them all   |
+| **Layouts**    | `src/layouts/`                             | `BaseLayout` (head, SEO, JSON-LD, theme, language redirect) and `ProsePage` for MDX pages           |
+| **Components** | `src/components/`                          | Shared building blocks at the top level, page-specific ones in a folder per area                    |
+| **Logic**      | `src/lib/`, `src/components/**/search.ts`  | Pure, framework-free functions (URLs, JSON-LD, feed, search and filtering), unit-tested by Vitest   |
+| **i18n**       | `src/i18n/`                                | `useI18n(Astro)` returns `t()`, `localize()` and `localHref()`. Catalogues are keyed by English     |
+| **Styles**     | `src/styles/global.css`                    | Semantic colour tokens for Tailwind 4, dark-mode overrides and the motion primitives                |
+| **Scripts**    | `src/scripts/`                             | Small vanilla modules for DOM effects: reveals, hide-on-scroll, video facades, tabs, slide deck     |
+| **Build**      | `src/integrations/`, `astro.config.mjs`    | Post-build hooks and the redirect map                                                               |
+| **Tooling**    | `scripts/`, `tests/`                       | Link and parity checkers, the crawler, image importer, game art, IndexNow; unit, i18n and e2e tests |
+
+### Rendering: HTML first, islands where needed
+
+Pages are `.astro` components that render to HTML at build time and ship no JavaScript. Only
+parts that need real client state hydrate as React islands:
+
+| Island        | Hydration        | Used on                                  |
+| ------------- | ---------------- | ---------------------------------------- |
+| `ThemeToggle` | `client:load`    | Header: light and dark switch            |
+| `MobileNav`   | `client:idle`    | Header: the phone menu                   |
+| `PlaceFilter` | `client:visible` | `/porto/visit-porto`: search and filters |
+| `KidsFilter`  | `client:visible` | `/porto/with-kids`: search and filters   |
+| `GameFilter`  | `client:visible` | `/games` and `/teams/icebreakers`        |
+
+The islands keep their logic in a sibling `search.ts` (or `src/lib/`), so it can be tested without
+a DOM. They receive already-translated strings as props, which keeps the i18n layer on the server.
+Everything else that moves, such as scroll reveals, the header hiding on scroll, click-to-load
+videos and tabs, is a small vanilla `<script>`. With JavaScript off, every page still renders
+complete.
+
+### How a page is built
+
+1. A route in `src/pages/` imports its data (`src/data/…`) or loads its MDX with `getPage()`, which
+   picks the Portuguese file when one exists.
+2. It wraps everything in `BaseLayout`, passing title, description and any extra JSON-LD nodes
+   (built with `src/lib/schema.ts`).
+3. Components call `useI18n(Astro)`. The locale comes from the URL, `t()` and `localize()`
+   translate strings and data, and `localHref()` adds the base path and `/pt` prefix to every
+   internal link.
+4. `src/pages/pt/[...slug].astro` globs every English route and renders it again under `/pt`, so
+   both languages always have the same pages.
+
+### Build pipeline
+
+After Astro renders the pages, its integrations finish the output in `dist/`:
+
+| Integration               | Does                                                                                            |
+| ------------------------- | ----------------------------------------------------------------------------------------------- |
+| `@astrojs/sitemap`        | Sitemap with `hreflang` alternates for EN and PT                                                |
+| `og-cards.ts`             | Draws a social card per page and language (`dist/og/<page>.jpg`) from its title and description |
+| `cloudflare-redirects.ts` | Turns the `redirects` map into a `_redirects` file, so Cloudflare serves real `301`s            |
+| `github-pages.ts`         | Writes `x/index.html` twins where a page shares a name with a directory                         |
+| `rehype-base-links.ts`    | Rewrites links in MDX to add the base path and locale prefix (runs during Markdown processing)  |
+
+### Quality gates
+
+Each PR runs format, lint, typecheck, Vitest (logic and the i18n drift check), a full build with an
+internal link check, a second build under a dummy base path, Playwright smoke tests and Lighthouse
+budgets. See [Deployment](#deployment) for the workflows.
+
 ## Requirements
 
 Node **22.23.4+** (see `.nvmrc`). Astro 7 does not run on older versions.
