@@ -15,7 +15,7 @@ interface Props {
 
 const { intro } = Astro.props;
 
-// Always the custom domain, even on the github.io preview — it is what people bookmark.
+// Always the custom domain, even on a preview — it is what people bookmark.
 const url = new URL(localizePath(currentPage(Astro.url), useI18n(Astro).locale), SITE.url);
 ---
 

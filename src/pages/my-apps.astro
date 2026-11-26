@@ -16,7 +16,7 @@ import { getPage } from '../i18n/content';
 import { PERSON_ID, imageUrl, plainText } from '../lib/schema';
 
 const { t, locale, localize } = useI18n(Astro);
-const { apps, appGroups, appPlatforms, donate, support } = localize(appsData);
+const { apps, appGroups, appPlatforms, donate, gamesHint, support } = localize(appsData);
 // Cards are numbered across the whole page, not per section.
 const offsets = appGroups.map((_, i) =>
   appGroups.slice(0, i).reduce((count, group) => count + group.apps.length, 0),
@@ -77,6 +77,13 @@ const schema = [
       style="--delay: 420"
     >
       <RichText text={donate} />
+    </p>
+    <p
+      class="text-muted mt-2 max-w-2xl text-base text-pretty sm:text-lg"
+      data-enter
+      style="--delay: 470"
+    >
+      <RichText text={gamesHint} />
     </p>
     <AppDock apps={apps} delay={520} class="mt-10" />
   </PageHero>

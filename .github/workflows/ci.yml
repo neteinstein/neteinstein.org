@@ -83,11 +83,15 @@ jobs:
         run: npm run check:links
 
       - name: Upload build output
+        # Nothing downloads it, so a full artifact quota must not fail the build.
+        continue-on-error: true
         uses: actions/upload-artifact@v7
         with:
           name: dist
           path: dist/
-          retention-days: 7
+          # Only for inspecting a build by hand; no job downloads it. Kept short
+          # so the account's Actions storage quota doesn't fill up.
+          retention-days: 1
 
   base:
     name: Base-path build
@@ -105,7 +109,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      # Rebuilds under a dummy base path, as the github.io preview is served,
+      # Rebuilds under a dummy base path, as a sub-path deploy would be served,
       # and fails on any internal link that skipped `withBase()`.
       - name: Check links under a base path
         run: npm run check:base
@@ -141,7 +145,7 @@ jobs:
         with:
           name: playwright-traces
           path: test-results/
-          retention-days: 7
+          retention-days: 3
 
   # One required status for branch protection, whatever jobs come and go.
   validate:

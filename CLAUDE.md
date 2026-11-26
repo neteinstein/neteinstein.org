@@ -30,8 +30,8 @@ requirement**.
   bug.
 - **Every internal link goes through `localHref()`** from `useI18n(Astro)`
   (`src/i18n/index.ts`), which wraps `withBase()` (`src/lib/url.ts`) and adds
-  the locale prefix on translated pages. The site must also work under the
-  `*.github.io/<repo>/` preview path; MDX links are rewritten by
+  the locale prefix on translated pages. The site must also work under a
+  `BASE_PATH` sub-path; MDX links are rewritten by
   `rehype-base-links`, and `npm run check:base` fails any link that skipped
   the helper.
 - **Every visible string is translatable.** English is written where it
@@ -120,15 +120,33 @@ which always wins.
 
 Every route under `src/pages/` maps to a URL that exists on the Google Sites
 original, except `/friend-apps`, `/my-games`, `/donate` (linked from the footer, not the header),
-`/teams/icebreakers` and `/teams/workshops` (new, no original) and `/games`, which replaced `/tools` (now a redirect; its twin
+`/teams/icebreakers` and `/teams/workshops` (new, no original), `/privacy` and
+`/privacy/<app>` (moved from the separate `neteinstein-privacy-policies` Google Site, same
+slugs; linked from each app's card, not the header) and `/games`, which replaced `/tools` (now a redirect; its twin
 `tools/index.html` is written at build time so the static server finds it next to
 the `tools/` directory; `/tools/loopgain` redirects to `/my-apps#loopgain`). If a route must move, add
 an entry to `redirects` in `astro.config.mjs` in the same change. Each entry is served as a real
 `301` on Cloudflare Workers via the generated `_redirects`.
 
+## Privacy policy URLs
+
+The app store listings (Google Play, Chrome Web Store, Firefox Add-ons)
+link to `/privacy/<app>` (listed in `PRIVACY_POLICIES` in
+`src/config/site.ts`) and to `/privacy`. A broken link there can get a
+listing rejected or pulled, and only the owner can update a listing.
+
+- **Never rename, move or remove a privacy policy URL without asking the
+  user first**, even with a redirect, and even as part of an unrelated
+  refactor. Say which URL would change and which store listing points to it.
+- If they agree, add a `redirects` entry in `astro.config.mjs` from the old
+  URL, and remind them to update the store listing.
+- `tests/unit/privacy-urls.test.ts` pins every published policy URL and fails
+  if one disappears. Do not edit its list to make the test pass. Change it
+  only after the user approved the move. A new policy's URL is appended there.
+
 ## Content parity
 
 `npm run crawl` snapshots the original into `.crawl/report.json`;
 `npm run check:parity` (after a build) lists original text, links and embeds
-missing from `dist/`. See the README section "Restoring content from the
+missing from `dist/`. See the TECH.md section "Restoring content from the
 original".

@@ -9,12 +9,12 @@ import tailwindcss from '@tailwindcss/vite';
 import { SITE, navPages } from './src/config/site.ts';
 import { DEFAULT_LOCALE, LOCALES, LOCALE_INFO } from './src/i18n/config.ts';
 import cloudflareRedirects from './src/integrations/cloudflare-redirects.ts';
-import githubPages from './src/integrations/github-pages.ts';
+import directoryIndexes from './src/integrations/directory-indexes.ts';
 import ogCards from './src/integrations/og-cards.ts';
 import rehypeBaseLinks from './src/integrations/rehype-base-links.ts';
 
 /**
- * Empty on the custom domain, where Cloudflare Pages serves the site from the
+ * Empty on the custom domain, where Cloudflare Workers serves the site from the
  * root. Set it to serve from a sub-path; `npm run check:base` sets a dummy
  * value to catch links that skip `withBase()`.
  */
@@ -45,7 +45,7 @@ export default defineConfig({
       },
     }),
     ogCards({ site: SITE.url, siteTitle: SITE.title }),
-    githubPages(),
+    directoryIndexes(),
     cloudflareRedirects(),
   ],
 

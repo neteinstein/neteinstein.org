@@ -48,4 +48,4 @@ jobs:
         with:
           name: lighthouse
           path: .lighthouseci/
-          retention-days: 14
+          retention-days: 3

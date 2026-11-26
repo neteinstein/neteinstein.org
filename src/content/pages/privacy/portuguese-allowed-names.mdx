@@ -1,0 +1,116 @@
+---
+title: 'Portuguese Allowed Names'
+description: 'Privacy policy for Portuguese Allowed Names: what data it handles, where it is kept and who to contact.'
+---
+
+_Last updated: November 26, 2026_
+
+"Allowed Names in Portugal" ("the App") is developed and maintained by Pedro Vicente
+([github.com/neteinstein](https://github.com/neteinstein)). This
+Privacy Policy covers both the Android app and the website version of the App
+([nomespermitidosemportugal.neteinstein.org](https://nomespermitidosemportugal.neteinstein.org/)),
+and explains what information the App accesses and how it is used. Where the two differ, this
+policy says so.
+
+## Summary
+
+- The App does **not** collect, store, or transmit any personal data.
+- The App does **not** use analytics, advertising, or crash-reporting SDKs.
+- The App has **no user accounts** and does not require sign-in.
+- All app data (the names list and your settings) is stored **locally on your device** (or, on
+  the website, in your browser).
+- The website sets **no cookies**.
+
+## What the App does
+
+The App downloads the official "Lista de Nomes Próprios" PDF published by Portugal's
+[Instituto dos Registos e do Notariado](https://irn.justica.gov.pt/en-gb/) (IRN), extracts the
+list of legally allowed first names, and stores it in a local database on your device so you
+can browse, search, and filter it.
+
+The website shows the same list. Instead of downloading the PDF itself, it loads a copy of the
+list that is extracted from the same IRN PDF and published alongside the website.
+
+## Permissions
+
+The Android app requests:
+
+| Permission | Why it's needed                                                                                                          |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------ |
+| `INTERNET` | To download the names list PDF from the configured source (the IRN's published PDF by default) and to check for updates. |
+
+The App does not request access to your contacts, location, camera, microphone, photos, or any
+other sensitive device permission.
+
+The website does not ask your browser for any permission (such as location, camera,
+microphone, or notifications).
+
+## Information we collect
+
+We (the developer) do not collect, receive, or have access to any information about you or your
+use of the App. Specifically:
+
+- **No account or personal information** is requested or stored.
+- **No analytics, telemetry, or crash-reporting** libraries are included in the App.
+- **No advertising SDKs** are included in the App.
+- **No data is shared with or sold to third parties**, because none is collected in the first
+  place.
+
+## Data stored on your device
+
+The Android app stores the following locally, using Android's Room database and DataStore
+Preferences. This data stays on your device and is never sent to us:
+
+- The parsed list of allowed names, downloaded from the configured source.
+- Your app preferences (e.g. the configured names-source URL, automatic refresh frequency,
+  language).
+
+This local data is deleted automatically when you uninstall the App. If you use Android's
+built-in "Back up my data" feature, this local app data may be included in your device's backup
+to your own Google Account, per standard Android OS behavior — we have no access to it.
+
+The website stores the following in your browser's local storage (`localStorage`). It stays in
+your browser and is never sent to us:
+
+- The list of allowed names and when it was last loaded.
+- The language you picked in Settings, if any.
+- Whether you dismissed the "Get the Android app" banner.
+
+You can delete this data at any time by clearing this site's data in your browser settings.
+
+## Network requests
+
+When the App downloads or refreshes the names list, it makes a direct HTTP(S) request to the
+source URL configured in Settings (the IRN's published PDF, by default). We do not attach any
+personal identifiers to this request. If you choose to change the source URL to a different
+server, that server's own privacy practices and logs (e.g. standard web server access logs,
+which may include your IP address) are outside of our control — only point the App at a source
+you trust.
+
+The website is hosted on [Cloudflare Pages](https://pages.cloudflare.com/). When you visit it,
+your browser requests the website's files (including the names list) from Cloudflare's servers.
+As the hosting provider, Cloudflare may log technical information such as your IP address, as
+described in the [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/).
+We do not have access to those logs.
+
+## Name-meaning search
+
+If you choose to look up the meaning of a name, the App opens a web search for it: on Android,
+a [Brave Search](https://search.brave.com/) page (shown inside the App); on the website, a
+Google Search page in a new browser tab. The search contains only a question about that name (for
+example, "What's the meaning of the name Maria"). That search engine's own privacy policy applies to that search.
+
+## Children's privacy
+
+The App does not knowingly collect personal data from anyone, including children, because it
+does not collect personal data at all.
+
+## Changes to this policy
+
+We may update this Privacy Policy if the App's functionality changes (for example, if a future
+version adds analytics or features that require data collection). Any changes will be published
+in this file, with an updated "Last updated" date at the top.
+
+## Contact us
+
+Questions about this Privacy Policy? Send an email to play-store-neteinstein@googlegroups.com

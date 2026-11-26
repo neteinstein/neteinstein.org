@@ -21,7 +21,7 @@ import type { AstroIntegration } from 'astro';
  *
  * Destinations of `redirects` already carry `base` (see `to()` in
  * `astro.config.mjs`); sources get it here, matching how Astro applies it.
- * Must run after `github-pages`, whose twin `x/index.html` files decide
+ * Must run after `directory-indexes`, whose twin `x/index.html` files decide
  * whether `/x/` is a page of its own.
  */
 export default function cloudflareRedirects(): AstroIntegration {
