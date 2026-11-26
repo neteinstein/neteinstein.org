@@ -1,0 +1,25 @@
+---
+import ProsePage from '../layouts/ProsePage.astro';
+import { PRIVACY_POLICIES } from '../config/site';
+import { useI18n } from '../i18n';
+
+/** The list of the apps' privacy policies, as the Google Sites original had on its home page. */
+const { localHref } = useI18n(Astro);
+---
+
+<ProsePage slug="privacy">
+  <div class="container-page pb-16" data-reveal>
+    <ul class="grid max-w-3xl gap-3 sm:grid-cols-2">
+      {PRIVACY_POLICIES.map((policy) => (
+        <li>
+          <a
+            href={localHref(policy.href)}
+            class="border-line bg-surface-raised hover:border-accent hover:text-accent block rounded-2xl border px-5 py-4 font-semibold transition-colors"
+          >
+            {policy.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</ProsePage>

@@ -124,6 +124,7 @@ const loopgainTeams: AppListing = {
     'LoopGain banner: the infinity logo, the tagline "Structured feedback sessions for teams — timed & kind." and a fan of question cards',
   icon: loopgainIcon,
   video: '_Ob4dB5KpL4',
+  privacy: '/privacy/loopgain-teams',
   links: [
     {
       store: 'google-play',
@@ -141,6 +142,7 @@ const loopgainFamily: AppListing = {
     'Family Moments banner: a campfire icon, the tagline "Spark deeper conversations with the people you love." and the topics Ice Breakers, Memories, Values and Future Dreams',
   icon: familyMomentsIcon,
   video: 'qvqCsuftl0Y',
+  privacy: '/privacy/loopgain-family-moments',
   links: [
     {
       store: 'google-play',
@@ -159,6 +161,7 @@ const loopgainCouples: AppListing = {
     'Couple Moments banner: the app icon, the tagline "Swipe your way to deeper conversations", the badges 100% private, 5 languages and 600+ prompts, and two question cards',
   icon: coupleMomentsIcon,
   video: '5mNRw3EoWRg',
+  privacy: '/privacy/loopgain-couple-moments',
   links: [
     {
       store: 'google-play',
@@ -194,6 +197,7 @@ const perfsentientApp: AppListing = {
     'Perfsentient banner: a shield with a heartbeat line, the title, the tagline "Find the apps that slow your phone, show ads or drain your battery." and two phones showing today\'s health score and a list of flagged apps',
   icon: perfsentientIcon,
   platform: 'Android',
+  privacy: '/privacy/perfsentient',
   links: [
     {
       store: 'google-play',
@@ -215,12 +219,13 @@ const smsToolbox: AppListing = {
   imageAlt:
     'SMS Toolbox banner: a speech-bubble app icon, the tagline "Back up & restore your texts with your own Gmail. Plus forwarding rules and scheduled SMS." and two phones showing the redirect rules and the Backup to Gmail screen',
   icon: smsRedirectIcon,
+  privacy: '/privacy/sms-toolbox',
   links: [
     {
       store: 'google-play',
       href: 'https://play.google.com/store/apps/details?id=com.neteinstein.smsredirect',
     },
-    { store: 'apk', href: 'https://github.com/neteinstein/SMS-Redirect/blob/main/README.md' },
+    // No APK link: the repo (and its GitHub Releases) is private now.
   ],
   // The navigation walkthrough from the app's repo (store-listing/video), silent, scaled to 720p.
   videoFile: [{ src: smsToolboxNavigationMp4, type: 'video/mp4' }],
@@ -242,6 +247,7 @@ const allowedNamesApp: AppListing = {
     'Allowed Names in Portugal banner: a checked-list app icon and the tagline "Officially approved Portuguese first names"',
   icon: allowedNamesIcon,
   video: 'CnM1HFw-scM',
+  privacy: '/privacy/portuguese-allowed-names',
   links: [
     {
       store: 'google-play',
@@ -261,6 +267,7 @@ const privateDnsApp: AppListing = {
   imageAlt:
     'Private DNS Changer banner: a shield app icon, the tagline "Private DNS, one tap." and the app showing Private DNS on with a list of providers',
   icon: privateDnsIcon,
+  privacy: '/privacy/private-dns-changer',
   links: [
     {
       store: 'google-play',
@@ -330,6 +337,7 @@ const gameboxApp: AppListing = {
     'GameBox banner: a gift-box app icon with a balloon and a play button, the title, the tagline "Game night, sorted.", the chips In person and Digital, and two phones showing the home screen and the digital games',
   icon: gameboxIcon,
   platform: 'Android, iOS, Web',
+  privacy: '/privacy/gamebox-app',
   links: [
     {
       store: 'google-play',
@@ -473,6 +481,7 @@ const scamDetectorApp: AppListing = {
     'Scam Detector banner: a red shield with an exclamation mark, the title and the tagline "Warns you before a fake login, a brand-new domain or a marketplace chat scam gets your money."',
   icon: scamDetectorIcon,
   platform: 'Chrome, Firefox',
+  privacy: '/privacy/scam-detector-chrome-plugin',
   links: [
     {
       store: 'chrome',
@@ -528,6 +537,7 @@ const dashfaceApp: AppListing = {
     'Dashface banner: the tagline "Your day at a glance, on your wrist." next to a round watch face showing the weather for morning, afternoon and night, the time 10:08, the next two meetings, a skin temperature bar and, around the bezel, battery bars, a trail of footprints for steps, weather icons for stress and a heartbeat line for heart rate',
   icon: dashfaceIcon,
   platform: 'Wear OS',
+  privacy: '/privacy/dashface-watch-face',
   links: [
     {
       store: 'google-play',

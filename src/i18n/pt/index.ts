@@ -16,6 +16,7 @@ import { icebreakers } from './icebreakers';
 import { improver } from './improver';
 import { podcasts } from './podcasts';
 import { porto } from './porto';
+import { privacy } from './privacy';
 import { portoKids } from './porto-kids';
 import { talks } from './talks';
 import { tech } from './tech';
@@ -36,6 +37,7 @@ export const pt: Catalog = {
   ...workshops,
   ...articles,
   ...apps,
+  ...privacy,
   ...friendApps,
   ...tools,
   ...games,

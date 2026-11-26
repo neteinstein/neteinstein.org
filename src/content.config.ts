@@ -20,6 +20,8 @@ const pages = defineCollection({
     /** Optional intro paragraph rendered under the title by PageHero. */
     lead: z.string().optional(),
     updated: z.coerce.date().optional(),
+    /** The language the prose is written in, when it is not the page's own (a policy published only in Portuguese). */
+    lang: z.enum(['en', 'pt']).optional(),
     draft: z.boolean().default(false),
     /** Set when the original page's copy still needs recovering. */
     needsContent: z.boolean().default(false),
