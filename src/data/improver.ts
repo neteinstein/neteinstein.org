@@ -25,7 +25,7 @@ import familySilhouette from '../assets/what-i-do/improver/family-silhouette.web
 
 const MY_APPS = '/my-apps';
 const LOOPGAIN_TEAMS_APP = `${MY_APPS}#loopgain`;
-const LOOPGAIN_SITE = 'https://www.loopgain.org';
+const LOOPGAIN_SITE = 'https://loopgain.pedrovicente.pt';
 /** The footer's "Drop a 👋" card, which carries every contact link. */
 const CONTACT = '#contact';
 const FAMILY_MOMENTS_APP = `${MY_APPS}#family-moments`;

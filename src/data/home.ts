@@ -42,7 +42,7 @@ export const roles: Role[] = [
       'Helping ',
       { label: 'teams get better', href: '/what-i-do/improver' },
       ' with ',
-      { label: 'LoopGain', href: 'https://www.loopgain.org' },
+      { label: 'LoopGain', href: 'https://loopgain.pedrovicente.pt' },
     ],
   },
   {
