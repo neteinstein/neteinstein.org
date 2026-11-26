@@ -22,6 +22,7 @@ export const apps: Catalog = {
     'Toca em Adicionar, e o ícone aparece no teu ecrã principal.',
   'Donate on ': 'Faz um donativo no ',
   ' or via ': ' ou através do ',
+  'Looking for games? Check out ': 'À procura de jogos? Vê ',
   'Support me on Buy Me a Coffee!': 'Apoia-me no Buy Me a Coffee!',
   'If you want to encourage me to keep developing for free :-)':
     'Se me quiseres incentivar a continuar a desenvolver de graça :-)',
