@@ -87,7 +87,9 @@ jobs:
         with:
           name: dist
           path: dist/
-          retention-days: 7
+          # Only for inspecting a build by hand; no job downloads it. Kept short
+          # so the account's Actions storage quota doesn't fill up.
+          retention-days: 1
 
   base:
     name: Base-path build
@@ -141,7 +143,7 @@ jobs:
         with:
           name: playwright-traces
           path: test-results/
-          retention-days: 7
+          retention-days: 3
 
   # One required status for branch protection, whatever jobs come and go.
   validate:
