@@ -128,6 +128,22 @@ the `tools/` directory; `/tools/loopgain` redirects to `/my-apps#loopgain`). If 
 an entry to `redirects` in `astro.config.mjs` in the same change. Each entry is served as a real
 `301` on Cloudflare Pages via the generated `_redirects`.
 
+## Privacy policy URLs
+
+The app store listings (Google Play, Chrome Web Store, Firefox Add-ons)
+link to `/privacy/<app>` (listed in `PRIVACY_POLICIES` in
+`src/config/site.ts`) and to `/privacy`. A broken link there can get a
+listing rejected or pulled, and only the owner can update a listing.
+
+- **Never rename, move or remove a privacy policy URL without asking the
+  user first**, even with a redirect, and even as part of an unrelated
+  refactor. Say which URL would change and which store listing points to it.
+- If they agree, add a `redirects` entry in `astro.config.mjs` from the old
+  URL, and remind them to update the store listing.
+- `tests/unit/privacy-urls.test.ts` pins every published policy URL and fails
+  if one disappears. Do not edit its list to make the test pass. Change it
+  only after the user approved the move. A new policy's URL is appended there.
+
 ## Content parity
 
 `npm run crawl` snapshots the original into `.crawl/report.json`;
