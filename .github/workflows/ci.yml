@@ -83,6 +83,8 @@ jobs:
         run: npm run check:links
 
       - name: Upload build output
+        # Nothing downloads it, so a full artifact quota must not fail the build.
+        continue-on-error: true
         uses: actions/upload-artifact@v7
         with:
           name: dist
