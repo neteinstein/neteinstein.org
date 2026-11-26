@@ -130,5 +130,5 @@ an entry to `redirects` in `astro.config.mjs` in the same change. Each entry is 
 
 `npm run crawl` snapshots the original into `.crawl/report.json`;
 `npm run check:parity` (after a build) lists original text, links and embeds
-missing from `dist/`. See the README section "Restoring content from the
+missing from `dist/`. See the TECH.md section "Restoring content from the
 original".
