@@ -112,6 +112,29 @@ export const NAV: NavItem[] = [
  */
 export const DONATE: NavLeaf = { label: 'Donate', href: '/donate' };
 
+/**
+ * The apps' privacy policies, moved here from a Google Sites page of their own
+ * (sites.google.com/view/neteinstein-privacy-policies) and kept at the same
+ * slugs. Like the donate page they are outside the header: each app's card
+ * links to its policy, and the store listings link here. Each policy's text
+ * is `src/content/pages/privacy/<slug>.mdx`.
+ */
+export const PRIVACY: NavLeaf = { label: 'Privacy policies', href: '/privacy' };
+
+export const PRIVACY_POLICIES: NavLeaf[] = [
+  { label: 'LoopGain: Teams', href: '/privacy/loopgain-teams' },
+  { label: 'LoopGain: Family Moments', href: '/privacy/loopgain-family-moments' },
+  { label: 'LoopGain: Couple Moments', href: '/privacy/loopgain-couple-moments' },
+  { label: 'SMS Toolbox', href: '/privacy/sms-toolbox' },
+  { label: 'Portuguese Allowed Names', href: '/privacy/portuguese-allowed-names' },
+  { label: 'Tempus Remedium', href: '/privacy/tempus-remedium' },
+  { label: 'Private DNS Changer', href: '/privacy/private-dns-changer' },
+  { label: 'Scam Detector', href: '/privacy/scam-detector-chrome-plugin' },
+  { label: 'Perfsentient', href: '/privacy/perfsentient' },
+  { label: 'GameBox', href: '/privacy/gamebox-app' },
+  { label: 'Dashface', href: '/privacy/dashface-watch-face' },
+];
+
 export const SOCIALS: SocialLink[] = [
   {
     label: 'LinkedIn',
@@ -130,12 +153,12 @@ export const SOCIALS: SocialLink[] = [
   },
 ];
 
-/** Every leaf page in the nav, in menu order, then the footer's donate page. Used by the sitemap and 404 page. */
+/** Every leaf page in the nav, in menu order, then the footer's donate page and the privacy policies. Used by the sitemap and 404 page. */
 export function navPages(): NavLeaf[] {
   return NAV.flatMap((item) => [
     ...(item.href ? [{ label: item.label, href: item.href }] : []),
     ...(item.children ?? []),
-  ]).concat(DONATE);
+  ]).concat(DONATE, PRIVACY, PRIVACY_POLICIES);
 }
 
 /**

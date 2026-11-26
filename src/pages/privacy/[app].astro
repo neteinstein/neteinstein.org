@@ -1,0 +1,66 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import Prose from '../../components/Prose.astro';
+import { PRIVACY, PRIVACY_POLICIES } from '../../config/site';
+import { DEFAULT_LOCALE, LOCALE_INFO, useI18n } from '../../i18n';
+import { getPage } from '../../i18n/content';
+
+/**
+ * One app's privacy policy, at the slug it had on the Google Sites page these
+ * moved from (`/privacy/sms-toolbox`). The text is the policy as published in
+ * the app's repository, in `src/content/pages/privacy/<slug>.mdx`; a policy
+ * with no Portuguese version shows the English one, marked with its language.
+ *
+ * The slug arrives as a prop, not a param, so the `/pt` mirror can render this
+ * page as a component.
+ */
+export function getStaticPaths() {
+  return PRIVACY_POLICIES.map((policy) => {
+    const app = policy.href.replace(/^\/privacy\//, '');
+    return { params: { app }, props: { app } };
+  });
+}
+
+interface Props {
+  app: string;
+}
+
+const { app } = Astro.props;
+const { t, locale, localHref } = useI18n(Astro);
+const policy = PRIVACY_POLICIES.find((entry) => entry.href === `/privacy/${app}`)!;
+const entry = await getPage(`privacy/${app}`, locale);
+const { Content } = await render(entry);
+
+// The language the text is written in: its own, else the locale it was found in.
+const written = entry.data.lang ?? (entry.id.startsWith(`${locale}/`) ? locale : DEFAULT_LOCALE);
+const lang = written === locale ? undefined : LOCALE_INFO[written].tag;
+---
+
+<BaseLayout
+  title={t('{app} privacy policy', { app: policy.label })}
+  description={t(
+    'Privacy policy for {app}: what data it handles, where it is kept and who to contact.',
+    { app: policy.label },
+  )}
+>
+  <PageHero title={policy.label} eyebrow={t('Privacy policy')} />
+
+  <!-- No data-reveal: a policy is taller than its threshold can ever see. -->
+  <div class="container-page py-6">
+    <Prose>
+      <div lang={lang}>
+        <Content />
+      </div>
+    </Prose>
+    <p class="mt-12 max-w-3xl text-sm">
+      <a
+        href={localHref(PRIVACY.href)}
+        class="text-muted hover:text-accent underline decoration-current/40 underline-offset-4 transition-colors"
+      >
+        {t('All privacy policies')}
+      </a>
+    </p>
+  </div>
+</BaseLayout>

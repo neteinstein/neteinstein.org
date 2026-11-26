@@ -8,21 +8,40 @@ import type { AstroComponentFactory } from 'astro/runtime/server/index.js';
  * by adding its strings to `src/i18n/pt/` — never by copying the route here.
  * The page's components read the locale from the URL (`useI18n(Astro)`).
  */
-export function getStaticPaths() {
-  const pages = import.meta.glob<{ default: AstroComponentFactory }>(
-    ['../*.astro', '../*/*.astro', '!../404.astro', '!../pt/**'],
-    { eager: true },
+export async function getStaticPaths() {
+  const pages = import.meta.glob<{
+    default: AstroComponentFactory;
+    getStaticPaths?: () => Route[] | Promise<Route[]>;
+  }>(['../*.astro', '../*/*.astro', '!../404.astro', '!../pt/**'], { eager: true });
+  const routes = await Promise.all(
+    Object.entries(pages).map(async ([file, page]) => {
+      const slug = file
+        .replace(/^\.\.\//, '')
+        .replace(/\.astro$/, '')
+        .replace(/^index$/, '');
+      // A dynamic route (`privacy/[app]`) mirrors each of its own paths,
+      // handing the page its props, since its params are this route's.
+      if (!page.getStaticPaths) {
+        return [{ params: { slug: slug || undefined }, props: { Page: page.default, props: {} } }];
+      }
+      const paths = await page.getStaticPaths();
+      return paths.map((route) => ({
+        params: {
+          slug: slug.replace(/\[(\w+)\]/g, (_, name: string) => String(route.params[name])),
+        },
+        props: { Page: page.default, props: route.props ?? {} },
+      }));
+    }),
   );
-  return Object.entries(pages).map(([file, page]) => {
-    const slug = file
-      .replace(/^\.\.\//, '')
-      .replace(/\.astro$/, '')
-      .replace(/^index$/, '');
-    return { params: { slug: slug || undefined }, props: { Page: page.default } };
-  });
+  return routes.flat();
 }
 
-const { Page } = Astro.props;
+interface Route {
+  params: Record<string, string | number | undefined>;
+  props?: Record<string, unknown>;
+}
+
+const { Page, props } = Astro.props;
 ---
 
-<Page />
+<Page {...props} />

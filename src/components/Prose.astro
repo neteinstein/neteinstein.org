@@ -121,6 +121,25 @@ const { class: className } = Astro.props;
     font-family: var(--font-mono);
     font-size: 0.88em;
   }
+  /* Tables scroll sideways on their own, so a wide one never widens the page. */
+  .prose-body :where(table) {
+    display: block;
+    overflow-x: auto;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-block: 1.5rem;
+  }
+  .prose-body :where(th, td) {
+    border-bottom: 1px solid var(--border);
+    padding: 0.6rem 1rem 0.6rem 0;
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose-body :where(th) {
+    font-weight: 650;
+    border-bottom-color: var(--border-strong);
+  }
   .prose-body :where(img) {
     border-radius: 1.25rem;
     margin-block: 2rem;

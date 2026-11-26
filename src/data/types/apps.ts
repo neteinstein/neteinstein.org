@@ -32,6 +32,8 @@ export interface AppListing {
   imageAlt: string;
   /** The app icon, cropped from that banner. Decorative next to the title. */
   icon: ImageMetadata;
+  /** Its privacy policy's page (`/privacy/sms-toolbox`), linked in small print under the badges. */
+  privacy?: string;
   /** Empty while the app has no public build yet. */
   links: AppStoreLink[];
   /** Where it runs, for search engines, when the links don't say (a GitHub link could be anything). */

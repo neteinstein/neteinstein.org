@@ -17,7 +17,8 @@ import {
  * so it carries every locale's copy and shows the right one on arrival: the
  * locale of the URL that 404'd, else the visitor's saved or browser language.
  */
-const pages = navPages().filter((page) => page.href !== '/');
+// The privacy policies are linked from the apps, not worth suggesting here.
+const pages = navPages().filter((page) => page.href !== '/' && !page.href.startsWith('/privacy'));
 const title = translate(DEFAULT_LOCALE, 'Page not found');
 const titles = Object.fromEntries(
   LOCALES.map((locale) => [locale, translate(locale, 'Page not found')]),
