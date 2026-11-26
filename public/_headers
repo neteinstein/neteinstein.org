@@ -1,7 +1,10 @@
-# Cloudflare Pages response headers. Astro fingerprints everything under
-# /_astro/, so those files never change once published.
+# Cloudflare Workers static assets response headers. Astro fingerprints
+# everything under /_astro/, so those files never change once published.
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
 
-https://:project.pages.dev/*
+# Keep pedrovicente.<account>.workers.dev and the <preview>-pedrovicente
+# preview hostnames out of search results; only www.pedrovicente.pt is
+# canonical.
+https://:worker.:subdomain.workers.dev/*
   X-Robots-Tag: noindex

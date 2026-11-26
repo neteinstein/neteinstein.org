@@ -1,8 +1,8 @@
 # neteinstein.org
 
 Personal site of [Pedro Vicente](https://www.pedrovicente.pt) (neteinstein) — a static
-[Astro](https://astro.build) site with a few React islands, deployed to **Cloudflare Pages** by
-GitHub Actions.
+[Astro](https://astro.build) site with a few React islands, deployed to **Cloudflare Workers**
+(static assets) by GitHub Actions.
 
 It replaces the original Google Sites site (served at both `www.neteinstein.org` and
 `www.pedrovicente.pt`), keeping every published URL intact.
@@ -158,13 +158,16 @@ calls this out.
 
 ## Deployment
 
-**Cloudflare Pages** (free plan, project `pedrovicente`), built and deployed by GitHub Actions
-with Direct Upload. There is no server: Pages serves `dist/`. `public/_headers` sets the
-long-lived cache on `/_astro/*` and keeps `*.pages.dev` out of search results.
+**Cloudflare Workers** (free plan, Worker `pedrovicente`, static assets only — no Worker
+script), built and deployed by GitHub Actions with `wrangler deploy`. `wrangler.jsonc` points
+the assets at `dist/`, serves `404.html` for unknown paths and attaches the
+`www.pedrovicente.pt` custom domain. `public/_headers` sets the long-lived cache on `/_astro/*`
+and keeps `*.workers.dev` out of search results.
 
 Search engines: `redirects` in `astro.config.mjs` become real `301`s through a generated
 `_redirects` (`src/integrations/cloudflare-redirects.ts`), with Astro's meta-refresh pages left
-as a fallback. After each deploy, `npm run indexnow` submits the sitemap's URLs to IndexNow
+as a fallback. The same file sends `/x.html` and `/x/` to `/x` with a `301` (Workers' own
+`auto-trailing-slash` handling would answer with a temporary `307`). After each deploy, `npm run indexnow` submits the sitemap's URLs to IndexNow
 (Bing, Yandex, Seznam, Naver); its key is the public `public/<key>.txt`. Google reads the sitemap
 from `robots.txt`; submit `https://www.pedrovicente.pt/sitemap-index.xml` once in Search Console.
 
@@ -173,7 +176,7 @@ from `robots.txt`; submit `https://www.pedrovicente.pt/sitemap-index.xml` once i
 | `ci.yml`         | every PR, push to `main` | parallel jobs — static checks, unit tests, build + link checks, base-path build, browser smoke tests — summed up by the required `Validate` job |
 | `lighthouse.yml` | every PR, push to `main` | Lighthouse on sample pages (`lighthouserc.json`); a11y/SEO/perf must pass                                                                       |
 | `links.yml`      | Mondays, manual          | checks external links (`lychee.toml`), keeps a `broken-links` issue                                                                             |
-| `deploy.yml`     | push to `main`, manual   | builds, checks internal links and uploads `dist/` to Cloudflare Pages                                                                           |
+| `deploy.yml`     | push to `main`, manual   | builds, checks internal links and deploys `dist/` to Cloudflare Workers                                                                         |
 | `automerge.yml`  | Dependabot PRs           | enables auto-merge for patch/minor updates once checks pass                                                                                     |
 
 Dependabot (`.github/dependabot.yml`) opens grouped weekly updates for npm and Actions;
@@ -194,8 +197,8 @@ at `https://www.pedrovicente.pt`.
 DNS for `pedrovicente.pt` is hosted on Cloudflare (nameservers moved from PTServidor; the
 domain stays registered there). The records that matter:
 
-- `www.pedrovicente.pt` → custom domain of the Pages project (proxied `CNAME` to
-  `pedrovicente.pages.dev`)
+- `www.pedrovicente.pt` → custom domain of the `pedrovicente` Worker (the record is managed by
+  Workers; the old Pages project `pedrovicente` no longer serves it)
 - `pedrovicente.pt` → proxied placeholder `A 192.0.2.1` plus a Redirect Rule sending the apex to
   `https://www.pedrovicente.pt`, path and query preserved
 - Zoho Mail: `MX` `mx.zoho.eu` / `mx2.zoho.eu`, the SPF and verification `TXT`s and the
@@ -203,8 +206,10 @@ domain stays registered there). The records that matter:
 - `www.neteinstein.org` / `neteinstein.org` → 301 redirect to `https://www.pedrovicente.pt`,
   path-preserving
 
-Deploys need two repository secrets: `CLOUDFLARE_API_TOKEN` (an API token scoped to
-**Account → Cloudflare Pages → Edit**) and `CLOUDFLARE_ACCOUNT_ID`.
+Deploys need two secrets in the `cloudflare-pages` environment (the name predates Workers):
+`CLOUDFLARE_API_TOKEN` (an API token with **Account → Workers Scripts → Edit**, plus
+**Zone → Workers Routes → Edit** on `pedrovicente.pt` for the custom domain) and
+`CLOUDFLARE_ACCOUNT_ID`.
 
 Branch protection: keep `Validate` (the summary job of `ci.yml`) a required status check on
 `main` under **Settings → Rules → Rulesets** — deploys and Dependabot auto-merge both lean on

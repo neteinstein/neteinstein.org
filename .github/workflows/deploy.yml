@@ -13,7 +13,7 @@ permissions:
 # Never let two production deploys race; queue them instead of cancelling, so
 # the last merge to land is the one that ends up live.
 concurrency:
-  group: pages
+  group: deploy
   cancel-in-progress: false
 
 env:
@@ -21,9 +21,11 @@ env:
 
 jobs:
   deploy:
-    name: Deploy to Cloudflare Pages
+    name: Deploy to Cloudflare Workers
     runs-on: ubuntu-24.04
     timeout-minutes: 15
+    # The name predates the move to Workers; the Cloudflare secrets live in
+    # this environment, so renaming it means moving them too.
     environment:
       name: cloudflare-pages
       url: https://www.pedrovicente.pt
@@ -46,19 +48,15 @@ jobs:
       - name: Check internal links
         run: npm run check:links
 
-      # Direct Upload to the `pedrovicente` Pages project. The token needs only
-      # Account → Cloudflare Pages → Edit.
+      # Uploads dist/ as the static assets of the `pedrovicente` Worker
+      # (wrangler.jsonc). The token needs Account → Workers Scripts → Edit, and
+      # Zone → Workers Routes → Edit on pedrovicente.pt for the custom domain.
       - name: Deploy
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: >-
-            pages deploy dist
-            --project-name=pedrovicente
-            --branch=main
-            --commit-hash=${{ github.sha }}
-            --commit-dirty=false
+          command: deploy --message="${{ github.sha }}"
 
       # Ask Bing and the other IndexNow engines to recrawl. A failure here
       # never fails the deploy: the sitemap still gets picked up eventually.
