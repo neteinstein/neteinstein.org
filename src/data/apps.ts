@@ -94,6 +94,13 @@ export const donate: RichText = [
   '.',
 ];
 
+/** The pointer to /my-games at the top of /my-apps, for visitors after the games. */
+export const gamesHint: RichText = [
+  'Looking for games? Check out ',
+  { label: 'My Games', href: '/my-games' },
+  '.',
+];
+
 export const support: AppsSupport = {
   title: 'Support me on Buy Me a Coffee!',
   message: 'If you want to encourage me to keep developing for free :-)',
