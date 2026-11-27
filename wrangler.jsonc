@@ -1,0 +1,20 @@
+// Cloudflare Workers (static assets only, no Worker script). deploy.yml builds
+// the site and runs `wrangler deploy` on every push to main. The site is the
+// Astro build in dist/, which carries its own _redirects (301s from
+// astro.config.mjs) and _headers.
+{
+  "name": "pedrovicente",
+  "compatibility_date": "2026-11-26",
+  "assets": {
+    "directory": "./dist",
+    // build.format is 'file': /about is served from about.html, and the
+    // /tools/index.html twin next to tools/ still resolves.
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+  },
+  // pedrovicente.<account>.workers.dev stays reachable for checks; _headers
+  // marks it noindex. Deploys come only from main, so no preview URLs.
+  "workers_dev": true,
+  "preview_urls": false,
+  "routes": [{ "pattern": "www.pedrovicente.pt", "custom_domain": true }],
+}

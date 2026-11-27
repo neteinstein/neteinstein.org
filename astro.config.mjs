@@ -14,7 +14,7 @@ import ogCards from './src/integrations/og-cards.ts';
 import rehypeBaseLinks from './src/integrations/rehype-base-links.ts';
 
 /**
- * Empty on the custom domain, where Cloudflare Pages serves the site from the
+ * Empty on the custom domain, where Cloudflare Workers serves the site from the
  * root. Set it to serve from a sub-path; `npm run check:base` sets a dummy
  * value to catch links that skip `withBase()`.
  */

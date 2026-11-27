@@ -1,7 +1,7 @@
 # Working in this repo
 
-Static Astro 7 site with React 19 islands, deployed to Cloudflare Pages by GitHub
-Actions (`deploy.yml`, Direct Upload). It replaces a Google Sites original, so **preserving URLs is a hard
+Static Astro 7 site with React 19 islands, deployed to Cloudflare Workers static assets by GitHub
+Actions (`deploy.yml`, `wrangler deploy` with `wrangler.jsonc`). It replaces a Google Sites original, so **preserving URLs is a hard
 requirement**.
 
 ## Conventions
@@ -126,7 +126,7 @@ slugs; linked from each app's card, not the header) and `/games`, which replaced
 `tools/index.html` is written at build time so the static server finds it next to
 the `tools/` directory; `/tools/loopgain` redirects to `/my-apps#loopgain`). If a route must move, add
 an entry to `redirects` in `astro.config.mjs` in the same change. Each entry is served as a real
-`301` on Cloudflare Pages via the generated `_redirects`.
+`301` on Cloudflare Workers via the generated `_redirects`.
 
 ## Privacy policy URLs
 

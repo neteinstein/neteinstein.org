@@ -10,14 +10,14 @@ all in one place, in English and Portuguese.
 [![Website](https://img.shields.io/badge/visit-pedrovicente.pt-0e7490?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.pedrovicente.pt)
 
 [![CI](https://img.shields.io/github/actions/workflow/status/neteinstein/neteinstein.org/ci.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white)](https://github.com/neteinstein/neteinstein.org/actions/workflows/ci.yml)
-[![Deploy](https://img.shields.io/github/actions/workflow/status/neteinstein/neteinstein.org/deploy.yml?branch=main&style=flat-square&label=deploy&logo=cloudflarepages&logoColor=white)](https://github.com/neteinstein/neteinstein.org/actions/workflows/deploy.yml)
+[![Deploy](https://img.shields.io/github/actions/workflow/status/neteinstein/neteinstein.org/deploy.yml?branch=main&style=flat-square&label=deploy&logo=cloudflareworkers&logoColor=white)](https://github.com/neteinstein/neteinstein.org/actions/workflows/deploy.yml)
 [![Last commit](https://img.shields.io/github/last-commit/neteinstein/neteinstein.org?style=flat-square&color=f59e0b)](https://github.com/neteinstein/neteinstein.org/commits/main)
 
 ![Astro](https://img.shields.io/badge/Astro-7-BC52EE?style=flat-square&logo=astro&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Languages](https://img.shields.io/badge/🇬🇧%20EN%20·%20🇵🇹%20PT-bilingual-0e7490?style=flat-square)
 
 <br />
