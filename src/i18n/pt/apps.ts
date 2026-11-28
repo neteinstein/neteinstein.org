@@ -105,10 +105,9 @@ export const apps: Catalog = {
   'Install on macOS': 'Instalar no macOS',
   'Install the APK': 'Instalar o APK',
   'Get the add-on for Firefox': 'Obter o extra para Firefox',
-  'Work Tools': 'Ferramentas de trabalho',
   Finance: 'Finanças',
+  'Skills on Steroids': 'Skills com esteroides',
   'Link to this app': 'Ligação para esta app',
-  'Podcast Tools': 'Ferramentas de podcast',
   'My Mobile Apps': 'As minhas apps móveis',
   'My Watch Apps': 'As minhas apps para relógio',
   'My macOS Apps': 'As minhas apps para macOS',
@@ -133,7 +132,6 @@ export const apps: Catalog = {
   'My Chrome Extensions': 'As minhas extensões para Chrome',
   'My Browser Extensions': 'As minhas extensões para browser',
   Security: 'Segurança',
-  Prompts: 'Prompts',
   'A browser extension for Chrome and Firefox that warns you when a website looks like a scam: brand-new domains, look-alike brands, phishing forms, money-fraud wording and marketplace chat scams. Everything runs in your browser, in English, Portuguese, Spanish and French.':
     'Uma extensão para Chrome e Firefox que te avisa quando um site parece uma burla: domínios acabados de registar, marcas imitadas, formulários de phishing, linguagem de fraude financeira e burlas em chats de marketplaces. Tudo corre no teu browser, em inglês, português, espanhol e francês.',
   'Scam Detector banner: a red shield with an exclamation mark, the title and the tagline "Warns you before a fake login, a brand-new domain or a marketplace chat scam gets your money."':
@@ -142,7 +140,6 @@ export const apps: Catalog = {
     'Prompts de IA e rotinas agendadas do mundo real que automatizam o dia a dia, prontos a copiar: um email semanal com refeições da época e receitas, e uma lista de compras aprendida a partir das faturas do supermercado. Em inglês e português.',
   'Prompts Collection banner: a speech bubble with a command prompt, the title, the tagline "Real-world AI prompts and routines that automate everyday life." and cards for Weekly Meals and Weekly Groceries':
     'Banner do Prompts Collection: um balão de fala com uma linha de comandos, o título, o slogan "Real-world AI prompts and routines that automate everyday life." e cartões para Weekly Meals e Weekly Groceries',
-  'Software Development': 'Desenvolvimento de software',
   'Spec-driven development for companies where each function has a different AI: product defines the feature in Rovo or M365 Copilot, the ticket is the hand-off, and engineering takes it from tech proposal to code and living specs in GitHub Copilot. Built at ':
     'Desenvolvimento orientado por especificações para empresas onde cada função tem uma IA diferente: o produto define a funcionalidade no Rovo ou no M365 Copilot, o ticket é a passagem de testemunho e a engenharia leva-a da proposta técnica ao código e a especificações vivas no GitHub Copilot. Feito na ',
   'Enterprise Spec Driven Development banner: a four-tile app icon, the name "espec", the tagline "Spec-driven development for teams where each function has a different AI." and cards for Product, The ticket and Engineering':
