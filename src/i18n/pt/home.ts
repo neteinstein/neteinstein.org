@@ -38,8 +38,8 @@ export const home: Catalog = {
   Talk: 'Palestra',
   'Game night, sorted: 365 party games for the room and web games to play together on one screen, in one app.':
     'A noite de jogos resolvida: 365 jogos de grupo para a sala e jogos web para jogarem juntos num só ecrã, numa só app.',
-  "Your phone's watchdog: finds the apps draining your battery or showing pop-up ads, in one daily report.":
-    'O cão de guarda do teu telemóvel: encontra as apps que gastam a bateria ou mostram anúncios, num relatório diário.',
   "Encrypted DNS from your Mac's menu bar: one click and every app looks up sites over TLS.":
     'DNS encriptado na barra de menus do teu Mac: um clique e todas as apps pesquisam os sites sobre TLS.',
+  'Your Mac, winding down with you: sound off, screen dimmed and warm at night, all back in the morning.':
+    'O teu Mac a abrandar contigo: som desligado, ecrã escurecido e mais quente à noite, e tudo de volta de manhã.',
 };

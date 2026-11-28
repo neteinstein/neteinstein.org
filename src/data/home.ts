@@ -10,10 +10,10 @@ import kid2 from '../assets/home/kids/kid-2.svg';
 import kid3 from '../assets/home/kids/kid-3.svg';
 import acorda from '../assets/what-i-do/improver/workshop-classroom.webp';
 import minderaJourneyMap from '../assets/what-i-do/tech-engineer/mindera-journey-map.webp';
-import perfsentient from '../assets/my-apps/perfsentient-feature.webp';
 import gamebox from '../assets/my-apps/gamebox-feature.webp';
 import pensatempo from '../assets/my-apps/pensatempo-feature.webp';
 import privateDnsMacos from '../assets/my-apps/private-dns-macos-feature.webp';
+import bedtime from '../assets/my-apps/bedtime-feature.webp';
 
 export const welcome = {
   title: 'Welcome to my little virtual home',
@@ -116,6 +116,23 @@ export const recent: Recent[] = [
   {
     kind: 'New app',
     date: '2026-11',
+    title: 'Bedtime',
+    href: '/my-apps#bedtime',
+    description:
+      'Your Mac, winding down with you: sound off, screen dimmed and warm at night, all back in the morning.',
+    image: bedtime,
+    imageAlt:
+      'Bedtime banner: the title "Your Mac, winding down with you." over a night sky, and the menu bar menu showing "Wind down, winding down until 7:00 AM" with the sound going down, the screen dimmed and warmer, Focus on and Slack and Mail quit until the morning',
+    links: [
+      {
+        store: 'macos',
+        href: 'https://github.com/neteinstein/MacOS-Bedtime/blob/main/docs/download.md',
+      },
+    ],
+  },
+  {
+    kind: 'New app',
+    date: '2026-11',
     title: 'GameBox',
     href: '/my-games#gamebox',
     description:
@@ -158,24 +175,6 @@ export const recent: Recent[] = [
         store: 'macos',
         href: 'https://github.com/neteinstein/MacOS-MenuBar-DNS-Changer/blob/main/docs/download.md',
       },
-    ],
-  },
-  {
-    kind: 'New app',
-    date: '2026-11',
-    title: 'Perfsentient',
-    href: '/my-apps#perfsentient',
-    description:
-      "Your phone's watchdog: finds the apps draining your battery or showing pop-up ads, in one daily report.",
-    image: perfsentient,
-    imageAlt:
-      'Perfsentient banner: a shield with a heartbeat line, the title, the tagline "Find the apps that slow your phone, show ads or drain your battery." and two phones showing today\'s health score and a list of flagged apps',
-    links: [
-      {
-        store: 'google-play',
-        href: 'https://play.google.com/store/apps/details?id=org.neteinstein.perfsentient',
-      },
-      { store: 'apk', href: 'https://github.com/neteinstein/Perfsentient/releases/latest' },
     ],
   },
 ];
