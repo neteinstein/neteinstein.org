@@ -1,12 +1,11 @@
 import type { Catalog } from '..';
 
 /**
- * `src/data/icebreakers.ts` and the /teams/icebreakers route. The labels it
+ * `src/data/icebreakers.ts` and the /teams/workshops route. The labels it
  * shares with /games (group, age, duration, print booklet…) are in `games.ts`.
  */
 export const icebreakers: Catalog = {
   // Route
-  'Jump to the icebreakers': 'Saltar para os quebra-gelos',
   'Read the original article': 'Ler o artigo original',
   'Pick a kind of icebreaker': 'Escolhe um tipo de quebra-gelo',
   '{count} icebreaker': '{count} quebra-gelo',

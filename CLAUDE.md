@@ -120,7 +120,7 @@ which always wins.
 
 Every route under `src/pages/` maps to a URL that exists on the Google Sites
 original, except `/friend-apps`, `/my-games`, `/donate` (linked from the footer, not the header),
-`/teams/icebreakers` and `/teams/workshops` (new, no original), `/privacy` and
+`/teams/workshops` (new, no original; it now also holds the former `/what-i-do/improver` and `/teams/icebreakers`, which redirect to its `#improver` and `#icebreakers` sections), `/privacy` and
 `/privacy/<app>` (moved from the separate `neteinstein-privacy-policies` Google Site, same
 slugs; linked from each app's card, not the header) and `/games`, which replaced `/tools` (now a redirect; its twin
 `tools/index.html` is written at build time so the static server finds it next to

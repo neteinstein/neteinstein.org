@@ -40,7 +40,7 @@ export const roles: Role[] = [
     emoji: '🔁',
     text: [
       'Helping ',
-      { label: 'teams get better', href: '/what-i-do/improver' },
+      { label: 'teams get better', href: '/teams/workshops#improver' },
       ' with ',
       { label: 'LoopGain', href: 'https://loopgain.pedrovicente.pt' },
     ],
@@ -89,9 +89,9 @@ export const glimpses: Glimpse[] = [
   },
   {
     title: 'Leadership, Team Performance and Feedback Workshops',
-    href: '/what-i-do/improver',
+    href: '/teams/workshops#improver',
     description: ["A team & feedback workshop for A'Corda, a non-profit summer camp association."],
-    cta: { label: 'Coach', href: '/what-i-do/improver' },
+    cta: { label: 'Coach', href: '/teams/workshops#improver' },
     image: acorda,
     imageAlt:
       'A facilitator stands by a screen while participants seated around classroom tables listen, smiling',

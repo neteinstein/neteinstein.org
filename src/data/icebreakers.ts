@@ -1,5 +1,5 @@
 /**
- * /teams/icebreakers — the icebreakers from Pedro Vicente's "Team icebreakers"
+ * /teams/workshops — the icebreakers from Pedro Vicente's "Team icebreakers"
  * article (https://medium.com/code-procedure-and-rants/team-icebreakers-7c4996f7642c),
  * as cards in the /games guide's shape so they share its `GameFilter`. Each
  * card's `goal` is the article's "When to use it?"; `where` drives the

@@ -14,7 +14,7 @@
 export interface NavItem {
   label: string;
   /**
-   * Omitted for pure groups ("What I do", "Teams", "Apps", "Hobbies", "Porto") — the Google
+   * Omitted for pure groups ("What I do", "Training", "Apps", "Hobbies", "Porto") — the Google
    * Sites original had no page at those paths, so neither do we.
    */
   href?: string;
@@ -70,12 +70,11 @@ export const NAV: NavItem[] = [
     ],
   },
   {
-    label: 'Teams',
+    label: 'Training',
     children: [
-      // Kept at its original URL: it moved in the menu, not on the site.
-      { label: 'Improver', href: '/what-i-do/improver' },
-      { label: 'Team Icebreakers', href: '/teams/icebreakers' },
-      { label: 'Workshops', href: '/teams/workshops' },
+      { label: 'AI Training', href: 'https://training.pedrovicente.pt' },
+      // Also holds the former Improver and Team Icebreakers pages.
+      { label: 'Leadership, Teams & Feedback', href: '/teams/workshops' },
     ],
   },
   {
@@ -159,7 +158,9 @@ export function navPages(): NavLeaf[] {
   return NAV.flatMap((item) => [
     ...(item.href ? [{ label: item.label, href: item.href }] : []),
     ...(item.children ?? []),
-  ]).concat(DONATE, PRIVACY, PRIVACY_POLICIES);
+  ])
+    .filter((page) => page.href.startsWith('/'))
+    .concat(DONATE, PRIVACY, PRIVACY_POLICIES);
 }
 
 /**
