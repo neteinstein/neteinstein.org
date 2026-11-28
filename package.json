@@ -70,7 +70,8 @@
     "prettier-plugin-tailwindcss": "^0.8.1",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.73.0",
-    "vitest": "5.1.1"
+    "vitest": "5.1.1",
+    "wrangler": "4.160.0"
   },
   "overrides": {
     "eslint-plugin-jsx-a11y": {
