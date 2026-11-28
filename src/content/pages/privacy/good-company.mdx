@@ -1,0 +1,148 @@
+---
+title: 'Good Company'
+description: 'Privacy policy for Good Company: what data it handles, where it is kept and who to contact.'
+---
+
+**Effective date:** November 28, 2026
+
+Good Company ("the App", "we", "us") is an Android app developed by Pedro Vicente (neteinstein). It is a little CRM for friendship: it helps you remember what your friends love, their kids' birthdays and the last time you saw each other, and gives you a gentle nudge before it has been too long. This policy covers the version of the App published on Google Play (`org.goodcompany.app`).
+
+**The short version:** we run no server and there is no account. Everything you add about your friends and your meetups is stored on your phone. Nothing leaves it unless **you** turn on one of three optional features: AI ideas (with **your own** Anthropic API key), Google Drive backup (encrypted on your phone, to **your own** Drive), and the blog or newsletter feeds you follow for a friend. We never receive any of it.
+
+## At a glance
+
+| Question                                                       | Answer                                                                                                                                                 |
+| -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Do we run a server that receives your data?                    | **No.** We do not operate one, and there is no account or login                                                                                        |
+| Where is your data kept?                                       | On your phone, in the App's private storage                                                                                                            |
+| Does the App read your whole address book?                     | **No.** You pick people with Android's own contact picker, and the App only sees the people you pick                                                   |
+| Does the App read your SMS, call log, WhatsApp or other chats? | **No.** You can import a WhatsApp chat export you made yourself, for one friend at a time                                                              |
+| Is anything sent to an AI?                                     | Only if **you** turn on AI ideas and enter your own Anthropic API key. Then the details a request needs go to Anthropic, on your own Anthropic account |
+| Can we or Google read your Drive backups?                      | **No.** They are encrypted on your phone with a password only you know                                                                                 |
+| Is your data sold, rented or used for advertising?             | **No.** The App has no ads and does not use your advertising ID                                                                                        |
+| Does the App send analytics or crash reports?                  | **No** (Section 7)                                                                                                                                     |
+
+## 1. What you keep in the App
+
+Everything below is typed, picked or imported by you, and is stored only on your phone:
+
+- **People:** names, phone numbers, email addresses, birthdays and a small photo thumbnail of the people you pick from your contacts or import from a `.vcf` file, and whatever you add about them: closeness, catch-up rhythm, likes and dislikes, kids and relatives, work, where they live, important moments, news, notes (with photo or video thumbnails you choose), gift ideas and gift lists with budgets, and the blogs or feeds you follow for them.
+- **Your time together:** meetups, calls, messages and other contacts you log, with the date, activity, an optional note and an optional place; saved groups ("circles"); plans and reminders.
+- **Things you share into the App:** a link, text, a map location or a screenshot you send with "Share → Good Company", saved on a friend's or a circle's page. The App never opens a shared link itself.
+- **Chat imports:** if you import a WhatsApp chat export for a friend, the App reads it on your phone to record when you were in touch, and keeps a few recent lines as context.
+- **Settings:** your preferences, your home area (if you type one, for "events near you"), your Anthropic API key (if you enter one) and the key that encrypts your backups.
+
+You can see, change and delete all of it in the App. A sample set of fictional friends, if you choose to explore with it, can be removed in Settings.
+
+## 2. Contacts, calendar and location
+
+**Contacts.** The App does not ask for permission to read your contacts. You add people with Android's system contact picker, which gives the App only the people you pick: their name, numbers, email addresses, birthday and photo. Nothing is written back to your contacts.
+
+**Calendar (off unless you turn it on).** Calendar suggestions read events from the calendars **you** tick, to suggest logging a meetup after an event with a friend. Events are read on your phone only: they are never stored, never backed up and never sent to the AI. The App keeps only your answers (for example "No" for an event), as event identifiers.
+
+**Location (optional).** When you tap "Use my location" while logging a meetup or a check-in, the App reads your phone's location to attach the place and to recognise places you have named. Your location is used and stored on your phone only. The App never sends it to a map, search or geocoding service, or anywhere else.
+
+## 3. AI ideas (off unless you turn it on)
+
+AI features are **off** on a fresh install. They only work after you turn them on in Settings → AI ideas and enter **your own** Anthropic API key. The App has no AI account or key of its own.
+
+**What they do.** Talking points and news for a friend, weekly plans with events near you that match the tastes of the friends you opt in, gift and birthday-message ideas, and reading a post or screenshot you shared into the App. Weekly plans run once a week in the background while they are on; everything else runs when you tap it.
+
+**What is sent.** Each request goes from your phone **directly** to Anthropic's API (`api.anthropic.com`), over HTTPS, signed with your key. It contains only what that request needs, for the friends involved: their name, tastes, kids, family, work, where they live, news, and notes from recent conversations, meetups and imported chats; your typed home area (for weekly plans); the App's language; and, only when you ask the AI to read it, the image you shared. To find news and events, Anthropic's service may search the web.
+
+**What is never sent:** your calendar, your location, phone numbers, email addresses, your API key (other than as the login for your own requests) or your backup key.
+
+Because the requests use your key, they are processed under **your** agreement with Anthropic, and Anthropic's [Privacy Policy](https://www.anthropic.com/legal/privacy) applies to them. We never see them or their answers. You can turn AI off at any time, which stops all requests, and delete or revoke your key in the Anthropic Console.
+
+## 4. Google Drive backup and export (off unless you turn it on)
+
+**Encrypted on your phone.** Every backup, to Google Drive or as a file, is encrypted on your phone before it is saved, with a password you set (AES-256 with a key derived from your password; a recovery key is shown once for you to keep). Without your password or recovery key, nobody, including us and Google, can read it or recover it. A backup never contains your API key or your backup key.
+
+**Google Drive.** If you sign in to Google in Settings → Your data → Google Drive, the App saves its encrypted backup in its private folder in **your own** Google Drive. It asks Google only for access to that private folder and to files it creates itself, so it cannot see the rest of your Drive. Your phone talks directly to Google; nothing passes through us. Automatic backups run in the background (daily by default, or weekly), and you can turn them off. Google's [Privacy Policy](https://policies.google.com/privacy) applies to your Drive.
+
+**Export file.** "Export backup" creates the same encrypted file and hands it to Android's share sheet; **you** choose where it goes. We never receive a copy.
+
+## 5. Blogs and feeds you follow
+
+If you add a blog, newsletter or other feed to a friend's page, your phone fetches that feed directly from its website, at most about once a day when you open the App. The request contains nothing about you or your friends; like any website, the site sees your phone's IP address.
+
+## 6. What leaves your phone
+
+This is the complete list:
+
+| What                                         | Where it goes                                                                                | When                                                         |
+| -------------------------------------------- | -------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
+| The details an AI request needs (Section 3)  | Anthropic, on your own account                                                               | Only with AI ideas on, when you use them or for weekly plans |
+| Your encrypted backup                        | **Your own** Google Drive, in the App's private folder                                       | Only with Drive backup on                                    |
+| Your encrypted export file                   | Wherever **you** send it from Android's share sheet                                          | Only when you tap Export                                     |
+| A request for a feed you follow              | That feed's website                                                                          | Only for feeds you added                                     |
+| Messages and invitations you choose to send  | The app you pick (WhatsApp, your SMS app, email, the share sheet), then the people you chose | Only when you tap Send, and you see the text first           |
+| Plans you add to your calendar               | Your phone's calendar app                                                                    | Only when you tap "Add to calendar"                          |
+| The App's data, when you move to a new phone | Your new phone, through Android's device-to-device transfer                                  | Only if you transfer your apps                               |
+
+The App's data is **not** included in Android's cloud backup to your Google account: the App opts out of it, so friends' details and your API key do not end up in a backup we cannot encrypt.
+
+## 7. Analytics and diagnostics
+
+The App does not send usage statistics or crash reports. It includes Google's Firebase library, but analytics collection and advertising-ID collection are switched off, the advertising-ID permission is removed, and the App records no analytics events. If this ever changes, it will be something you choose to turn on, and this policy will be updated first.
+
+## 8. Notifications, widget and app lock
+
+Reminders, birthday heads-ups and catch-up nudges are **local notifications**, planned on your phone; nothing is scheduled on a server. The "Who's next" home-screen widget and app-icon shortcuts show names from your data on your phone. With **private notifications** or **app lock** on, notifications on the lock screen hide names, the widget hides photos and shortcuts show nobody. App lock uses Android's own fingerprint, face or PIN check; the App never sees your biometric data.
+
+## 9. Permissions and why the App needs them
+
+Each permission is asked for only when a feature needs it, and none of them gives **us** access to your data.
+
+| Permission                                        | Why                                                                                   |
+| ------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| `INTERNET`                                        | AI ideas, Google Drive backup and the feeds you follow. Nothing else uses the network |
+| `ACCESS_FINE_LOCATION` / `ACCESS_COARSE_LOCATION` | Attach the place to a meetup or check-in when you tap "Use my location". Optional     |
+| `READ_CALENDAR`                                   | Calendar suggestions, only for the calendars you tick. Optional and off by default    |
+| `POST_NOTIFICATIONS`                              | Birthdays, reminders, plans and catch-up nudges                                       |
+| `USE_BIOMETRIC`                                   | The optional app lock                                                                 |
+
+The App has **no** permission to read your contacts, call log or SMS, and does not use the advertising ID.
+
+## 10. What we do not do
+
+- We do not run a server, and there is no account or login.
+- We do not receive your friends' details, your notes, your meetups, your backups or your API key.
+- We do not include advertising SDKs or show ads.
+- We do not sell, rent or share your data for marketing.
+
+## 11. Security
+
+Your data stays in the App's private storage on your phone. Backups are encrypted on your phone before they leave it (Section 4). Connections to Anthropic and Google use HTTPS. The App's data is kept out of Android's cloud backup. You can add an app lock and hide names in notifications. Your API key and backup key are kept in the App's private storage, which other apps cannot read.
+
+## 12. Keeping and deleting data
+
+Data on your phone stays until you delete it in the App, clear the App's storage or uninstall it. To delete everything:
+
+- **On your phone:** delete people in the App, or clear the App's storage (Android Settings → Apps → Good Company → Storage → Clear storage), or uninstall it.
+- **In Google Drive:** turn off Drive backup, then delete the App's hidden data (Google Drive → Settings → Manage apps → Good Company → Delete hidden app data). An export file you saved elsewhere stays until you delete it.
+- **At Anthropic:** delete or revoke your API key in the Anthropic Console. AI requests are kept by Anthropic under its own retention policy, on your account.
+
+## 13. Your choices and rights
+
+- **AI ideas:** off by default; turn them off at any time in Settings → AI ideas, and choose per friend whether they are included in weekly plans.
+- **Drive backup:** off by default; turn it off or change how often it runs in Settings → Your data.
+- **Calendar and location:** optional; revoke either permission in Android Settings and the rest of the App keeps working.
+- **Notifications:** choose which ones you get, or turn them all off, in Settings → Notifications.
+- **Everything:** uninstall the App to remove all of its data from your phone.
+
+Depending on where you live (for example under the GDPR or the CCPA), you may have rights to access, correct, export or delete your data. Everything the App stores is on your phone or in your own Google Drive and Anthropic accounts, under your control. For any question, contact us using the details below.
+
+**About your friends' details.** The App is a personal address book: what you note about the people in your life is kept for your own personal use, on your phone. If you use AI ideas, think about what you are comfortable sending about them.
+
+## 14. Children
+
+The App is not directed at children under 13, and we do not knowingly collect personal data from children. Details you note about your friends' kids (for example names and birthdays) stay on your phone like everything else.
+
+## 15. Changes to this policy
+
+We may update this policy as the App changes. Updates are published at this same address with a new effective date.
+
+## 16. Contact
+
+Questions about this policy or your data? Email **play-store-neteinstein@googlegroups.com**.

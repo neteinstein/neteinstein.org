@@ -192,7 +192,14 @@ const goodCompanyApp: AppListing = {
   icon: goodCompanyIcon,
   platform: 'Android, iOS, Web',
   status: 'Alpha Testing',
-  links: [{ store: 'github', href: 'https://github.com/neteinstein/Good-Company' }],
+  privacy: '/privacy/good-company',
+  links: [
+    {
+      store: 'google-play',
+      href: 'https://play.google.com/store/apps/details?id=org.goodcompany.app',
+    },
+    { store: 'github', href: 'https://github.com/neteinstein/Good-Company' },
+  ],
 };
 
 const perfsentientApp: AppListing = {
