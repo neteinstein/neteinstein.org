@@ -184,7 +184,7 @@ const goodCompanyApp: AppListing = {
   id: 'good-company',
   title: 'Good Company',
   description: [
-    "A little CRM for friendship: remember what your friends love, their kids' birthdays and the last time you saw each other, and get a gentle nudge before it's been too long.",
+    "Original idea and partnership with José Fonseca: a little CRM for friendship: remember what your friends love, their kids' birthdays and the last time you saw each other, and get a gentle nudge before it's been too long.",
   ],
   image: goodCompany,
   imageAlt:
