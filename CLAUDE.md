@@ -122,7 +122,9 @@ Every route under `src/pages/` maps to a URL that exists on the Google Sites
 original, except `/friend-apps`, `/my-games`, `/donate` (linked from the footer, not the header),
 `/teams/icebreakers` and `/teams/workshops` (new, no original), `/privacy` and
 `/privacy/<app>` (moved from the separate `neteinstein-privacy-policies` Google Site, same
-slugs; linked from each app's card, not the header) and `/games`, which replaced `/tools` (now a redirect; its twin
+slugs; linked from each app's card, not the header), `/child-safety/<app>` (new: the child
+safety standards Google Play requires of social and dating apps, listed in `CHILD_SAFETY_STANDARDS`
+in `src/config/site.ts` and linked from the app's card) and `/games`, which replaced `/tools` (now a redirect; its twin
 `tools/index.html` is written at build time so the static server finds it next to
 the `tools/` directory; `/tools/loopgain` redirects to `/my-apps#loopgain`). If a route must move, add
 an entry to `redirects` in `astro.config.mjs` in the same change. Each entry is served as a real
@@ -132,7 +134,8 @@ an entry to `redirects` in `astro.config.mjs` in the same change. Each entry is 
 
 The app store listings (Google Play, Chrome Web Store, Firefox Add-ons)
 link to `/privacy/<app>` (listed in `PRIVACY_POLICIES` in
-`src/config/site.ts`) and to `/privacy`. A broken link there can get a
+`src/config/site.ts`) and to `/privacy`. The Play Console also links to
+`/child-safety/<app>` (`CHILD_SAFETY_STANDARDS`); the same rules apply to those. A broken link there can get a
 listing rejected or pulled, and only the owner can update a listing.
 
 - **Never rename, move or remove a privacy policy URL without asking the

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { PRIVACY, PRIVACY_POLICIES } from '../../src/config/site';
+import { CHILD_SAFETY_STANDARDS, PRIVACY, PRIVACY_POLICIES } from '../../src/config/site';
 
 /**
  * The app stores (Google Play, the Chrome Web Store, Firefox Add-ons…) link to
@@ -25,10 +25,16 @@ const PUBLISHED = [
   '/privacy/gamebox-app',
   '/privacy/dashface-watch-face',
   '/privacy/good-company',
+  // Child safety standards, linked from the Play Console for apps in the social category.
+  '/child-safety/good-company',
 ];
 
 describe('privacy policy URLs linked from the app stores', () => {
-  const live = new Set([PRIVACY.href, ...PRIVACY_POLICIES.map((policy) => policy.href)]);
+  const live = new Set([
+    PRIVACY.href,
+    ...PRIVACY_POLICIES.map((policy) => policy.href),
+    ...CHILD_SAFETY_STANDARDS.map((standards) => standards.href),
+  ]);
 
   it.each(PUBLISHED)('%s still exists', (url) => {
     expect(

@@ -192,6 +192,7 @@ const goodCompanyApp: AppListing = {
   icon: goodCompanyIcon,
   platform: 'Android, iOS, Web',
   privacy: '/privacy/good-company',
+  childSafety: '/child-safety/good-company',
   links: [
     {
       store: 'google-play',
