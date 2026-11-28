@@ -600,7 +600,7 @@ export const appPlatforms: AppPlatform[] = [
         id: 'utils',
         title: 'Utils',
         category: 'UtilitiesApplication',
-        apps: [goodCompanyApp, perfsentientApp, smsToolbox, privateDnsApp],
+        apps: [goodCompanyApp, smsToolbox, privateDnsApp, perfsentientApp, allowedNamesApp],
       },
       {
         id: 'finance',
@@ -608,7 +608,6 @@ export const appPlatforms: AppPlatform[] = [
         category: 'FinanceApplication',
         apps: [invoice2gdriveApp, netWorthApp],
       },
-      { id: 'trivia', title: 'Trivia', category: 'ReferenceApplication', apps: [allowedNamesApp] },
     ],
   },
   {
@@ -628,16 +627,10 @@ export const appPlatforms: AppPlatform[] = [
     title: 'My macOS Apps',
     groups: [
       {
-        id: 'work',
-        title: 'Work Tools',
-        category: 'BusinessApplication',
-        apps: [calendarHubApp],
-      },
-      {
         id: 'macos-utils',
         title: 'Utils',
         category: 'UtilitiesApplication',
-        apps: [privateDnsMacosApp, bedtimeApp],
+        apps: [calendarHubApp, bedtimeApp, privateDnsMacosApp],
       },
     ],
   },
@@ -658,22 +651,10 @@ export const appPlatforms: AppPlatform[] = [
     title: 'My AI Apps',
     groups: [
       {
-        id: 'podcast-tools',
-        title: 'Podcast Tools',
-        category: 'MultimediaApplication',
-        apps: [podcastShortsApp],
-      },
-      {
-        id: 'prompts',
-        title: 'Prompts',
-        category: 'LifestyleApplication',
-        apps: [promptsCollectionApp],
-      },
-      {
-        id: 'software-development',
-        title: 'Software Development',
+        id: 'skills-on-steroids',
+        title: 'Skills on Steroids',
         category: 'DeveloperApplication',
-        apps: [especApp],
+        apps: [especApp, podcastShortsApp, promptsCollectionApp],
       },
     ],
   },
