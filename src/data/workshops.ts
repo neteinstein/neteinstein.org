@@ -13,7 +13,7 @@ import type { ImproverImage, WorkshopTheme, WorkshopToolbox } from './types';
 import circle from '../assets/what-i-do/improver/workshop-circle.webp';
 
 /** The Improver page's LoopGain chapter, with the app, the deck and the video. */
-const LOOPGAIN = '/what-i-do/improver#feedback';
+const LOOPGAIN = '/teams/feedback#loopgain';
 
 export const photo: ImproverImage = {
   image: circle,

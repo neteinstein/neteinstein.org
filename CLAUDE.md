@@ -16,7 +16,7 @@ requirement**.
   on scroll down, `src/scripts/video-embed.ts` for `VideoEmbed` and the app
   banners, the home page's cookie button, the hero video's buttons in
   `PageHero.astro`, the /games PDF counter in `PdfCount.astro`, `src/scripts/slide-deck.ts` for
-  the feedback talk deck on /what-i-do/improver). Do not reach for a React component because it feels
+  the feedback talk deck on /teams/feedback). Do not reach for a React component because it feels
   familiar; check whether an `.astro` component does the job first.
 - **Content is data, not markup.** Prose goes in `src/content/pages/*.mdx`
   (schema in `src/content.config.ts`); structured lists go in `src/data/*.ts`
@@ -120,7 +120,7 @@ which always wins.
 
 Every route under `src/pages/` maps to a URL that exists on the Google Sites
 original, except `/friend-apps`, `/my-games`, `/donate` (linked from the footer, not the header),
-`/teams/workshops` (new, no original; it now also holds the former `/what-i-do/improver` and `/teams/icebreakers`, which redirect to its `#improver` and `#icebreakers` sections), `/privacy` and
+`/teams/feedback` (new, no original; the LoopGain feedback and family chapters of the former `/what-i-do/improver`), `/teams/workshops` (new, no original; it now also holds the former `/what-i-do/improver` and `/teams/icebreakers`, which redirect to its `#improver` and `#icebreakers` sections), `/privacy` and
 `/privacy/<app>` (moved from the separate `neteinstein-privacy-policies` Google Site, same
 slugs; linked from each app's card, not the header), `/child-safety/<app>` (new: the child
 safety standards Google Play requires of social and dating apps, listed in `CHILD_SAFETY_STANDARDS`

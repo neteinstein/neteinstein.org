@@ -58,9 +58,9 @@ test('the Porto guide search filters the places', async ({ page }) => {
   await expect(count).toContainText(`${total} / ${total}`);
 });
 
-test.describe('the feedback talk deck on /teams/workshops', () => {
+test.describe('the feedback talk deck on /teams/feedback', () => {
   test('steps through its slides, opening reveals before moving on', async ({ page }) => {
-    await page.goto('/teams/workshops');
+    await page.goto('/teams/feedback');
     const deck = page.locator('[data-deck]');
     const slides = deck.locator('[data-deck-slide]');
     const counter = deck.locator('[data-deck-current]');
@@ -106,7 +106,7 @@ test.describe('the feedback talk deck on /teams/workshops', () => {
   });
 
   test('recomputes the session length for the team size', async ({ page }) => {
-    await page.goto('/teams/workshops');
+    await page.goto('/teams/feedback');
     const timer = page.locator('[data-deck-timer]');
     const total = timer.locator('[data-deck-total]');
     const slider = timer.locator('input[type="range"]');

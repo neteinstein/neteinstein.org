@@ -74,7 +74,8 @@ export const NAV: NavItem[] = [
     children: [
       { label: 'AI Training', href: 'https://training.pedrovicente.pt' },
       // Also holds the former Improver and Team Icebreakers pages.
-      { label: 'Leadership, Teams & Feedback', href: '/teams/workshops' },
+      { label: 'Leadership & Teams', href: '/teams/workshops' },
+      { label: 'Feedback', href: '/teams/feedback' },
     ],
   },
   {
