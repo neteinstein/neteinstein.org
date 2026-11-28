@@ -24,6 +24,7 @@ const PUBLISHED = [
   '/privacy/perfsentient',
   '/privacy/gamebox-app',
   '/privacy/dashface-watch-face',
+  '/privacy/good-company',
 ];
 
 describe('privacy policy URLs linked from the app stores', () => {

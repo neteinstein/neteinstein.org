@@ -191,8 +191,14 @@ const goodCompanyApp: AppListing = {
     "Good Company banner: five phones showing the home screen, a friend's page, the I'm with… check-in, the Coming up agenda in dark mode and AI ideas",
   icon: goodCompanyIcon,
   platform: 'Android, iOS, Web',
-  status: 'Alpha Testing',
-  links: [{ store: 'github', href: 'https://github.com/neteinstein/Good-Company' }],
+  privacy: '/privacy/good-company',
+  links: [
+    {
+      store: 'google-play',
+      href: 'https://play.google.com/store/apps/details?id=org.goodcompany.app',
+    },
+    { store: 'github', href: 'https://github.com/neteinstein/Good-Company' },
+  ],
 };
 
 const perfsentientApp: AppListing = {
