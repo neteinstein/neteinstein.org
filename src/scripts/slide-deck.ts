@@ -1,5 +1,5 @@
 /**
- * The feedback talk deck on /teams/workshops (`FeedbackTalk.astro`). The
+ * The feedback talk deck on /teams/feedback (`FeedbackTalk.astro`). The
  * slides are a scroll-snapping strip that already works on its own — swipe,
  * scroll, or follow a chapter tab — so this only layers controls on top:
  *

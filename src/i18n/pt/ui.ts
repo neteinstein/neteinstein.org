@@ -18,7 +18,7 @@ export const ui: Catalog = {
   'Why?': 'Porquê?',
   Training: 'Formação',
   'AI Training': 'Formação em IA',
-  'Leadership, Teams & Feedback': 'Liderança, Equipas & Feedback',
+  'Leadership & Teams': 'Liderança & Equipas',
   Teams: 'Equipas',
   Improver: 'Improver',
   'Team Icebreakers': 'Quebra-gelos de Equipa',

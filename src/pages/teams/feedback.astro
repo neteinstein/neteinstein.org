@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import Chapter from '../../components/improver/Chapter.astro';
+import ChapterIndex from '../../components/improver/ChapterIndex.astro';
+import FeedbackStory from '../../components/improver/FeedbackStory.astro';
+import FeedbackMedia from '../../components/improver/FeedbackMedia.astro';
+import FeedbackTalk from '../../components/improver/FeedbackTalk.astro';
+import FamilyPanel from '../../components/improver/FamilyPanel.astro';
+import * as improver from '../../data/improver';
+import { feedbackTalk } from '../../data/feedback-talk';
+import { useI18n } from '../../i18n';
+import { getPage } from '../../i18n/content';
+
+/**
+ * /teams/feedback — the feedback half of what used to be /what-i-do/improver:
+ * LoopGain feedback (story, video, deck and the talk) and LoopGain Family.
+ */
+const { locale, localize } = useI18n(Astro);
+const { family, feedback } = localize(improver);
+const talk = localize(feedbackTalk);
+const loopgain = { ...feedback, id: 'loopgain' };
+const entry = await getPage('feedback', locale);
+const page = entry.data;
+---
+
+<BaseLayout title={page.metaTitle ?? page.title} description={page.description}>
+  <PageHero title={page.title} eyebrow={page.eyebrow} highlight={page.highlight} lead={page.lead}>
+    <ChapterIndex chapters={[loopgain, family]} />
+  </PageHero>
+
+  <Chapter chapter={loopgain} index={1}>
+    <FeedbackStory feedback={loopgain} />
+    <Fragment slot="wide">
+      <FeedbackMedia video={loopgain.video} deck={loopgain.deck} />
+      <div class="mt-14 sm:mt-20">
+        <FeedbackTalk talk={talk} />
+      </div>
+    </Fragment>
+  </Chapter>
+
+  <Chapter chapter={family} index={2}>
+    <FamilyPanel family={family} />
+  </Chapter>
+</BaseLayout>
