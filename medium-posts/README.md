@@ -6,4 +6,7 @@ They are written only from what the site already says about each app (`src/data/
 
 Medium has no public API for creating posts any more, so these are for pasting: Medium's editor accepts Markdown pasted from a file, or use "Import a story" with the page URL.
 
-The /my-games apps (GameBox, MathClash, Memory Clash, Pensatempo, Halloween Minder, Moral Hazard) are not included.
+Two roundup posts cover everything in one go:
+
+- `roundup-all-apps.md`: every app on /my-apps, grouped by platform.
+- `roundup-all-games.md`: every game on /my-games (GameBox, MathClash, Memory Clash, Pensatempo, Halloween Minder, Moral Hazard).
