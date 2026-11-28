@@ -48,7 +48,6 @@ const tempusRemediumApp: AppListing = {
   icon: tempusRemediumIcon,
   /** English demo; the Portuguese one is its catalogue entry. */
   video: 'P1bkwbA3uXU',
-  privacy: '/privacy/tempus-remedium',
   links: [
     {
       store: 'google-play',
