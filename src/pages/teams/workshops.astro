@@ -8,25 +8,50 @@ import ButtonLink from '../../components/ButtonLink.astro';
 import Chapter from '../../components/improver/Chapter.astro';
 import ChapterIndex from '../../components/improver/ChapterIndex.astro';
 import WorkshopContact from '../../components/improver/WorkshopContact.astro';
+import TeamNote from '../../components/improver/TeamNote.astro';
+import FeedbackStory from '../../components/improver/FeedbackStory.astro';
+import FeedbackMedia from '../../components/improver/FeedbackMedia.astro';
+import WorkshopModules from '../../components/improver/WorkshopModules.astro';
+import VerbMarquee from '../../components/improver/VerbMarquee.astro';
+import PhotoMosaic from '../../components/improver/PhotoMosaic.astro';
+import FamilyPanel from '../../components/improver/FamilyPanel.astro';
+import FeedbackTalk from '../../components/improver/FeedbackTalk.astro';
+import IcebreakersGuide from '../../components/teams/IcebreakersGuide.astro';
 import ThemeChapter from '../../components/workshops/ThemeChapter.astro';
 import ToolboxSet from '../../components/workshops/ToolboxSet.astro';
 import * as workshops from '../../data/workshops';
 import * as improver from '../../data/improver';
+import { feedbackTalk } from '../../data/feedback-talk';
 import { useI18n } from '../../i18n';
 import { getPage } from '../../i18n/content';
 
 /**
- * /teams/workshops — the full-day team workshop: the day in a few lines,
- * then its three themes (leadership, best practices, feedback) as numbered
- * chapters, each with a few of its games and what they are for, and the
- * wider toolbox of games and experiments as a fourth. It closes on the
- * Improver page's workshop form, so a team can ask for one here.
+ * /teams/workshops — Leadership, Teams & Feedback: the full-day team
+ * workshop (the day in a few lines, its three themes as numbered chapters
+ * and the wider toolbox of games), then the team icebreakers guide and the
+ * rest of what used to be /what-i-do/improver (the Improver title, the Improve
+ * Teams workshops, LoopGain feedback and LoopGain Family). It closes on the
+ * workshop form, so a team can ask for one here.
  */
 const { t, locale, localize } = useI18n(Astro);
 const { photo, themes, toolbox } = localize(workshops);
-const { workshops: contact } = localize(improver);
+const { workshops: contact, family } = localize(improver);
+const talk = localize(feedbackTalk);
+// The Improver chapters keep their content; ids are renamed where the two pages collided.
+const intro = { ...localize(improver).intro };
+const improveTeams = { ...contact, id: 'improve-teams' };
+const loopgain = { ...localize(improver).feedback, id: 'loopgain' };
+const icebreakersChapter = {
+  id: 'icebreakers',
+  eyebrow: t('Before you start'),
+  title: t('Team Icebreakers'),
+};
+const chapters = [...themes, toolbox, icebreakersChapter, intro, improveTeams, loopgain, family];
+const afterIcebreakers = themes.length + 2;
 const entry = await getPage('workshops', locale);
 const { Content } = await render(entry);
+const improverEntry = await getPage('improver', locale);
+const { Content: ImproverContent } = await render(improverEntry);
 const page = entry.data;
 
 const activities =
@@ -48,7 +73,7 @@ const facts = [
     image={photo.image}
     imageAlt={photo.alt}
   >
-    <ChapterIndex chapters={[...themes, toolbox]} />
+    <ChapterIndex chapters={chapters} />
     <ButtonLink slot="actions" href="#book" size="lg" trailing="arrow-down">
       {t('Bring it to your team')}
     </ButtonLink>
@@ -94,6 +119,52 @@ const facts = [
         <ToolboxSet set={set} />
       ))}
     </Fragment>
+  </Chapter>
+
+  <IcebreakersGuide />
+
+  <Chapter chapter={intro} index={afterIcebreakers}>
+    <div data-reveal>
+      <Prose class="text-muted">
+        <ImproverContent />
+      </Prose>
+    </div>
+    <TeamNote card={intro.card} tagline={intro.tagline} />
+  </Chapter>
+
+  <Chapter chapter={improveTeams} index={afterIcebreakers + 1} tightWide>
+    <div class="text-muted max-w-3xl space-y-5 text-lg leading-relaxed text-pretty" data-reveal>
+      {improveTeams.intro.map((paragraph) => (
+        <p>{paragraph}</p>
+      ))}
+      <p class="text-fg font-medium">{improveTeams.modulesIntro}</p>
+    </div>
+    <Fragment slot="wide">
+      <WorkshopModules groups={improveTeams.modules} />
+      <div class="mt-14 sm:mt-20">
+        <VerbMarquee verbs={improveTeams.verbs} />
+      </div>
+      <div class="mt-10 sm:mt-14">
+        <PhotoMosaic
+          photos={improveTeams.photos}
+          label={t('Photos from Improve Teams workshops')}
+        />
+      </div>
+    </Fragment>
+  </Chapter>
+
+  <Chapter chapter={loopgain} index={afterIcebreakers + 2}>
+    <FeedbackStory feedback={loopgain} />
+    <Fragment slot="wide">
+      <FeedbackMedia video={loopgain.video} deck={loopgain.deck} />
+      <div class="mt-14 sm:mt-20">
+        <FeedbackTalk talk={talk} />
+      </div>
+    </Fragment>
+  </Chapter>
+
+  <Chapter chapter={family} index={afterIcebreakers + 3}>
+    <FamilyPanel family={family} />
   </Chapter>
 
   <Section

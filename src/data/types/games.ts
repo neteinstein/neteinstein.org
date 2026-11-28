@@ -4,7 +4,7 @@ import type { LinkRef } from './shared';
 
 /**
  * Where a game can be played; drives the guide's second filter row —
- * indoor/outdoor on /games, remote/in person on /teams/icebreakers.
+ * indoor/outdoor on /games, remote/in person on /teams/workshops.
  */
 export type GameSetting = 'indoor' | 'outdoor' | 'remote' | 'in-person';
 
