@@ -1,6 +1,6 @@
 # Perfsentient: a watchdog for the apps that slow down your phone
 
-*Find the apps that drain your battery, show pop-up ads or hide their icon. All on the device, with no internet permission.*
+_Find the apps that drain your battery, show pop-up ads or hide their icon. All on the device, with no internet permission._
 
 Every phone has one: an app that quietly eats the battery, throws ads over other apps, or has hidden its own icon so you can't find it to remove it. Perfsentient is built to catch them.
 

@@ -1,6 +1,6 @@
 # Net Worth: family finances, together (now in beta)
 
-*Import your bank statements, see where the money went, catch spending spikes early and look years ahead.*
+_Import your bank statements, see where the money went, catch spending spikes early and look years ahead._
 
 Most budgeting apps want you to hand over your bank logins and keep your data on their servers. Net Worth takes a different route: your data stays in your own Google Drive.
 

@@ -1,6 +1,6 @@
 # Enterprise Spec Driven Development: when every function has a different AI
 
-*Product defines it in Rovo or M365 Copilot, the ticket is the hand-off and engineering takes it to code in GitHub Copilot. Built at Mindera.*
+_Product defines it in Rovo or M365 Copilot, the ticket is the hand-off and engineering takes it to code in GitHub Copilot. Built at Mindera._
 
 Spec-driven development is a neat idea when one person, one AI and one repository are involved. Inside a company it gets messier: product works in one tool, engineering in another, and each has its own AI assistant. Espec is a workflow for that reality.
 

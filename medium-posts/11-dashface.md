@@ -1,6 +1,6 @@
 # Dashface: your day at a glance, on your wrist
 
-*A battery-friendly Wear OS watch face with no internet access and no analytics.*
+_A battery-friendly Wear OS watch face with no internet access and no analytics._
 
 A watch face is the screen you look at most. Dashface tries to put the useful things on it, without turning your battery into a countdown.
 

@@ -1,6 +1,6 @@
 # Allowed Names in Portugal: the official list, finally easy to search
 
-*The IRN's list of approved first names, in an app you can filter.*
+_The IRN's list of approved first names, in an app you can filter._
 
 In Portugal, you can't give a child just any name. The registry (IRN) keeps an official list of allowed first names, published as a long PDF. If you're expecting a baby, you've probably scrolled through it.
 

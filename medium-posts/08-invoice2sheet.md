@@ -1,6 +1,6 @@
 # Invoice2Sheet: scan the QR code, snap the invoice, and it lands in your Sheet
 
-*A web app that turns Portuguese invoices into rows in your Google Sheet. No typing.*
+_A web app that turns Portuguese invoices into rows in your Google Sheet. No typing._
 
 Every Portuguese invoice carries a QR code with its key data: who issued it, the date, the amounts. Tracking expenses means someone copying that into a spreadsheet by hand. Invoice2Sheet removes the copying.
 

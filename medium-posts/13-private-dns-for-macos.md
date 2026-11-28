@@ -1,6 +1,6 @@
 # Private DNS for macOS: encrypted DNS in one click from the menu bar
 
-*DNS over TLS for every app, with a provider you pick from 24.*
+_DNS over TLS for every app, with a provider you pick from 24._
 
 Your DNS lookups tell anyone on the network which sites you visit, even when the sites themselves use HTTPS. Encrypting them helps, but on a Mac the setting is not exactly one click away. This app makes it one.
 

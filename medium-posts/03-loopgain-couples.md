@@ -1,6 +1,6 @@
 # LoopGain Couples: swipe your way to deeper conversations
 
-*600+ prompts, 5 languages, 100% private.*
+_600+ prompts, 5 languages, 100% private._
 
 After enough years together, it's easy to talk about logistics and nothing else. LoopGain Couples is a deck of prompts you swipe through together to talk about everything else.
 

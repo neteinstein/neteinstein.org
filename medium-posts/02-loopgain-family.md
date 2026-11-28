@@ -1,6 +1,6 @@
 # LoopGain Family: spark deeper conversations with the people you love
 
-*A deck of conversation prompts for the dinner table, the car ride and the campfire.*
+_A deck of conversation prompts for the dinner table, the car ride and the campfire._
 
 "How was school?" "Fine." Most families know this exchange by heart. LoopGain Family is a small app built to break it.
 

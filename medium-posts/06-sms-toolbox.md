@@ -1,13 +1,13 @@
 # SMS Toolbox: back up your texts to your own Gmail, forward them and schedule them
 
-*Backup & restore with your own Gmail, plus forwarding rules and scheduled SMS.*
+_Backup & restore with your own Gmail, plus forwarding rules and scheduled SMS._
 
-It started with a small question: what if the delivery texts for a package could reach my partner automatically? SMS Toolbox grew from that into a set of tools for the texts on your Android phone.
+Ever wanted your package delivery texts to reach your partner automatically? SMS Toolbox is a set of tools for the texts on your Android phone, and that is one of the things it does.
 
 ## What it does
 
 - **Forwarding rules**: automatically forward the messages you choose, like package delivery texts, to someone else. Or anything else.
-- **Backup to Gmail**: back up and restore your texts using *your own* Gmail account, not someone else's server.
+- **Backup to Gmail**: back up and restore your texts using _your own_ Gmail account, not someone else's server.
 - **Scheduled SMS**: write a message now and have it sent later.
 
 ## Why your own Gmail

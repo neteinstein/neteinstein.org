@@ -1,12 +1,12 @@
 # LoopGain Teams: structured feedback sessions that stay timed and kind
 
-*The original feedback game for teams, now as an Android app.*
+_The original feedback game for teams, now as an Android app._
 
 Feedback at work tends to go one of two ways: it never happens, or it happens badly. LoopGain Teams is my attempt at a third way: a structured session, with a timer and a deck of question cards, that keeps the conversation useful and kind.
 
 ## What it is
 
-LoopGain Teams is part of the LoopGain toolbox, the family of apps that grew out of the feedback game I run with teams. The idea is simple: instead of an open-ended "any feedback?", a team works through question cards in turns, each one timed. Everyone gets space to speak, nobody dominates and the structure carries the awkward parts for you.
+LoopGain Teams is part of the LoopGain toolbox: the original feedback game for teams, now as an app. The idea is simple: instead of an open-ended "any feedback?", a team works through question cards in turns, each one timed. Everyone gets space to speak, nobody dominates and the structure carries the awkward parts for you.
 
 ## Why structure helps
 

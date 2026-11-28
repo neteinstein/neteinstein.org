@@ -1,6 +1,6 @@
 # Scam Detector: a browser extension that warns you before a scam gets your money
 
-*For Chrome and Firefox. Everything runs in your browser.*
+_For Chrome and Firefox. Everything runs in your browser._
 
 Scams don't look suspicious any more. A fake login page can be a pixel-perfect copy, and a marketplace "buyer" can be very polite. Scam Detector watches for the patterns underneath.
 

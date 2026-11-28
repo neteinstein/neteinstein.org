@@ -1,6 +1,6 @@
 # AI Podcast Short Editor: one command from full episode to vertical shorts
 
-*Claude picks the moments, the crop follows the speaker and the captions light up word by word. Built at Mindera.*
+_Claude picks the moments, the crop follows the speaker and the captions light up word by word. Built at Mindera._
 
 Turning a long podcast episode into short clips is a lot of scrubbing: find the good bit, cut it, crop it to vertical, caption it. It's the kind of repetitive work that's ideal to hand to a tool.
 

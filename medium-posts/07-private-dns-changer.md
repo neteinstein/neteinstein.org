@@ -1,6 +1,6 @@
 # Private DNS Changer: one tap to turn Android's Private DNS on and off
 
-*Cloudflare, Google, Quad9, AdGuard, Mullvad or your own hostname, from a widget, a tile or the app.*
+_Cloudflare, Google, Quad9, AdGuard, Mullvad or your own hostname, from a widget, a tile or the app._
 
 Android has a Private DNS setting that encrypts your DNS lookups. It's also buried several screens deep in Settings, which is why most people never switch it on, and why anyone who does has to dig whenever they want to change it.
 

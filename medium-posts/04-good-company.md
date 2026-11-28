@@ -1,6 +1,6 @@
 # Good Company: a little CRM for friendship
 
-*Remember what your friends love, and get a nudge before it's been too long.*
+_Remember what your friends love, and get a nudge before it's been too long._
 
 We keep careful track of clients, leads and deals. Our friends get whatever our memory manages. Good Company applies the CRM idea to the people who matter most, minus the sales pitch.
 

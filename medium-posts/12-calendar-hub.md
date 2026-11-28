@@ -1,6 +1,6 @@
 # Calendar Hub: stop colleagues booking you over meetings they can't see
 
-*A tiny macOS menu bar app that copies meetings from your secondary calendars into your main one.*
+_A tiny macOS menu bar app that copies meetings from your secondary calendars into your main one._
 
 If you work with more than one organisation, you live with more than one calendar. Your main calendar says you're free; your client's calendar says you're in a meeting. Someone books you anyway.
 

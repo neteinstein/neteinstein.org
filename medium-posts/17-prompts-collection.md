@@ -1,6 +1,6 @@
 # Prompts Collection: real-world AI prompts that automate everyday life
 
-*Ready to copy, in English and Portuguese.*
+_Ready to copy, in English and Portuguese._
 
 Most prompt libraries are about writing better emails. This one is about the rest of life: dinner, groceries, the things that come round every week.
 

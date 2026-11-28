@@ -1,6 +1,6 @@
 # Bedtime: a menu bar app that winds your Mac down with you
 
-*Sound off, screen warm, Focus on, distracting apps quit. Back to normal in the morning.*
+_Sound off, screen warm, Focus on, distracting apps quit. Back to normal in the morning._
 
 "Just one more email" is rarely one. Bedtime is a small Mac app that does the winding down for you, on a schedule you set, so you don't have to win the argument with yourself every night.
 
