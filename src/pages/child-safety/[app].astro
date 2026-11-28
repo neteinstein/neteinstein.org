@@ -1,0 +1,66 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import Prose from '../../components/Prose.astro';
+import { CHILD_SAFETY_STANDARDS } from '../../config/site';
+import { DEFAULT_LOCALE, LOCALE_INFO, useI18n } from '../../i18n';
+import { getPage } from '../../i18n/content';
+
+/**
+ * One app's child safety standards (`/child-safety/good-company`), which Google
+ * Play requires of apps in the social and dating categories. The text lives in
+ * `src/content/pages/child-safety/<slug>.mdx`; one with no Portuguese version
+ * shows the English one, marked with its language, like the privacy policies.
+ *
+ * The slug arrives as a prop, not a param, so the `/pt` mirror can render this
+ * page as a component.
+ */
+export function getStaticPaths() {
+  return CHILD_SAFETY_STANDARDS.map((standards) => {
+    const app = standards.href.replace(/^\/child-safety\//, '');
+    return { params: { app }, props: { app } };
+  });
+}
+
+interface Props {
+  app: string;
+}
+
+const { app } = Astro.props;
+const { t, locale, localHref } = useI18n(Astro);
+const standards = CHILD_SAFETY_STANDARDS.find((entry) => entry.href === `/child-safety/${app}`)!;
+const entry = await getPage(`child-safety/${app}`, locale);
+const { Content } = await render(entry);
+
+// The language the text is written in: its own, else the locale it was found in.
+const written = entry.data.lang ?? (entry.id.startsWith(`${locale}/`) ? locale : DEFAULT_LOCALE);
+const lang = written === locale ? undefined : LOCALE_INFO[written].tag;
+---
+
+<BaseLayout
+  title={t('{app} child safety standards', { app: standards.label })}
+  description={t(
+    'Child safety standards for {app}: zero tolerance for child sexual abuse and exploitation, and how to report it.',
+    { app: standards.label },
+  )}
+>
+  <PageHero title={standards.label} eyebrow={t('Child safety standards')} />
+
+  <!-- No data-reveal: like a privacy policy, taller than its threshold can ever see. -->
+  <div class="container-page py-6">
+    <Prose>
+      <div lang={lang}>
+        <Content />
+      </div>
+    </Prose>
+    <p class="mt-12 max-w-3xl text-sm">
+      <a
+        href={localHref('/privacy')}
+        class="text-muted hover:text-accent underline decoration-current/40 underline-offset-4 transition-colors"
+      >
+        {t('All privacy policies')}
+      </a>
+    </p>
+  </div>
+</BaseLayout>
