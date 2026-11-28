@@ -34,6 +34,8 @@ export interface AppListing {
   icon: ImageMetadata;
   /** Its privacy policy's page (`/privacy/sms-toolbox`), linked in small print under the badges. */
   privacy?: string;
+  /** Its child safety standards' page (`/child-safety/good-company`), for apps in Play's social or dating categories. Linked next to the privacy policy. */
+  childSafety?: string;
   /** Empty while the app has no public build yet. */
   links: AppStoreLink[];
   /** Where it runs, for search engines, when the links don't say (a GitHub link could be anything). */

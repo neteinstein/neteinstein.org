@@ -192,14 +192,29 @@ const watchUrl = app.video
       <RichText text={app.description} />
     </p>
     {app.links.length > 0 && <StoreBadges app={app.title} links={app.links} class="mt-auto pt-6" />}
-    {app.privacy && (
-      <p class:list={['text-xs', app.links.length > 0 ? 'mt-3' : 'mt-auto pt-6']}>
-        <a
-          href={localHref(app.privacy)}
-          class="text-muted hover:text-accent opacity-70 transition-[color,opacity] hover:opacity-100"
-        >
-          {t('Privacy policy')}
-        </a>
+    {(app.privacy || app.childSafety) && (
+      <p
+        class:list={[
+          'flex flex-wrap gap-x-4 gap-y-1 text-xs',
+          app.links.length > 0 ? 'mt-3' : 'mt-auto pt-6',
+        ]}
+      >
+        {app.privacy && (
+          <a
+            href={localHref(app.privacy)}
+            class="text-muted hover:text-accent opacity-70 transition-[color,opacity] hover:opacity-100"
+          >
+            {t('Privacy policy')}
+          </a>
+        )}
+        {app.childSafety && (
+          <a
+            href={localHref(app.childSafety)}
+            class="text-muted hover:text-accent opacity-70 transition-[color,opacity] hover:opacity-100"
+          >
+            {t('Child safety standards')}
+          </a>
+        )}
       </p>
     )}
   </div>

@@ -135,6 +135,15 @@ export const PRIVACY_POLICIES: NavLeaf[] = [
   { label: 'Good Company', href: '/privacy/good-company' },
 ];
 
+/**
+ * Child safety standards, which Google Play requires of apps in the social and
+ * dating categories. The Play Console links to these URLs: treat them like the
+ * privacy policies' (see "Privacy policy URLs" in CLAUDE.md).
+ */
+export const CHILD_SAFETY_STANDARDS: NavLeaf[] = [
+  { label: 'Good Company', href: '/child-safety/good-company' },
+];
+
 export const SOCIALS: SocialLink[] = [
   {
     label: 'LinkedIn',
@@ -153,14 +162,14 @@ export const SOCIALS: SocialLink[] = [
   },
 ];
 
-/** Every leaf page in the nav, in menu order, then the footer's donate page and the privacy policies. Used by the sitemap and 404 page. */
+/** Every leaf page in the nav, in menu order, then the footer's donate page, the privacy policies and the child safety standards. Used by the sitemap and 404 page. */
 export function navPages(): NavLeaf[] {
   return NAV.flatMap((item) => [
     ...(item.href ? [{ label: item.label, href: item.href }] : []),
     ...(item.children ?? []),
   ])
     .filter((page) => page.href.startsWith('/'))
-    .concat(DONATE, PRIVACY, PRIVACY_POLICIES);
+    .concat(DONATE, PRIVACY, PRIVACY_POLICIES, CHILD_SAFETY_STANDARDS);
 }
 
 /**
