@@ -1,6 +1,7 @@
 /** Shapes for /my-apps, /my-games and /friend-apps. */
 import type { ImageMetadata } from 'astro';
 import type { RichText } from './home';
+import type { Locale } from '../../i18n/config';
 
 /** Where an app can be installed or opened — one store badge each on the original, plus a sideloadable APK for Android apps, GitHub for apps shipped as source, the Chrome Web Store and Firefox Add-ons for extensions and an install guide for macOS apps. */
 export type AppStore = 'google-play' | 'apk' | 'web' | 'github' | 'chrome' | 'firefox' | 'macos';
@@ -46,6 +47,8 @@ export interface AppListing {
   video?: string;
   /** A self-hosted video, played the same way. Its files, best first, as Vite emits them (`?url` imports). */
   videoFile?: { src: string; type: string }[];
+  /** A different `videoFile` for a locale (a Portuguese cut for /pt). Falls back to `videoFile`. */
+  videoFileByLocale?: Partial<Record<Locale, { src: string; type: string }[]>>;
 }
 
 /** A titled section of /my-apps, grouping related apps. */
