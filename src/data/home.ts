@@ -12,8 +12,8 @@ import acorda from '../assets/what-i-do/improver/workshop-classroom.webp';
 import minderaJourneyMap from '../assets/what-i-do/tech-engineer/mindera-journey-map.webp';
 import gamebox from '../assets/my-apps/gamebox-feature.webp';
 import pensatempo from '../assets/my-apps/pensatempo-feature.webp';
-import privateDnsMacos from '../assets/my-apps/private-dns-macos-feature.webp';
 import bedtime from '../assets/my-apps/bedtime-feature.webp';
+import receipt2sheet from '../assets/my-apps/invoice2gdrive-feature.webp';
 
 export const welcome = {
   title: 'Welcome to my little virtual home',
@@ -116,6 +116,24 @@ export const recent: Recent[] = [
   {
     kind: 'New app',
     date: '2026-11',
+    title: 'Receipt2Sheet',
+    href: '/my-apps#invoice2gdrive',
+    description:
+      'Scan a Portuguese invoice: it becomes a row in your Google Sheet and its photo lands in your Drive. Now on Google Play.',
+    image: receipt2sheet,
+    imageAlt:
+      'Receipt2Sheet banner: a receipt-with-a-checkmark app icon, the tagline "Scan the QR code. Snap the invoice. It lands in your Sheet.", the points Portuguese invoice QR codes, A row in your Google Sheet and The photo in your Google Drive, and a receipt with a QR code next to a spreadsheet with a new row',
+    links: [
+      {
+        store: 'google-play',
+        href: 'https://play.google.com/store/apps/details?id=org.neteinstein.receipt2sheet',
+      },
+      { store: 'web', href: 'https://receipt2sheet.pedrovicente.pt/' },
+    ],
+  },
+  {
+    kind: 'New app',
+    date: '2026-11',
     title: 'Bedtime',
     href: '/my-apps#bedtime',
     description:
@@ -159,22 +177,5 @@ export const recent: Recent[] = [
     imageAlt:
       'Pensatempo banner: the app icon, a white die with coloured dots, next to the title and the tagline "Quiz board game, 2–10 players"',
     links: [{ store: 'web', href: 'https://pensatempo.pedrovicente.pt/' }],
-  },
-  {
-    kind: 'New app',
-    date: '2026-11',
-    title: 'Private DNS for macOS',
-    href: '/my-apps#private-dns-macos',
-    description:
-      "Encrypted DNS from your Mac's menu bar: one click and every app looks up sites over TLS.",
-    image: privateDnsMacos,
-    imageAlt:
-      'Private DNS for macOS banner: the title "One click. Encrypted DNS." over a log of DNS lookups now encrypted with Cloudflare, and the menu bar menu showing "Private DNS: Cloudflare" and "Provider is answering"',
-    links: [
-      {
-        store: 'macos',
-        href: 'https://github.com/neteinstein/MacOS-MenuBar-DNS-Changer/blob/main/docs/download.md',
-      },
-    ],
   },
 ];
