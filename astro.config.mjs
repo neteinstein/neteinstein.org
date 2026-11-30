@@ -82,6 +82,9 @@ export default defineConfig({
     '/pt/what-i-do/improver': to('/pt/teams/workshops#improver'),
     '/teams/icebreakers': to('/teams/workshops#icebreakers'),
     '/pt/teams/icebreakers': to('/pt/teams/workshops#icebreakers'),
+    // SMS Toolbox's privacy policy when the app was still "SMS Redirect
+    // Service"; old store-listing mirrors (chrome-stats.com) still link it.
+    '/apps/srs-privacy-policy': to('/privacy/sms-toolbox'),
     '/tools/loopgain': to('/my-apps#loopgain'),
     '/pt/tools/loopgain': to('/pt/my-apps#loopgain'),
   },
