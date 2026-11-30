@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 neteinstein.org
+# 👋 pedrovicente.pt / neteinstein.org
 
 ### Pedro Vicente's little virtual home on the web
 
