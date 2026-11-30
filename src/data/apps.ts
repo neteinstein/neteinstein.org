@@ -221,7 +221,6 @@ const perfsentientApp: AppListing = {
       store: 'google-play',
       href: 'https://play.google.com/store/apps/details?id=org.neteinstein.perfsentient',
     },
-    { store: 'apk', href: 'https://github.com/neteinstein/Perfsentient/releases/latest' },
   ],
   // The 20-second launch video from the repo's README.
   videoFile: [{ src: perfsentientDemoMp4, type: 'video/mp4' }],
