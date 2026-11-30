@@ -50,8 +50,10 @@ import podcastShortsIcon from '../assets/my-apps/podcast-shorts-icon.webp';
 import calendarHub from '../assets/my-apps/calendar-hub-feature.webp';
 import calendarHubIcon from '../assets/my-apps/calendar-hub-icon.webp';
 import smsToolboxNavigationMp4 from '../assets/my-apps/sms-toolbox-navigation.mp4?url';
-import invoice2sheetDemoMp4 from '../assets/my-apps/invoice2sheet-demo.mp4?url';
-import invoice2sheetDemoWebm from '../assets/my-apps/invoice2sheet-demo.webm?url';
+import receipt2sheetMp4 from '../assets/my-apps/receipt2sheet-launch.mp4?url';
+import receipt2sheetWebm from '../assets/my-apps/receipt2sheet-launch.webm?url';
+import receipt2sheetPtMp4 from '../assets/my-apps/receipt2sheet-launch-pt.mp4?url';
+import receipt2sheetPtWebm from '../assets/my-apps/receipt2sheet-launch-pt.webm?url';
 import privateDnsDemoMp4 from '../assets/my-apps/private-dns-changer-demo.mp4?url';
 import mathClashDemoMp4 from '../assets/my-apps/math-clash-demo.mp4?url';
 import memoryClashDemoMp4 from '../assets/my-apps/memory-clash-demo.mp4?url';
@@ -296,20 +298,27 @@ const privateDnsApp: AppListing = {
 
 const invoice2gdriveApp: AppListing = {
   id: 'invoice2gdrive',
-  title: 'Invoice2Sheet',
+  title: 'Receipt2Sheet',
   description: [
     'Scan the QR code on a Portuguese invoice and snap a photo: the invoice becomes a row in your Google Sheet and the photo lands in your Google Drive. No typing required.',
   ],
   image: invoice2gdrive,
   imageAlt:
-    'Invoice2Sheet banner: a receipt-with-a-checkmark app icon, the tagline "Scan the QR code. Snap the invoice. It lands in your Sheet.", the points Portuguese invoice QR codes, A row in your Google Sheet and The photo in your Google Drive, and a receipt with a QR code next to a spreadsheet with a new row',
+    'Receipt2Sheet banner: a receipt-with-a-checkmark app icon, the tagline "Scan the QR code. Snap the invoice. It lands in your Sheet.", the points Portuguese invoice QR codes, A row in your Google Sheet and The photo in your Google Drive, and a receipt with a QR code next to a spreadsheet with a new row',
   icon: invoice2gdriveIcon,
-  links: [{ store: 'web', href: 'https://invoice2sheet.pedrovicente.pt/' }],
-  // A silent walkthrough. H.264 first (smaller for this screen recording), VP9 for browsers without it.
+  links: [{ store: 'web', href: 'https://receipt2sheet.pedrovicente.pt/' }],
+  // The 25-second launch video, with music (it starts muted). H.264 first, VP9 for browsers without it.
   videoFile: [
-    { src: invoice2sheetDemoMp4, type: 'video/mp4' },
-    { src: invoice2sheetDemoWebm, type: 'video/webm' },
+    { src: receipt2sheetMp4, type: 'video/mp4' },
+    { src: receipt2sheetWebm, type: 'video/webm' },
   ],
+  // The same video with Portuguese copy over the app's Portuguese screens.
+  videoFileByLocale: {
+    pt: [
+      { src: receipt2sheetPtMp4, type: 'video/mp4' },
+      { src: receipt2sheetPtWebm, type: 'video/webm' },
+    ],
+  },
 };
 
 const netWorthApp: AppListing = {
