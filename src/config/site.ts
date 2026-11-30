@@ -134,6 +134,7 @@ export const PRIVACY_POLICIES: NavLeaf[] = [
   { label: 'GameBox', href: '/privacy/gamebox-app' },
   { label: 'Dashface', href: '/privacy/dashface-watch-face' },
   { label: 'Good Company', href: '/privacy/good-company' },
+  { label: 'Receipt2Sheet', href: '/privacy/receipt2sheet' },
 ];
 
 /**

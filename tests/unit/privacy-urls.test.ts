@@ -25,6 +25,7 @@ const PUBLISHED = [
   '/privacy/gamebox-app',
   '/privacy/dashface-watch-face',
   '/privacy/good-company',
+  '/privacy/receipt2sheet',
   // Child safety standards, linked from the Play Console for apps in the social category.
   '/child-safety/good-company',
 ];
