@@ -304,7 +304,7 @@ const invoice2gdriveApp: AppListing = {
   imageAlt:
     'Invoice2Sheet banner: a receipt-with-a-checkmark app icon, the tagline "Scan the QR code. Snap the invoice. It lands in your Sheet.", the points Portuguese invoice QR codes, A row in your Google Sheet and The photo in your Google Drive, and a receipt with a QR code next to a spreadsheet with a new row',
   icon: invoice2gdriveIcon,
-  links: [{ store: 'web', href: 'https://invoice2sheet.pedrovicente.pt/' }],
+  links: [{ store: 'web', href: 'https://receipt2sheet.pedrovicente.pt/' }],
   // A silent walkthrough. H.264 first (smaller for this screen recording), VP9 for browsers without it.
   videoFile: [
     { src: invoice2sheetDemoMp4, type: 'video/mp4' },
