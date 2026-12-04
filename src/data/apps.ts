@@ -64,8 +64,8 @@ import calendarHubDemoMp4 from '../assets/my-apps/calendar-hub-demo.mp4?url';
 import privateDnsMacos from '../assets/my-apps/private-dns-macos-feature.webp';
 import privateDnsMacosIcon from '../assets/my-apps/private-dns-macos-icon.webp';
 import privateDnsMacosDemoMp4 from '../assets/my-apps/private-dns-macos-demo.mp4?url';
-import bedtime from '../assets/my-apps/bedtime-feature.webp';
-import bedtimeIcon from '../assets/my-apps/bedtime-icon.webp';
+import windDown from '../assets/my-apps/wind-down-feature.webp';
+import windDownIcon from '../assets/my-apps/wind-down-icon.webp';
 import scamDetector from '../assets/my-apps/scam-detector-feature.webp';
 import scamDetectorIcon from '../assets/my-apps/scam-detector-icon.webp';
 import promptsCollection from '../assets/my-apps/prompts-collection-feature.webp';
@@ -501,23 +501,23 @@ const privateDnsMacosApp: AppListing = {
   videoFile: [{ src: privateDnsMacosDemoMp4, type: 'video/mp4' }],
 };
 
-const bedtimeApp: AppListing = {
-  id: 'bedtime',
-  title: 'Bedtime',
+const windDownApp: AppListing = {
+  id: 'wind-down',
+  title: 'Wind-down',
   description: [
     "A small menu bar app that winds your Mac down at night, on a schedule you set: the sound mutes, the screen dims and warms, a Focus turns on, the apps that keep you up quit and a gentle reminder says it's time. All back in the morning, with rules for weeknights, weekends or anything else.",
   ],
-  image: bedtime,
+  image: windDown,
   imageAlt:
-    'Bedtime banner: the title "Your Mac, winding down with you." over a night sky, and the menu bar menu showing "Wind down, winding down until 7:00 AM" with the sound going down, the screen dimmed and warmer, Focus on and Slack and Mail quit until the morning',
-  icon: bedtimeIcon,
+    'Wind-down banner: the title "Your Mac, winding down with you." over a night sky, and the menu bar menu showing "Wind down, winding down until 7:00 AM" with the sound going down, the screen dimmed and warmer, Focus on and Slack and Mail quit until the morning',
+  icon: windDownIcon,
   platform: 'macOS',
   links: [
     {
       store: 'macos',
-      href: 'https://github.com/neteinstein/MacOS-Bedtime/blob/main/docs/download.md',
+      href: 'https://github.com/neteinstein/MacOS-Wind-down/blob/main/docs/download.md',
     },
-    { store: 'github', href: 'https://github.com/neteinstein/MacOS-Bedtime' },
+    { store: 'github', href: 'https://github.com/neteinstein/MacOS-Wind-down' },
   ],
 };
 
@@ -645,7 +645,7 @@ export const appPlatforms: AppPlatform[] = [
         id: 'macos-utils',
         title: 'Utils',
         category: 'UtilitiesApplication',
-        apps: [calendarHubApp, bedtimeApp, privateDnsMacosApp],
+        apps: [calendarHubApp, windDownApp, privateDnsMacosApp],
       },
     ],
   },

@@ -12,7 +12,7 @@ import acorda from '../assets/what-i-do/improver/workshop-classroom.webp';
 import minderaJourneyMap from '../assets/what-i-do/tech-engineer/mindera-journey-map.webp';
 import gamebox from '../assets/my-apps/gamebox-feature.webp';
 import pensatempo from '../assets/my-apps/pensatempo-feature.webp';
-import bedtime from '../assets/my-apps/bedtime-feature.webp';
+import windDown from '../assets/my-apps/wind-down-feature.webp';
 import receipt2sheet from '../assets/my-apps/invoice2gdrive-feature.webp';
 
 export const welcome = {
@@ -134,17 +134,17 @@ export const recent: Recent[] = [
   {
     kind: 'New app',
     date: '2026-11',
-    title: 'Bedtime',
-    href: '/my-apps#bedtime',
+    title: 'Wind-down',
+    href: '/my-apps#wind-down',
     description:
       'Your Mac, winding down with you: sound off, screen dimmed and warm at night, all back in the morning.',
-    image: bedtime,
+    image: windDown,
     imageAlt:
-      'Bedtime banner: the title "Your Mac, winding down with you." over a night sky, and the menu bar menu showing "Wind down, winding down until 7:00 AM" with the sound going down, the screen dimmed and warmer, Focus on and Slack and Mail quit until the morning',
+      'Wind-down banner: the title "Your Mac, winding down with you." over a night sky, and the menu bar menu showing "Wind down, winding down until 7:00 AM" with the sound going down, the screen dimmed and warmer, Focus on and Slack and Mail quit until the morning',
     links: [
       {
         store: 'macos',
-        href: 'https://github.com/neteinstein/MacOS-Bedtime/blob/main/docs/download.md',
+        href: 'https://github.com/neteinstein/MacOS-Wind-down/blob/main/docs/download.md',
       },
     ],
   },
