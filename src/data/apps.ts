@@ -270,7 +270,7 @@ const allowedNamesApp: AppListing = {
       store: 'google-play',
       href: 'https://play.google.com/store/apps/details?id=org.neteinstein.pickaname',
     },
-    { store: 'web', href: 'https://nomespermitidosemportugal.neteinstein.org' },
+    { store: 'web', href: 'https://nomespermitidosemportugal.pedrovicente.pt' },
   ],
 };
 
