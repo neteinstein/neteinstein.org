@@ -27,11 +27,18 @@ function show(id: string) {
 }
 
 /** Opens whichever panel holds the hash's target; false when no panel does. */
+/** Old app ids, from before an app was renamed, and the id it has now. */
+const RENAMED: Record<string, string> = {
+  'calendar-sync': 'calendar-hub',
+  bedtime: 'wind-down',
+};
+
 function followHash() {
   let id = decodeURIComponent(location.hash.slice(1));
-  // The app was first published as "Calendar Sync"; keep that shared link alive.
-  if (id === 'calendar-sync') {
-    id = 'calendar-hub';
+  // Apps first published under another name; keep their shared links alive.
+  const renamed = RENAMED[id];
+  if (renamed) {
+    id = renamed;
     history.replaceState(null, '', `#${id}`);
   }
   const panel = id ? document.getElementById(id)?.closest<HTMLElement>('[data-tab-panel]') : null;
