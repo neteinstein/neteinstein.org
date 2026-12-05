@@ -67,10 +67,6 @@ export const apps: Catalog = {
   'Net Worth banner: a rising-bar-chart app icon, the tagline "Family finances, together.", the points Import your bank statements, Catch spending spikes early and Look years ahead, and a phone showing the month\'s savings and a spending-spike alert':
     'Banner do Net Worth: um ícone de gráfico de barras a subir, o slogan "Family finances, together.", os pontos Import your bank statements, Catch spending spikes early e Look years ahead, e um telemóvel com as poupanças do mês e um alerta de pico de gastos',
   'Beta Testing': 'Em testes beta',
-  'Dark-humour games about poor choices: pick the lesser of two evils, trade slices of your soul with the devil, or pre-write your own tombstone.':
-    'Jogos de humor negro sobre más escolhas: escolhe o mal menor, troca fatias da tua alma com o diabo ou escreve já o teu próprio epitáfio.',
-  'Moral Hazard banner: a halo over a pair of devil horns, the tagline "Dark-humour games about poor choices." and cards for The Lesser Evil, Deal With the Devil and Epitaph Engraver':
-    'Banner do Moral Hazard: uma auréola sobre um par de cornos de diabo, o slogan "Dark-humour games about poor choices." e cartas de The Lesser Evil, Deal With the Devil e Epitaph Engraver',
   'All-in-One': 'Tudo numa só app',
   'Game night, sorted: every game on this site in one app. ':
     'A noite de jogos resolvida: todos os jogos deste site numa só app. ',
@@ -88,7 +84,6 @@ export const apps: Catalog = {
     'Banner do Bachelor Party Box: um ícone de caixa de presente com um anel e um copo de cocktail, o título, o slogan "The send-off, sorted.", as etiquetas In person e Works offline, e dois telemóveis a mostrar a lista de jogos e o jogo Ring Hunt',
   'Educational Games': 'Jogos educativos',
   'Festivity Games': 'Jogos festivos',
-  'In Concept': 'Em conceito',
   'A maths game for 2 to 4 players at the same time: answer the sums right and paint the board in your colour. Two on a phone, three (on a triangle board) or four on a tablet.':
     'Um jogo de matemática para 2 a 4 jogadores em simultâneo: acerta nas contas e pinta o tabuleiro com a tua cor. Dois num telemóvel, três (num tabuleiro em triângulo) ou quatro num tablet.',
   'A memory game for 2 to 4 players at the same time: repeat the sequences and conquer the board. Two on a phone, three (on a triangle board) or four on a tablet.':
@@ -105,7 +100,6 @@ export const apps: Catalog = {
     'Banner do Pensatempo: o ícone da app, um dado branco com pintas coloridas, junto ao título e ao slogan "Quiz board game, 2–10 players"',
   'Halloween Minder banner: a spooky maze with monsters and the title "Halloween Minder"':
     'Banner do Halloween Minder: um labirinto assustador com monstros e o título "Halloween Minder"',
-  'Conceptual Phase': 'Em fase concetual',
   'LoopGain Toolbox Apps': 'Apps da LoopGain Toolbox',
   'View it on GitHub': 'Ver no GitHub',
   'Available in the Chrome Web Store': 'Disponível na Chrome Web Store',

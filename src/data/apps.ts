@@ -37,8 +37,6 @@ import invoice2gdrive from '../assets/my-apps/invoice2gdrive-feature.webp';
 import invoice2gdriveIcon from '../assets/my-apps/invoice2gdrive-icon.webp';
 import netWorth from '../assets/my-apps/net-worth-feature.webp';
 import netWorthIcon from '../assets/my-apps/net-worth-icon.webp';
-import moralHazard from '../assets/my-apps/moral-hazard-feature.webp';
-import moralHazardIcon from '../assets/my-apps/moral-hazard-icon.webp';
 import mathClash from '../assets/my-apps/math-clash-feature.webp';
 import mathClashIcon from '../assets/my-apps/math-clash-icon.webp';
 import memoryClash from '../assets/my-apps/memory-clash-feature.webp';
@@ -373,20 +371,6 @@ const netWorthApp: AppListing = {
   icon: netWorthIcon,
   status: 'Beta Testing',
   links: [{ store: 'web', href: 'https://networth.pedrovicente.pt/' }],
-};
-
-const moralHazardApp: AppListing = {
-  id: 'moral-hazard',
-  title: 'Moral Hazard',
-  description: [
-    'Dark-humour games about poor choices: pick the lesser of two evils, trade slices of your soul with the devil, or pre-write your own tombstone.',
-  ],
-  image: moralHazard,
-  imageAlt:
-    'Moral Hazard banner: a halo over a pair of devil horns, the tagline "Dark-humour games about poor choices." and cards for The Lesser Evil, Deal With the Devil and Epitaph Engraver',
-  icon: moralHazardIcon,
-  status: 'Conceptual Phase',
-  links: [],
 };
 
 const gameboxApp: AppListing = {
@@ -758,12 +742,6 @@ export const gameGroups: AppGroup[] = [
     title: 'Festivity Games',
     category: 'GameApplication',
     apps: [halloweenMinderApp],
-  },
-  {
-    id: 'concept-games',
-    title: 'In Concept',
-    category: 'GameApplication',
-    apps: [moralHazardApp],
   },
 ];
 
