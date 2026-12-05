@@ -22,6 +22,10 @@ import mathClash from '../assets/my-apps/math-clash-feature.webp';
 import feedbackDecks from '../assets/what-i-do/improver/loopgain-feedback-decks.webp';
 import windDown from '../assets/my-apps/wind-down-feature.webp';
 import receipt2sheet from '../assets/my-apps/invoice2gdrive-feature.webp';
+import calendarHub from '../assets/my-apps/calendar-hub-feature.webp';
+import podcastShorts from '../assets/my-apps/podcast-shorts-feature.webp';
+import promptsCollection from '../assets/my-apps/prompts-collection-feature.webp';
+import espec from '../assets/my-apps/espec-feature.webp';
 
 export const welcome = {
   title: 'Welcome to my little virtual home',
@@ -277,6 +281,61 @@ export const recent: Recent[] = [
     image: scamDetector,
     imageAlt:
       'Scam Detector banner: a red shield with an exclamation mark, the title and the tagline "Warns you before a fake login, a brand-new domain or a marketplace chat scam gets your money."',
+  },
+  {
+    kind: 'New app',
+    date: '2026-11',
+    title: 'Calendar Hub',
+    href: '/my-apps#calendar-hub',
+    description:
+      'A macOS menu bar app that copies meetings from your other calendars into your main one, so nobody books over them.',
+    image: calendarHub,
+    imageAlt:
+      'Calendar Hub demo: a client calendar next to the main calendar, where each meeting is copied as "[Calendar A] meeting name" with a Teams Join button, under the heading "Named by its calendar."',
+    links: [
+      {
+        store: 'macos',
+        href: 'https://github.com/neteinstein/Calendar-Hub/blob/main/docs/download.md',
+      },
+    ],
+  },
+  {
+    kind: 'New app',
+    date: '2026-11',
+    title: 'AI Podcast Short Editor',
+    href: '/my-apps#podcast-shorts',
+    description:
+      'One command turns a podcast episode into vertical shorts: the crop follows who is talking and captions light up word by word.',
+    image: podcastShorts,
+    imageAlt:
+      'AI Podcast Short Editor demo: a two-person podcast frame with a yellow box around the speaker, turned into a vertical short captioned "So who decides what ships?", under the heading "Frames whoever\'s talking. Captions, word by word."',
+    links: [{ store: 'github', href: 'https://github.com/Mindera/AI-Podcast-Short-Editor' }],
+  },
+  {
+    kind: 'New app',
+    date: '2026-11',
+    title: 'Prompts Collection',
+    href: '/my-apps#prompts-collection',
+    description:
+      'Real-world AI prompts and routines that automate everyday life, ready to copy: weekly meals and groceries.',
+    image: promptsCollection,
+    imageAlt:
+      'Prompts Collection banner: a speech bubble with a command prompt, the title, the tagline "Real-world AI prompts and routines that automate everyday life." and cards for Weekly Meals and Weekly Groceries',
+    links: [{ store: 'github', href: 'https://github.com/neteinstein/prompts-collection' }],
+  },
+  {
+    kind: 'New app',
+    date: '2026-11',
+    title: 'Enterprise Spec Driven Development',
+    href: '/my-apps#espec',
+    description:
+      'Spec-driven development for teams where each function has a different AI, from product to code.',
+    image: espec,
+    imageAlt:
+      'Enterprise Spec Driven Development banner: a four-tile app icon, the name "espec", the tagline "Spec-driven development for teams where each function has a different AI." and cards for Product, The ticket and Engineering',
+    links: [
+      { store: 'github', href: 'https://github.com/Mindera/Enterprise-Spec-Driven-Development' },
+    ],
   },
   {
     kind: 'New page',

@@ -54,6 +54,14 @@ export const home: Catalog = {
     'Os slides por trás das sessões de feedback LoopGain: porque é que o feedback importa, como corre uma sessão e como facilitar uma.',
   'The send-off, sorted: 39 games for bachelor and bachelorette parties, to search, filter and play offline, in one app.':
     'A despedida resolvida: 39 jogos para despedidas de solteiro e de solteira, para pesquisar, filtrar e jogar offline, numa só app.',
+  'A macOS menu bar app that copies meetings from your other calendars into your main one, so nobody books over them.':
+    'Uma app da barra de menus do macOS que copia reuniões dos teus outros calendários para o principal, para que ninguém marque por cima.',
+  'One command turns a podcast episode into vertical shorts: the crop follows who is talking and captions light up word by word.':
+    'Um comando transforma um episódio de podcast em shorts verticais: o enquadramento segue quem fala e as legendas acendem palavra a palavra.',
+  'Real-world AI prompts and routines that automate everyday life, ready to copy: weekly meals and groceries.':
+    'Prompts e rotinas de IA do mundo real que automatizam o dia a dia, prontos a copiar: refeições e compras da semana.',
+  'Spec-driven development for teams where each function has a different AI, from product to code.':
+    'Desenvolvimento orientado a especificações para equipas em que cada função tem uma IA diferente, do produto ao código.',
   Talk: 'Palestra',
   'Game night, sorted: 365 party games for the room and web games to play together on one screen, in one app.':
     'A noite de jogos resolvida: 365 jogos de grupo para a sala e jogos web para jogarem juntos num só ecrã, numa só app.',
