@@ -8755,6 +8755,7 @@ export const gameCategories: GameCategory[] = [
         ],
         setup: [
           "Before the party, ask the bride (or groom) to answer the questions below. They can skip any they'd rather not answer.",
+          'Write the questions as if they were for the groom. She can answer the spicy ones sideways. Warn her that if he gets them wrong, there will be consequences.',
           'Sit the groom down and have him pick 2 friends he trusts to sit beside him.',
           'Line up several shot glasses in front of each of the three. Each row of 3 (one glass per person) holds the same drink.',
         ],
@@ -8766,6 +8767,7 @@ export const gameCategories: GameCategory[] = [
           'At the end, the groom picks 5 friends and they all go into a tent to eat the surströmming together.',
         ],
         tips: [
+          "Groom alone: prepare a numbered list of shots, one per question (beer, whisky, cola…). If he gets it wrong, he drinks that question's shot.",
           'Go through the rounds in order, so the questions get spicier as the night goes on.',
           "Read out the partner's answer after each question: the funny ones are half the game.",
           'Mixing some shots with juice keeps the pace up without anyone dropping out early.',
@@ -8787,6 +8789,9 @@ export const gameCategories: GameCategory[] = [
               'And the first drink?',
               "What is the bride's favourite film?",
               'Which app does the bride spend most time on?',
+              "What is the bride's favourite song?",
+              "What is the bride's dream trip?",
+              'Complete: "Oh ___, I\'ve told you the same thing so many times!"',
             ],
           },
           {
@@ -8802,6 +8807,8 @@ export const gameCategories: GameCategory[] = [
               'High heels or flats?',
               'Feet or hands?',
               'Which of us (the friends here) does the bride think is the worst influence on you, and why?',
+              'What is the easiest way to annoy the bride?',
+              'What is her favourite swear word? And why?',
             ],
           },
           {
@@ -8834,6 +8841,17 @@ export const gameCategories: GameCategory[] = [
               'The bride had to rate your "stamina" from 1 to 10. What score do you think she gave?',
               'Where has the bride always wanted to do "it", but you were afraid of getting caught?',
               "Which part of the bride's body do you love, but she hates you touching?",
+              'How many children does the bride want? And how many with you?',
+              'What will the surnames be?',
+              'Granny pants or thong?',
+              'Nudism or lingerie?',
+              'Where was the first time?',
+            ],
+          },
+          {
+            title: 'Penalties',
+            questions: [
+              'Post an Instagram story declaring eternal love to the mother-in-law, with a photo of her.',
             ],
           },
         ],

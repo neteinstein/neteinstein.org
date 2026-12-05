@@ -1268,6 +1268,8 @@ export const games: Catalog = {
   'A tent (for the finale)': 'Uma tenda (para o final)',
   "Before the party, ask the bride (or groom) to answer the questions below. They can skip any they'd rather not answer.":
     'Antes da despedida, pedir à noiva (ou ao noivo) para responder às perguntas abaixo. Pode não responder às que não quiser.',
+  'Write the questions as if they were for the groom. She can answer the spicy ones sideways. Warn her that if he gets them wrong, there will be consequences.':
+    'Escrever as perguntas como se fossem para o noivo. Ela pode responder de lado às mais picantes. Avisar que, se ele não acertar, vai haver consequências.',
   'Sit the groom down and have him pick 2 friends he trusts to sit beside him.':
     'Sentar o noivo e pedir-lhe para escolher 2 amigos em quem confia para se sentarem ao lado dele.',
   'Line up several shot glasses in front of each of the three. Each row of 3 (one glass per person) holds the same drink.':
@@ -1282,6 +1284,8 @@ export const games: Catalog = {
     'A cada 5 ou 6 perguntas, os 2 amigos mudam.',
   'At the end, the groom picks 5 friends and they all go into a tent to eat the surströmming together.':
     'No fim, o noivo escolhe 5 amigos e entram todos numa tenda para comerem o Surströmming.',
+  "Groom alone: prepare a numbered list of shots, one per question (beer, whisky, cola…). If he gets it wrong, he drinks that question's shot.":
+    'Noivo sozinho: preparar uma lista numerada de shots, um por pergunta (cerveja, whisky, cola…). Se ele falhar, bebe o shot dessa pergunta.',
   'Go through the rounds in order, so the questions get spicier as the night goes on.':
     'Seguir as rondas por ordem, para as perguntas irem aquecendo ao longo da noite.',
   "Read out the partner's answer after each question: the funny ones are half the game.":
@@ -1305,6 +1309,10 @@ export const games: Catalog = {
   "What is the bride's favourite film?": 'Qual é o filme favorito da noiva?',
   'Which app does the bride spend most time on?':
     'Qual é a app em que a noiva passa mais tempo no telemóvel?',
+  "What is the bride's favourite song?": 'Qual é a música favorita da noiva?',
+  "What is the bride's dream trip?": 'Qual é a viagem de sonho da noiva?',
+  'Complete: "Oh ___, I\'ve told you the same thing so many times!"':
+    'Completa: "Oh ___, já te disse tantas vezes a mesma coisa!"',
   'Round 2: the interesting stuff': 'Ronda 2: conhecimento interessante',
   'When and where was your first kiss?': 'Quando e onde foi o primeiro beijo?',
   'What does she love about you?': 'O que é que ela adora em ti?',
@@ -1318,6 +1326,8 @@ export const games: Catalog = {
   'Feet or hands?': 'Pés ou mãos?',
   'Which of us (the friends here) does the bride think is the worst influence on you, and why?':
     'Qual de nós (amigos aqui presentes) é que a noiva acha que é a pior influência para ti, e porquê?',
+  'What is the easiest way to annoy the bride?': 'Qual é a maneira mais fácil de irritar a noiva?',
+  'What is her favourite swear word? And why?': 'Qual é a asneira favorita dela? E porquê?',
   'Round 3: life together': 'Ronda 3: a vida juntos',
   'What is the bride proudest of having "changed" in you since you started dating?':
     'Qual é a coisa que a noiva mais se orgulha de ter "mudado" em ti desde que começaram a namorar?',
@@ -1359,6 +1369,15 @@ export const games: Catalog = {
     'Qual é o sítio onde a noiva sempre quis fazer "aquilo", mas tu tiveste medo de ser apanhado?',
   "Which part of the bride's body do you love, but she hates you touching?":
     'Qual é a parte do corpo da noiva que tu adoras, mas que ela odeia que lhe toques?',
+  'How many children does the bride want? And how many with you?':
+    'Quantos filhos quer a noiva ter? E quantos contigo?',
+  'What will the surnames be?': 'Quais vão ser os apelidos?',
+  'Granny pants or thong?': 'Cueca da avó ou fio dental?',
+  'Nudism or lingerie?': 'Nudismo ou lingerie?',
+  'Where was the first time?': 'Onde foi a primeira vez?',
+  Penalties: 'Castigos',
+  'Post an Instagram story declaring eternal love to the mother-in-law, with a photo of her.':
+    'Publicar um story no Instagram a declarar amor eterno à sogra, com uma foto dela.',
   // Team-Building Games
   'Team-Building Games': 'Jogos de Team Building',
   'Team building': 'Team building',
