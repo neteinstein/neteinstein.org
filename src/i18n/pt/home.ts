@@ -33,8 +33,27 @@ export const home: Catalog = {
     'A minha palestra no Mindera AI Insights Event 2026: o que os nossos erros com IA nos ensinaram sobre construir software.',
   'New app': 'Nova app',
   'New game': 'Novo jogo',
+  'New page': 'Nova página',
+  'Watch face': 'Mostrador de relógio',
+  'Browser extension': 'Extensão para browser',
   'A quiz board game for 2 to 10 players on one device: roll the die, get the question right and reach square 75 first.':
     'Um jogo de tabuleiro de perguntas para 2 a 10 jogadores no mesmo dispositivo: lança o dado, acerta na pergunta e chega primeiro à casa 75.',
+  "Encrypted DNS from your Mac's menu bar: one click and every app looks up sites over TLS.":
+    'DNS encriptado na barra de menus do teu Mac: um clique e todas as apps pesquisam os sites sobre TLS.',
+  "Your phone's watchdog: finds the apps draining your battery or showing pop-up ads, in one daily report.":
+    'O cão de guarda do teu telemóvel: encontra as apps que gastam a bateria ou mostram anúncios, num relatório diário.',
+  'A battery-friendly Wear OS watch face: health bars around the bezel, the weather and your next meetings in the middle.':
+    'Um mostrador para Wear OS que poupa bateria: barras de saúde à volta do aro, e o tempo e as tuas próximas reuniões ao centro.',
+  "A little CRM for friendship, now in alpha testing: birthdays, catch-ups and a gentle nudge before it's been too long.":
+    'Um pequeno CRM para a amizade, agora em testes alfa: aniversários, encontros e um lembrete gentil antes que passe demasiado tempo.',
+  'Warns you before a fake login, a brand-new domain or a marketplace chat scam gets your money.':
+    'Avisa-te antes que um login falso, um domínio acabado de criar ou uma burla em chats de marketplace te leve o dinheiro.',
+  'Games for 2 to 4 players on one screen: MathClash, Memory Clash and Halloween Minder, free in the browser.':
+    'Jogos para 2 a 4 jogadores no mesmo ecrã: MathClash, Memory Clash e Halloween Minder, grátis no browser.',
+  'The slides behind LoopGain feedback sessions: why feedback matters, how a session runs and how to facilitate one.':
+    'Os slides por trás das sessões de feedback LoopGain: porque é que o feedback importa, como corre uma sessão e como facilitar uma.',
+  'The send-off, sorted: 39 games for bachelor and bachelorette parties, to search, filter and play offline, in one app.':
+    'A despedida resolvida: 39 jogos para despedidas de solteiro e de solteira, para pesquisar, filtrar e jogar offline, numa só app.',
   Talk: 'Palestra',
   'Game night, sorted: 365 party games for the room and web games to play together on one screen, in one app.':
     'A noite de jogos resolvida: 365 jogos de grupo para a sala e jogos web para jogarem juntos num só ecrã, numa só app.',

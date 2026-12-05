@@ -8,6 +8,8 @@ interface Props {
   id?: string;
   eyebrow?: string;
   title?: string;
+  /** Makes the title a link (the home page's "Recently" opens /whats-new). */
+  titleHref?: string;
   intro?: string;
   /** Body width — `narrow` for reading columns, `wide` for grids. */
   width?: 'narrow' | 'default' | 'wide';
@@ -15,7 +17,16 @@ interface Props {
   class?: string;
 }
 
-const { id, eyebrow, title, intro, width = 'wide', align = 'left', class: className } = Astro.props;
+const {
+  id,
+  eyebrow,
+  title,
+  titleHref,
+  intro,
+  width = 'wide',
+  align = 'left',
+  class: className,
+} = Astro.props;
 
 const widthClass = { narrow: 'max-w-3xl', default: 'max-w-5xl', wide: '' }[width];
 ---
@@ -28,7 +39,24 @@ const widthClass = { narrow: 'max-w-3xl', default: 'max-w-5xl', wide: '' }[width
     >
       {eyebrow && <p class="eyebrow">{eyebrow}</p>}
       {title && (
-        <h2 class="font-display mt-2 text-3xl font-bold tracking-tight sm:text-4xl">{title}</h2>
+        <h2 class="font-display mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
+          {titleHref ? (
+            <a
+              href={titleHref}
+              class="group decoration-accent/40 hover:text-accent inline-flex items-baseline gap-2 underline-offset-8 transition-colors hover:underline"
+            >
+              {title}
+              <span
+                aria-hidden="true"
+                class="text-accent text-2xl transition-transform duration-300 group-hover:translate-x-1 sm:text-3xl"
+              >
+                →
+              </span>
+            </a>
+          ) : (
+            title
+          )}
+        </h2>
       )}
       {intro && <p class="text-muted mt-4 text-lg text-pretty">{intro}</p>}
     </header>

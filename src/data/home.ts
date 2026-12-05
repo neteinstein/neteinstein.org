@@ -11,7 +11,15 @@ import kid3 from '../assets/home/kids/kid-3.svg';
 import acorda from '../assets/what-i-do/improver/workshop-classroom.webp';
 import minderaJourneyMap from '../assets/what-i-do/tech-engineer/mindera-journey-map.webp';
 import gamebox from '../assets/my-apps/gamebox-feature.webp';
+import bachelorPartyBox from '../assets/my-apps/bachelor-party-box-feature.webp';
 import pensatempo from '../assets/my-apps/pensatempo-feature.webp';
+import privateDnsMacos from '../assets/my-apps/private-dns-macos-feature.webp';
+import perfsentient from '../assets/my-apps/perfsentient-feature.webp';
+import dashface from '../assets/my-apps/dashface-feature.webp';
+import goodCompany from '../assets/my-apps/good-company-feature.webp';
+import scamDetector from '../assets/my-apps/scam-detector-feature.webp';
+import mathClash from '../assets/my-apps/math-clash-feature.webp';
+import feedbackDecks from '../assets/what-i-do/improver/loopgain-feedback-decks.webp';
 import windDown from '../assets/my-apps/wind-down-feature.webp';
 import receipt2sheet from '../assets/my-apps/invoice2gdrive-feature.webp';
 
@@ -115,6 +123,18 @@ export const glimpses: Glimpse[] = [
 export const recent: Recent[] = [
   {
     kind: 'New app',
+    date: '2026-12',
+    title: 'Bachelor Party Box',
+    href: '/my-games#bachelor-party-box',
+    description:
+      'The send-off, sorted: 39 games for bachelor and bachelorette parties, to search, filter and play offline, in one app.',
+    image: bachelorPartyBox,
+    imageAlt:
+      'Bachelor Party Box banner: a gift-box app icon with a ring and a cocktail glass, the title, the tagline "The send-off, sorted.", the chips In person and Works offline, and two phones showing the game list and the Ring Hunt game',
+    links: [{ store: 'web', href: 'https://batchelorpartybox.pedrovicente.pt/' }],
+  },
+  {
+    kind: 'New app',
     date: '2026-11',
     title: 'Receipt2Sheet',
     href: '/my-apps#invoice2gdrive',
@@ -177,5 +197,101 @@ export const recent: Recent[] = [
     imageAlt:
       'Pensatempo banner: the app icon, a white die with coloured dots, next to the title and the tagline "Quiz board game, 2–10 players"',
     links: [{ store: 'web', href: 'https://pensatempo.pedrovicente.pt/' }],
+  },
+  {
+    kind: 'New app',
+    date: '2026-11',
+    title: 'Private DNS for macOS',
+    href: '/my-apps#private-dns-macos',
+    description:
+      "Encrypted DNS from your Mac's menu bar: one click and every app looks up sites over TLS.",
+    image: privateDnsMacos,
+    imageAlt:
+      'Private DNS for macOS banner: the title "One click. Encrypted DNS." over a log of DNS lookups now encrypted with Cloudflare, and the menu bar menu showing "Private DNS: Cloudflare" and "Provider is answering"',
+    links: [
+      {
+        store: 'macos',
+        href: 'https://github.com/neteinstein/MacOS-MenuBar-DNS-Changer/blob/main/docs/download.md',
+      },
+    ],
+  },
+  {
+    kind: 'New app',
+    date: '2026-11',
+    title: 'Perfsentient',
+    href: '/my-apps#perfsentient',
+    description:
+      "Your phone's watchdog: finds the apps draining your battery or showing pop-up ads, in one daily report.",
+    image: perfsentient,
+    imageAlt:
+      'Perfsentient banner: a shield with a heartbeat line, the title, the tagline "Find the apps that slow your phone, show ads or drain your battery." and two phones showing today\'s health score and a list of flagged apps',
+    links: [
+      {
+        store: 'google-play',
+        href: 'https://play.google.com/store/apps/details?id=org.neteinstein.perfsentient',
+      },
+      { store: 'apk', href: 'https://github.com/neteinstein/Perfsentient/releases/latest' },
+    ],
+  },
+  {
+    kind: 'Watch face',
+    date: '2026-11',
+    title: 'Dashface',
+    href: '/my-apps#dashface',
+    description:
+      'A battery-friendly Wear OS watch face: health bars around the bezel, the weather and your next meetings in the middle.',
+    image: dashface,
+    imageAlt:
+      'Dashface banner: the tagline "Your day at a glance, on your wrist." next to a round watch face showing the weather for morning, afternoon and night, the time 10:08, the next two meetings, a skin temperature bar and, around the bezel, battery bars, a trail of footprints for steps, weather icons for stress and a heartbeat line for heart rate',
+    links: [
+      {
+        store: 'google-play',
+        href: 'https://play.google.com/store/apps/details?id=org.neteinstein.dashface',
+      },
+    ],
+  },
+  {
+    kind: 'New app',
+    date: '2026-11',
+    title: 'Good Company',
+    href: '/my-apps#good-company',
+    description:
+      "A little CRM for friendship, now in alpha testing: birthdays, catch-ups and a gentle nudge before it's been too long.",
+    image: goodCompany,
+    imageAlt:
+      "Good Company banner: five phones showing the home screen, a friend's page, the I'm with… check-in, the Coming up agenda in dark mode and AI ideas",
+  },
+  {
+    kind: 'Browser extension',
+    date: '2026-11',
+    title: 'Scam Detector',
+    href: '/my-apps#scam-detector',
+    description:
+      'Warns you before a fake login, a brand-new domain or a marketplace chat scam gets your money.',
+    image: scamDetector,
+    imageAlt:
+      'Scam Detector banner: a red shield with an exclamation mark, the title and the tagline "Warns you before a fake login, a brand-new domain or a marketplace chat scam gets your money."',
+  },
+  {
+    kind: 'New page',
+    date: '2026-11',
+    title: 'My Games',
+    href: '/my-games',
+    description:
+      'Games for 2 to 4 players on one screen: MathClash, Memory Clash and Halloween Minder, free in the browser.',
+    image: mathClash,
+    imageAlt:
+      'MathClash banner: the app icon, a blue and red square split by a diagonal with a plus and a times sign, next to the title and the tagline "Two players, one screen"',
+  },
+  {
+    kind: 'Talk',
+    date: '2026-10',
+    title: 'Don’t wait for the chaos to think about feedback',
+    href: '/teams/feedback',
+    description:
+      'The slides behind LoopGain feedback sessions: why feedback matters, how a session runs and how to facilitate one.',
+    image: feedbackDecks,
+    imageAlt:
+      'Two LoopGain card boxes: the “Feedback Sessions Deck” and the Portuguese “Baralho para sessões de feedback”',
   },
 ];

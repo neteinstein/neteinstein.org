@@ -70,9 +70,13 @@ requirement**.
 
 ## Recently on the home page
 
-The home page opens with a "Recently" section: up to four new things on the
+The home page opens with a "Recently" section: the four newest things on the
 site (an app, a game, a talk, a page…), from `recent` in `src/data/home.ts`.
-`latest()` (`src/lib/recent.ts`) shows the newest four by `date`.
+`latest()` (`src/lib/recent.ts`) picks the newest four by `date`. The
+section's title links to `/whats-new`, which lists every entry of `recent`
+and every line of the talk log (`talkLog` in `src/data/talks.ts`), newest
+first, one section per month (`byMonth()`). A talk added to the log shows up
+there on its own.
 
 - **Every time something new is added to the site, ask the user whether it
   should go into "Recently"** before finishing the change. Don't add it
@@ -80,8 +84,10 @@ site (an app, a game, a talk, a page…), from `recent` in `src/data/home.ts`.
 - If they say yes, add an entry at the top of `recent` (kind, `YYYY-MM` date,
   title, href, short description, image + alt — reuse the item's own banner
   and alt text so the translations carry over), add Portuguese catalogue
-  entries for any new strings in `src/i18n/pt/home.ts`, and delete whichever
-  entry falls off the four so the list stays at most four long.
+  entries for any new strings in `src/i18n/pt/home.ts`. **Never delete an
+  entry**: the home page keeps showing four on its own, and /whats-new is the
+  full history. When something changes later (a new domain, a store link),
+  update its entry rather than removing it.
 
 ## Before pushing
 
@@ -119,7 +125,7 @@ which always wins.
 ## URL changes
 
 Every route under `src/pages/` maps to a URL that exists on the Google Sites
-original, except `/friend-apps`, `/my-games`, `/donate` (linked from the footer, not the header),
+original, except `/friend-apps`, `/my-games`, `/donate` (linked from the footer, not the header), `/whats-new` (new, no original; the full list behind the home page's "Recently", linked from that section's title),
 `/teams/feedback` (new, no original; the LoopGain feedback and family chapters of the former `/what-i-do/improver`), `/teams/workshops` (new, no original; it now also holds the former `/what-i-do/improver` and `/teams/icebreakers`, which redirect to its `#improver` and `#icebreakers` sections), `/privacy` and
 `/privacy/<app>` (moved from the separate `neteinstein-privacy-policies` Google Site, same
 slugs; linked from each app's card, not the header), `/child-safety/<app>` (new: the child
