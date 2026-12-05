@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { MAX_RECENT, byMonth, formatMonth, latest } from '../../src/lib/recent';
+import { MAX_RECENT, byMonth, formatMonth, latest, talkDate } from '../../src/lib/recent';
 
 describe('latest', () => {
   const item = (date: string, title: string) => ({ date, title });
@@ -59,5 +59,25 @@ describe('byMonth', () => {
 
   it('is empty for no items', () => {
     expect(byMonth([])).toEqual([]);
+  });
+
+  it('puts talks in their month, alongside the items or on their own', () => {
+    const talk = (date: string, event: string) => ({ date, event });
+    const months = byMonth(
+      [item('2026-11', 'app')],
+      [talk('2026-11', 'meetup'), talk('2024-06', 'school'), talk('2026-11', 'workshop')],
+    );
+    expect(months.map((month) => month.date)).toEqual(['2026-11', '2024-06']);
+    expect(months[0]!.items.map((entry) => entry.title)).toEqual(['app']);
+    expect(months[0]!.talks.map((entry) => entry.event)).toEqual(['meetup', 'workshop']);
+    expect(months[1]!.items).toEqual([]);
+  });
+});
+
+describe('talkDate', () => {
+  it('turns a talk-log year and month into YYYY-MM', () => {
+    expect(talkDate('2024', 'Jun')).toBe('2024-06');
+    expect(talkDate('2026', 'Set')).toBe('2026-09');
+    expect(talkDate('2010', 'Dec')).toBe('2010-12');
   });
 });

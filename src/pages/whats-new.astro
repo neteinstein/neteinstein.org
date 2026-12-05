@@ -4,41 +4,91 @@ import PageHero from '../components/PageHero.astro';
 import Section from '../components/Section.astro';
 import CardGrid from '../components/CardGrid.astro';
 import Card from '../components/Card.astro';
+import Tag from '../components/Tag.astro';
+import TalkText from '../components/talks/TalkText.astro';
 import StoreBadges from '../components/apps/StoreBadges.astro';
 import * as home from '../data/home';
-import { byMonth, formatMonth } from '../lib/recent';
+import * as talks from '../data/talks';
+import { byMonth, formatMonth, talkDate } from '../lib/recent';
 import { useI18n } from '../i18n';
 import { getPage } from '../i18n/content';
 import { LOCALE_INFO } from '../i18n/config';
 
-// Every entry of the home page's "Recently", which shows only the newest few.
-const { locale, localize } = useI18n(Astro);
+// Every entry of the home page's "Recently" (which shows only the newest few),
+// and every line of the talks page's year-by-year log, month by month.
+const { t, locale, localize, localHref } = useI18n(Astro);
 const { recent } = localize(home);
+const { talkLog, talkTagTones } = localize(talks);
 const page = (await getPage('whats-new', locale)).data;
 const tag = LOCALE_INFO[locale].tag;
+// Dated from the English log: translated month names ("dez") aren't parseable.
+const dates = talks.talkLog.flatMap((year) =>
+  year.entries.map((entry) => talkDate(year.year, entry.month)),
+);
+const talkLines = talkLog
+  .flatMap((year) => year.entries)
+  .map((entry, index) => ({ ...entry, date: dates[index]! }));
 ---
 
 <BaseLayout title={page.title} description={page.description}>
   <PageHero title={page.title} eyebrow={page.eyebrow} highlight={page.highlight} lead={page.lead} />
 
-  {byMonth(recent).map((month) => (
+  {byMonth(recent, talkLines).map((month) => (
     <Section id={month.date} title={formatMonth(month.date, tag)}>
-      <CardGrid cols={4}>
-        {month.items.map((item) => (
-          <Card
-            title={item.title}
-            href={item.href}
-            eyebrow={item.kind}
-            meta={formatMonth(item.date, tag)}
-            description={item.description}
-            image={item.image}
-            imageAlt={item.imageAlt}
-            imageFit={item.imageFit}
-          >
-            {item.links && <StoreBadges app={item.title} links={item.links} class="mt-auto pt-5" />}
-          </Card>
-        ))}
-      </CardGrid>
+      {month.items.length > 0 && (
+        <CardGrid cols={4}>
+          {month.items.map((item) => (
+            <Card
+              title={item.title}
+              href={item.href}
+              eyebrow={item.kind}
+              meta={formatMonth(item.date, tag)}
+              description={item.description}
+              image={item.image}
+              imageAlt={item.imageAlt}
+              imageFit={item.imageFit}
+            >
+              {item.links && (
+                <StoreBadges app={item.title} links={item.links} class="mt-auto pt-5" />
+              )}
+            </Card>
+          ))}
+        </CardGrid>
+      )}
+      {month.talks.length > 0 && (
+        <div class:list={['max-w-4xl', month.items.length > 0 && 'mt-8']} data-reveal>
+          <p class="eyebrow mb-3">
+            <a href={localHref('/what-i-do/talks-workshops#all-talks')} class="hover:underline">
+              {t('Talks & workshops')}
+            </a>
+          </p>
+          <ol class="border-line bg-surface-raised divide-line divide-y overflow-hidden rounded-3xl border shadow-[var(--shadow-sm)]">
+            {month.talks.map((entry) => (
+              <li class="p-4 sm:px-6 sm:py-5">
+                <p class="leading-relaxed text-pretty [overflow-wrap:anywhere]">
+                  <span class="text-accent-2 font-semibold">@</span>{' '}
+                  <span class="font-semibold">
+                    <TalkText text={entry.event} />
+                  </span>
+                  {entry.talk && (
+                    <>
+                      <span class="text-muted">{entry.separator ?? ' - '}</span>
+                      <TalkText text={entry.talk} />
+                    </>
+                  )}
+                </p>
+                <ul class="mt-2 flex flex-wrap gap-1.5" aria-label={t('Tags')}>
+                  {entry.tags.map((name) => (
+                    <li>
+                      <Tag tone={talkTagTones[name]}>#{t(name)}</Tag>
+                    </li>
+                  ))}
+                </ul>
+              </li>
+            ))}
+          </ol>
+        </div>
+      )}
     </Section>
   ))}
 </BaseLayout>
