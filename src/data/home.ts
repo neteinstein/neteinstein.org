@@ -26,6 +26,14 @@ import calendarHub from '../assets/my-apps/calendar-hub-feature.webp';
 import podcastShorts from '../assets/my-apps/podcast-shorts-feature.webp';
 import promptsCollection from '../assets/my-apps/prompts-collection-feature.webp';
 import espec from '../assets/my-apps/espec-feature.webp';
+import smsToolbox from '../assets/my-apps/sms-redirect-feature.webp';
+import familyMoments from '../assets/my-apps/family-moments-feature.webp';
+import coupleMoments from '../assets/my-apps/couple-moments-feature.webp';
+import netWorth from '../assets/my-apps/net-worth-feature.webp';
+import mathClashApp from '../assets/my-apps/math-clash-feature.webp';
+import memoryClash from '../assets/my-apps/memory-clash-feature.webp';
+import halloweenMinder from '../assets/my-apps/halloween-minder-feature.webp';
+import privateDns from '../assets/my-apps/private-dns-changer-feature.webp';
 
 export const welcome = {
   title: 'Welcome to my little virtual home',
@@ -358,5 +366,123 @@ export const recent: Recent[] = [
     image: feedbackDecks,
     imageAlt:
       'Two LoopGain card boxes: the “Feedback Sessions Deck” and the Portuguese “Baralho para sessões de feedback”',
+  },
+  {
+    kind: 'New app',
+    date: '2026-06',
+    title: 'SMS Toolbox',
+    href: '/my-apps#sms-redirect',
+    description:
+      'Back up and restore your texts with your own Gmail, plus forwarding rules and scheduled SMS. On Google Play.',
+    image: smsToolbox,
+    imageAlt:
+      'SMS Toolbox banner: a speech-bubble app icon, the tagline "Back up & restore your texts with your own Gmail. Plus forwarding rules and scheduled SMS." and two phones showing the redirect rules and the Backup to Gmail screen',
+    links: [
+      {
+        store: 'google-play',
+        href: 'https://play.google.com/store/apps/details?id=com.neteinstein.smsredirect',
+      },
+    ],
+  },
+  {
+    kind: 'New app',
+    date: '2026-08',
+    title: 'LoopGain Family',
+    href: '/my-apps#family-moments',
+    description:
+      'Spark deeper conversations with the people you love: ice breakers, memories, values and future dreams. On Google Play.',
+    image: familyMoments,
+    imageAlt:
+      'Family Moments banner: a campfire icon, the tagline "Spark deeper conversations with the people you love." and the topics Ice Breakers, Memories, Values and Future Dreams',
+    links: [
+      {
+        store: 'google-play',
+        href: 'https://play.google.com/store/apps/details?id=org.neteinstein.family',
+      },
+      { store: 'web', href: 'https://family.loopgain.org' },
+    ],
+  },
+  {
+    kind: 'New app',
+    date: '2026-09',
+    title: 'LoopGain Couples',
+    href: '/my-apps#couple-moments',
+    description:
+      'Swipe your way to deeper conversations: 600+ prompts in 5 languages, 100% private. On Google Play.',
+    image: coupleMoments,
+    imageAlt:
+      'Couple Moments banner: the app icon, the tagline "Swipe your way to deeper conversations", the badges 100% private, 5 languages and 600+ prompts, and two question cards',
+    links: [
+      {
+        store: 'google-play',
+        href: 'https://play.google.com/store/apps/details?id=org.neteinstein.couples',
+      },
+      { store: 'web', href: 'https://couples.loopgain.org' },
+    ],
+  },
+  {
+    kind: 'New app',
+    date: '2026-10',
+    title: 'Net Worth',
+    href: '/my-apps#net-worth',
+    description:
+      'Family finances, together: import your bank statements, catch spending spikes early and look years ahead. In beta.',
+    image: netWorth,
+    imageAlt:
+      'Net Worth banner: a rising-bar-chart app icon, the tagline "Family finances, together.", the points Import your bank statements, Catch spending spikes early and Look years ahead, and a phone showing the month\'s savings and a spending-spike alert',
+    links: [{ store: 'web', href: 'https://networth.pedrovicente.pt/' }],
+  },
+  {
+    kind: 'New game',
+    date: '2026-10',
+    title: 'MathClash',
+    href: '/my-games#math-clash',
+    description:
+      'A maths game for 2 to 4 players at once: answer the sums right and paint the board in your colour.',
+    image: mathClashApp,
+    imageAlt:
+      'MathClash banner: the app icon, a blue and red square split by a diagonal with a plus and a times sign, next to the title and the tagline "Two players, one screen"',
+    links: [{ store: 'web', href: 'https://mathclash.pedrovicente.pt/' }],
+  },
+  {
+    kind: 'New game',
+    date: '2026-10',
+    title: 'Memory Clash',
+    href: '/my-games#memory-clash',
+    description:
+      'A memory game for 2 to 4 players at once: repeat the sequences and conquer the board.',
+    image: memoryClash,
+    imageAlt:
+      'Memory Clash banner: the app icon next to the title and the tagline "Two players, one board"',
+    links: [{ store: 'web', href: 'https://memoryclash.pedrovicente.pt/' }],
+  },
+  {
+    kind: 'New game',
+    date: '2026-10',
+    title: 'Halloween Minder',
+    href: '/my-games#halloween-minder',
+    description:
+      'A spooky, silly maze game: shoot eyeballs at zombies, witches and pumpkins and survive 100 levels.',
+    image: halloweenMinder,
+    imageAlt:
+      'Halloween Minder banner: a spooky maze with monsters and the title "Halloween Minder"',
+    links: [{ store: 'web', href: 'https://mindera.github.io/Halloween-Minder/' }],
+  },
+  {
+    kind: 'New app',
+    date: '2026-11',
+    title: 'Private DNS Changer',
+    href: '/my-apps#private-dns-changer',
+    description:
+      "One-tap on/off for Android's Private DNS, set to the provider you choose. On Google Play.",
+    image: privateDns,
+    imageAlt:
+      'Private DNS Changer banner: a shield app icon, the tagline "Private DNS, one tap." and the app showing Private DNS on with a list of providers',
+    links: [
+      {
+        store: 'google-play',
+        href: 'https://play.google.com/store/apps/details?id=org.neteinstein.privatednschanger',
+      },
+    ],
   },
 ];

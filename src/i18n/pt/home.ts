@@ -62,6 +62,22 @@ export const home: Catalog = {
     'Prompts e rotinas de IA do mundo real que automatizam o dia a dia, prontos a copiar: refeições e compras da semana.',
   'Spec-driven development for teams where each function has a different AI, from product to code.':
     'Desenvolvimento orientado a especificações para equipas em que cada função tem uma IA diferente, do produto ao código.',
+  'Back up and restore your texts with your own Gmail, plus forwarding rules and scheduled SMS. On Google Play.':
+    'Faz cópia e restaura as tuas mensagens com o teu próprio Gmail, com regras de reencaminhamento e SMS agendados. No Google Play.',
+  'Spark deeper conversations with the people you love: ice breakers, memories, values and future dreams. On Google Play.':
+    'Conversas mais profundas com quem amas: quebra-gelos, memórias, valores e sonhos de futuro. No Google Play.',
+  'Swipe your way to deeper conversations: 600+ prompts in 5 languages, 100% private. On Google Play.':
+    'Desliza até conversas mais profundas: mais de 600 perguntas em 5 línguas, 100% privado. No Google Play.',
+  'Family finances, together: import your bank statements, catch spending spikes early and look years ahead. In beta.':
+    'As finanças da família, em conjunto: importa os extratos do banco, apanha picos de despesa cedo e olha anos à frente. Em beta.',
+  'A maths game for 2 to 4 players at once: answer the sums right and paint the board in your colour.':
+    'Um jogo de matemática para 2 a 4 jogadores em simultâneo: acerta nas contas e pinta o tabuleiro da tua cor.',
+  'A memory game for 2 to 4 players at once: repeat the sequences and conquer the board.':
+    'Um jogo de memória para 2 a 4 jogadores em simultâneo: repete as sequências e conquista o tabuleiro.',
+  'A spooky, silly maze game: shoot eyeballs at zombies, witches and pumpkins and survive 100 levels.':
+    'Um jogo de labirinto assustador e parvo: dispara globos oculares a zombies, bruxas e abóboras e sobrevive a 100 níveis.',
+  "One-tap on/off for Android's Private DNS, set to the provider you choose. On Google Play.":
+    'Liga e desliga o DNS privado do Android com um toque, com o fornecedor que escolheres. No Google Play.',
   Talk: 'Palestra',
   'Game night, sorted: 365 party games for the room and web games to play together on one screen, in one app.':
     'A noite de jogos resolvida: 365 jogos de grupo para a sala e jogos web para jogarem juntos num só ecrã, numa só app.',
