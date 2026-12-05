@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import Section from '../components/Section.astro';
+import CardGrid from '../components/CardGrid.astro';
+import Card from '../components/Card.astro';
+import StoreBadges from '../components/apps/StoreBadges.astro';
+import * as home from '../data/home';
+import { byMonth, formatMonth } from '../lib/recent';
+import { useI18n } from '../i18n';
+import { getPage } from '../i18n/content';
+import { LOCALE_INFO } from '../i18n/config';
+
+// Every entry of the home page's "Recently", which shows only the newest few.
+const { locale, localize } = useI18n(Astro);
+const { recent } = localize(home);
+const page = (await getPage('whats-new', locale)).data;
+const tag = LOCALE_INFO[locale].tag;
+---
+
+<BaseLayout title={page.title} description={page.description}>
+  <PageHero title={page.title} eyebrow={page.eyebrow} highlight={page.highlight} lead={page.lead} />
+
+  {byMonth(recent).map((month) => (
+    <Section id={month.date} title={formatMonth(month.date, tag)}>
+      <CardGrid cols={4}>
+        {month.items.map((item) => (
+          <Card
+            title={item.title}
+            href={item.href}
+            eyebrow={item.kind}
+            meta={formatMonth(item.date, tag)}
+            description={item.description}
+            image={item.image}
+            imageAlt={item.imageAlt}
+            imageFit={item.imageFit}
+          >
+            {item.links && <StoreBadges app={item.title} links={item.links} class="mt-auto pt-5" />}
+          </Card>
+        ))}
+      </CardGrid>
+    </Section>
+  ))}
+</BaseLayout>

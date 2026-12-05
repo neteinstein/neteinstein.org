@@ -1,9 +1,9 @@
 /**
- * The home page's "Recently" section: what's new on the site, newest first,
- * never more than a handful.
+ * What's new on the site, newest first: a handful in the home page's
+ * "Recently" section, every one of them on /whats-new.
  */
 
-/** The most items the section shows. */
+/** The most items the home page's section shows; /whats-new shows them all. */
 export const MAX_RECENT = 4;
 
 /** The newest `max` items by `date` (`YYYY-MM`); items from the same month keep their order. */
@@ -22,4 +22,17 @@ export function formatMonth(date: string, tag: string): string {
     new Date(Date.UTC(year, month - 1)),
   );
   return `${name} ${year}`;
+}
+
+/** Every item, newest first, in one group per month (`YYYY-MM`); items from the same month keep their order. */
+export function byMonth<T extends { date: string }>(
+  items: readonly T[],
+): { date: string; items: T[] }[] {
+  const groups: { date: string; items: T[] }[] = [];
+  for (const item of latest(items, Infinity)) {
+    const last = groups.at(-1);
+    if (last?.date === item.date) last.items.push(item);
+    else groups.push({ date: item.date, items: [item] });
+  }
+  return groups;
 }

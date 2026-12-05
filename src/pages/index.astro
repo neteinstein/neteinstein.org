@@ -10,7 +10,7 @@ import VideoEmbed from '../components/VideoEmbed.astro';
 import Icon from '../components/Icon.astro';
 import Portraits from '../components/home/Portraits.astro';
 import StoreBadges from '../components/apps/StoreBadges.astro';
-import { SITE } from '../config/site';
+import { SITE, WHATS_NEW } from '../config/site';
 import * as home from '../data/home';
 import { isExternal } from '../lib/url';
 import { formatMonth, latest } from '../lib/recent';
@@ -27,7 +27,12 @@ const previously = roles.filter((role) => role.past);
 <BaseLayout title={`${SITE.title} — ${t('Mobile Lead, Speaker & Improver')}`} bareTitle>
   <HomeHero />
 
-  <Section id="recently" eyebrow={t("What's new")} title={t('Recently')}>
+  <Section
+    id="recently"
+    eyebrow={t("What's new")}
+    title={t('Recently')}
+    titleHref={localHref(WHATS_NEW.href)}
+  >
     <CardGrid cols={4}>
       {latest(recent).map((item) => (
         <Card

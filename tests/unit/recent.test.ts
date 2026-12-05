@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { MAX_RECENT, formatMonth, latest } from '../../src/lib/recent';
+import { MAX_RECENT, byMonth, formatMonth, latest } from '../../src/lib/recent';
 
 describe('latest', () => {
   const item = (date: string, title: string) => ({ date, title });
@@ -32,5 +32,32 @@ describe('formatMonth', () => {
   it('names the month in the page language', () => {
     expect(formatMonth('2026-11', 'en')).toBe('Nov 2026');
     expect(formatMonth('2026-11', 'pt-PT')).toBe('nov. 2026');
+  });
+});
+
+describe('byMonth', () => {
+  const item = (date: string, title: string) => ({ date, title });
+
+  it('keeps every item, grouped by month, newest month first, in the listed order', () => {
+    const items = [
+      item('2026-11', 'a'),
+      item('2026-10', 'b'),
+      item('2026-12', 'c'),
+      item('2026-11', 'd'),
+      item('2026-09', 'e'),
+      item('2026-11', 'f'),
+    ];
+    expect(
+      byMonth(items).map((month) => [month.date, month.items.map((entry) => entry.title)]),
+    ).toEqual([
+      ['2026-12', ['c']],
+      ['2026-11', ['a', 'd', 'f']],
+      ['2026-10', ['b']],
+      ['2026-09', ['e']],
+    ]);
+  });
+
+  it('is empty for no items', () => {
+    expect(byMonth([])).toEqual([]);
   });
 });
