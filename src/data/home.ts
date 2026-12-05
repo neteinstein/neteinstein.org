@@ -26,6 +26,8 @@ import calendarHub from '../assets/my-apps/calendar-hub-feature.webp';
 import podcastShorts from '../assets/my-apps/podcast-shorts-feature.webp';
 import promptsCollection from '../assets/my-apps/prompts-collection-feature.webp';
 import espec from '../assets/my-apps/espec-feature.webp';
+import instaMaps from '../assets/my-apps/instamaps-feature.webp';
+import instaProducts from '../assets/my-apps/instaproducts-feature.webp';
 import smsToolbox from '../assets/my-apps/sms-redirect-feature.webp';
 import familyMoments from '../assets/my-apps/family-moments-feature.webp';
 import coupleMoments from '../assets/my-apps/couple-moments-feature.webp';
@@ -484,5 +486,29 @@ export const recent: Recent[] = [
         href: 'https://play.google.com/store/apps/details?id=org.neteinstein.privatednschanger',
       },
     ],
+  },
+  {
+    kind: 'New app',
+    date: '2026-04',
+    title: 'InstaMaps',
+    href: '/my-apps#instamaps',
+    description:
+      'Share a Reel or TikTok, get a Google Maps pin: it reads the place off the video and opens it in Maps.',
+    image: instaMaps,
+    imageAlt:
+      'InstaMaps banner: the app icon, a camera over a folded map with a pin, the title, the tagline "See the pin behind the Reel you just watched." and a phone showing a list of places found with an Open in Google Maps button',
+    links: [{ store: 'github', href: 'https://github.com/neteinstein/InstaMaps' }],
+  },
+  {
+    kind: 'New app',
+    date: '2026-08',
+    title: 'InstaProducts',
+    href: '/my-apps#instaproducts',
+    description:
+      "Share a Reel or TikTok, get the product link: it spots what is featured and opens it on Sainsbury's or Argos.",
+    image: instaProducts,
+    imageAlt:
+      'InstaProducts banner: the app icon, a shopping bag with a play button, the title, the tagline "Spot the product in the Reel you just watched." and a phone showing a list of products found with an Open on retailer button',
+    links: [{ store: 'github', href: 'https://github.com/neteinstein/InstaProducts' }],
   },
 ];

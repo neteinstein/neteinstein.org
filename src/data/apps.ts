@@ -29,6 +29,10 @@ import allowedNames from '../assets/my-apps/allowed-names-feature.webp';
 import allowedNamesIcon from '../assets/my-apps/allowed-names-icon.webp';
 import privateDns from '../assets/my-apps/private-dns-changer-feature.webp';
 import privateDnsIcon from '../assets/my-apps/private-dns-changer-icon.webp';
+import instaMaps from '../assets/my-apps/instamaps-feature.webp';
+import instaMapsIcon from '../assets/my-apps/instamaps-icon.webp';
+import instaProducts from '../assets/my-apps/instaproducts-feature.webp';
+import instaProductsIcon from '../assets/my-apps/instaproducts-icon.webp';
 import invoice2gdrive from '../assets/my-apps/invoice2gdrive-feature.webp';
 import invoice2gdriveIcon from '../assets/my-apps/invoice2gdrive-icon.webp';
 import netWorth from '../assets/my-apps/net-worth-feature.webp';
@@ -248,6 +252,34 @@ const smsToolbox: AppListing = {
   ],
   // The navigation walkthrough from the app's repo (store-listing/video), silent, scaled to 720p.
   videoFile: [{ src: smsToolboxNavigationMp4, type: 'video/mp4' }],
+};
+
+const instaMapsApp: AppListing = {
+  id: 'instamaps',
+  title: 'InstaMaps',
+  description: [
+    'Share an Instagram Reel or TikTok video and get a Google Maps pin back: it reads the place off the screen, storefront signs and text overlays included, and hands you a link straight into Google Maps. Everything runs on your phone, with your own free Gemini key.',
+  ],
+  image: instaMaps,
+  imageAlt:
+    'InstaMaps banner: the app icon, a camera over a folded map with a pin, the title, the tagline "See the pin behind the Reel you just watched." and a phone showing a list of places found with an Open in Google Maps button',
+  icon: instaMapsIcon,
+  platform: 'Android',
+  links: [{ store: 'github', href: 'https://github.com/neteinstein/InstaMaps' }],
+};
+
+const instaProductsApp: AppListing = {
+  id: 'instaproducts',
+  title: 'InstaProducts',
+  description: [
+    "Share an Instagram Reel or TikTok video and get the product link: it reads the caption and on-screen text, asks Gemini what is being featured and opens it on Sainsbury's, or Argos when Sainsbury's doesn't sell it. Everything runs on your phone, with your own free Gemini key.",
+  ],
+  image: instaProducts,
+  imageAlt:
+    'InstaProducts banner: the app icon, a shopping bag with a play button, the title, the tagline "Spot the product in the Reel you just watched." and a phone showing a list of products found with an Open on retailer button',
+  icon: instaProductsIcon,
+  platform: 'Android',
+  links: [{ store: 'github', href: 'https://github.com/neteinstein/InstaProducts' }],
 };
 
 const allowedNamesApp: AppListing = {
@@ -633,7 +665,15 @@ export const appPlatforms: AppPlatform[] = [
         id: 'utils',
         title: 'Utils',
         category: 'UtilitiesApplication',
-        apps: [goodCompanyApp, smsToolbox, privateDnsApp, perfsentientApp, allowedNamesApp],
+        apps: [
+          goodCompanyApp,
+          smsToolbox,
+          privateDnsApp,
+          perfsentientApp,
+          allowedNamesApp,
+          instaMapsApp,
+          instaProductsApp,
+        ],
       },
       {
         id: 'finance',
