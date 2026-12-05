@@ -54,6 +54,34 @@ export const home: Catalog = {
     'Os slides por trás das sessões de feedback LoopGain: porque é que o feedback importa, como corre uma sessão e como facilitar uma.',
   'The send-off, sorted: 39 games for bachelor and bachelorette parties, to search, filter and play offline, in one app.':
     'A despedida resolvida: 39 jogos para despedidas de solteiro e de solteira, para pesquisar, filtrar e jogar offline, numa só app.',
+  'A macOS menu bar app that copies meetings from your other calendars into your main one, so nobody books over them.':
+    'Uma app da barra de menus do macOS que copia reuniões dos teus outros calendários para o principal, para que ninguém marque por cima.',
+  'One command turns a podcast episode into vertical shorts: the crop follows who is talking and captions light up word by word.':
+    'Um comando transforma um episódio de podcast em shorts verticais: o enquadramento segue quem fala e as legendas acendem palavra a palavra.',
+  'Real-world AI prompts and routines that automate everyday life, ready to copy: weekly meals and groceries.':
+    'Prompts e rotinas de IA do mundo real que automatizam o dia a dia, prontos a copiar: refeições e compras da semana.',
+  'Spec-driven development for teams where each function has a different AI, from product to code.':
+    'Desenvolvimento orientado a especificações para equipas em que cada função tem uma IA diferente, do produto ao código.',
+  'Back up and restore your texts with your own Gmail, plus forwarding rules and scheduled SMS. On Google Play.':
+    'Faz cópia e restaura as tuas mensagens com o teu próprio Gmail, com regras de reencaminhamento e SMS agendados. No Google Play.',
+  'Spark deeper conversations with the people you love: ice breakers, memories, values and future dreams. On Google Play.':
+    'Conversas mais profundas com quem amas: quebra-gelos, memórias, valores e sonhos de futuro. No Google Play.',
+  'Swipe your way to deeper conversations: 600+ prompts in 5 languages, 100% private. On Google Play.':
+    'Desliza até conversas mais profundas: mais de 600 perguntas em 5 línguas, 100% privado. No Google Play.',
+  'Family finances, together: import your bank statements, catch spending spikes early and look years ahead. In beta.':
+    'As finanças da família, em conjunto: importa os extratos do banco, apanha picos de despesa cedo e olha anos à frente. Em beta.',
+  'A maths game for 2 to 4 players at once: answer the sums right and paint the board in your colour.':
+    'Um jogo de matemática para 2 a 4 jogadores em simultâneo: acerta nas contas e pinta o tabuleiro da tua cor.',
+  'A memory game for 2 to 4 players at once: repeat the sequences and conquer the board.':
+    'Um jogo de memória para 2 a 4 jogadores em simultâneo: repete as sequências e conquista o tabuleiro.',
+  'A spooky, silly maze game: shoot eyeballs at zombies, witches and pumpkins and survive 100 levels.':
+    'Um jogo de labirinto assustador e parvo: dispara globos oculares a zombies, bruxas e abóboras e sobrevive a 100 níveis.',
+  "One-tap on/off for Android's Private DNS, set to the provider you choose. On Google Play.":
+    'Liga e desliga o DNS privado do Android com um toque, com o fornecedor que escolheres. No Google Play.',
+  'Share a Reel or TikTok, get a Google Maps pin: it reads the place off the video and opens it in Maps.':
+    'Partilha um Reel ou TikTok e recebe um pin do Google Maps: lê o sítio no vídeo e abre-o no Maps.',
+  "Share a Reel or TikTok, get the product link: it spots what is featured and opens it on Sainsbury's or Argos.":
+    "Partilha um Reel ou TikTok e recebe o link do produto: percebe o que aparece e abre-o no Sainsbury's ou no Argos.",
   Talk: 'Palestra',
   'Game night, sorted: 365 party games for the room and web games to play together on one screen, in one app.':
     'A noite de jogos resolvida: 365 jogos de grupo para a sala e jogos web para jogarem juntos num só ecrã, numa só app.',
