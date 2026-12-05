@@ -26,6 +26,7 @@ const PUBLISHED = [
   '/privacy/dashface-watch-face',
   '/privacy/good-company',
   '/privacy/receipt2sheet',
+  '/privacy/bachelor-party-box-app',
   // Child safety standards, linked from the Play Console for apps in the social category.
   '/child-safety/good-company',
 ];

@@ -132,6 +132,7 @@ export const PRIVACY_POLICIES: NavLeaf[] = [
   { label: 'Scam Detector', href: '/privacy/scam-detector-chrome-plugin' },
   { label: 'Perfsentient', href: '/privacy/perfsentient' },
   { label: 'GameBox', href: '/privacy/gamebox-app' },
+  { label: 'Bachelor Party Box', href: '/privacy/bachelor-party-box-app' },
   { label: 'Dashface', href: '/privacy/dashface-watch-face' },
   { label: 'Good Company', href: '/privacy/good-company' },
   { label: 'Receipt2Sheet', href: '/privacy/receipt2sheet' },

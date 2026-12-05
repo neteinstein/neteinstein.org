@@ -41,6 +41,8 @@ import memoryClash from '../assets/my-apps/memory-clash-feature.webp';
 import memoryClashIcon from '../assets/my-apps/memory-clash-icon.webp';
 import gamebox from '../assets/my-apps/gamebox-feature.webp';
 import gameboxIcon from '../assets/my-apps/gamebox-icon.webp';
+import bachelorPartyBox from '../assets/my-apps/bachelor-party-box-feature.webp';
+import bachelorPartyBoxIcon from '../assets/my-apps/bachelor-party-box-icon.webp';
 import pensatempo from '../assets/my-apps/pensatempo-feature.webp';
 import pensatempoIcon from '../assets/my-apps/pensatempo-icon.webp';
 import halloweenMinder from '../assets/my-apps/halloween-minder-feature.webp';
@@ -378,6 +380,22 @@ const gameboxApp: AppListing = {
   ],
 };
 
+const bachelorPartyBoxApp: AppListing = {
+  id: 'bachelor-party-box',
+  title: 'Bachelor Party Box',
+  description: [
+    'The send-off, sorted: the ',
+    { label: '39 bachelor party games', href: '/games#bachelor-olympics' },
+    ' in one app, for bachelor and bachelorette parties. Search and filter by place, age or group size, roll a "surprise me" and tick off the materials as you gather them. Works offline, in English and Portuguese.',
+  ],
+  image: bachelorPartyBox,
+  imageAlt:
+    'Bachelor Party Box banner: a gift-box app icon with a ring and a cocktail glass, the title, the tagline "The send-off, sorted.", the chips In person and Works offline, and two phones showing the game list and the Ring Hunt game',
+  icon: bachelorPartyBoxIcon,
+  privacy: '/privacy/bachelor-party-box-app',
+  links: [{ store: 'web', href: 'https://batchelorpartybox.pedrovicente.pt/' }],
+};
+
 const mathClashApp: AppListing = {
   id: 'math-clash',
   title: 'MathClash',
@@ -675,13 +693,19 @@ export const appPlatforms: AppPlatform[] = [
   },
 ];
 
-/** The sections of /my-games, which has no tabs: the all-in-one app (featured), educational, festivity, then concept games. */
+/** The sections of /my-games, which has no tabs: the all-in-one app (featured), party, educational, festivity, then concept games. */
 export const gameGroups: AppGroup[] = [
   {
     id: 'all-in-one',
     title: 'All-in-One',
     category: 'GameApplication',
     apps: [gameboxApp],
+  },
+  {
+    id: 'party-games',
+    title: 'Party Games',
+    category: 'GameApplication',
+    apps: [bachelorPartyBoxApp],
   },
   {
     id: 'educational-games',
