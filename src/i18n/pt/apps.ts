@@ -79,6 +79,13 @@ export const apps: Catalog = {
     ' para o espaço onde estás, para pesquisar e filtrar por local, idade, tamanho do grupo ou materiais, e os jogos web abaixo para jogarem juntos num só ecrã. Funciona offline, em português e inglês.',
   'GameBox banner: a gift-box app icon with a balloon and a play button, the title, the tagline "Game night, sorted.", the chips In person and Digital, and two phones showing the home screen and the digital games':
     'Banner do GameBox: um ícone de caixa de presente com um balão e um botão de play, o título, o slogan "Game night, sorted.", as etiquetas In person e Digital, e dois telemóveis a mostrar o ecrã inicial e os jogos digitais',
+  'Party Games': 'Jogos de festa',
+  'The send-off, sorted: the ': 'A despedida resolvida: os ',
+  '39 bachelor party games': '39 jogos de despedida de solteiro',
+  ' in one app, for bachelor and bachelorette parties. Search and filter by place, age or group size, roll a "surprise me" and tick off the materials as you gather them. Works offline, in English and Portuguese.':
+    ' numa só app, para despedidas de solteiro e de solteira. Pesquisa e filtra por local, idade ou tamanho do grupo, pede um "surpreende-me" e risca os materiais à medida que os juntas. Funciona offline, em português e inglês.',
+  'Bachelor Party Box banner: a gift-box app icon with a ring and a cocktail glass, the title, the tagline "The send-off, sorted.", the chips In person and Works offline, and two phones showing the game list and the Ring Hunt game':
+    'Banner do Bachelor Party Box: um ícone de caixa de presente com um anel e um copo de cocktail, o título, o slogan "The send-off, sorted.", as etiquetas In person e Works offline, e dois telemóveis a mostrar a lista de jogos e o jogo Ring Hunt',
   'Educational Games': 'Jogos educativos',
   'Festivity Games': 'Jogos festivos',
   'In Concept': 'Em conceito',
