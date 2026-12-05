@@ -44,8 +44,8 @@ export const home: Catalog = {
     'O cão de guarda do teu telemóvel: encontra as apps que gastam a bateria ou mostram anúncios, num relatório diário.',
   'A battery-friendly Wear OS watch face: health bars around the bezel, the weather and your next meetings in the middle.':
     'Um mostrador para Wear OS que poupa bateria: barras de saúde à volta do aro, e o tempo e as tuas próximas reuniões ao centro.',
-  "A little CRM for friendship, now in alpha testing: birthdays, catch-ups and a gentle nudge before it's been too long.":
-    'Um pequeno CRM para a amizade, agora em testes alfa: aniversários, encontros e um lembrete gentil antes que passe demasiado tempo.',
+  "A little CRM for friendship, now on Google Play: birthdays, catch-ups and a gentle nudge before it's been too long.":
+    'Um pequeno CRM para a amizade, agora no Google Play: aniversários, encontros e um lembrete gentil antes que passe demasiado tempo.',
   'Warns you before a fake login, a brand-new domain or a marketplace chat scam gets your money.':
     'Avisa-te antes que um login falso, um domínio acabado de criar ou uma burla em chats de marketplace te leve o dinheiro.',
   'Games for 2 to 4 players on one screen: MathClash, Memory Clash and Halloween Minder, free in the browser.':

@@ -135,6 +135,23 @@ export const recent: Recent[] = [
   },
   {
     kind: 'New app',
+    date: '2026-12',
+    title: 'Good Company',
+    href: '/my-apps#good-company',
+    description:
+      "A little CRM for friendship, now on Google Play: birthdays, catch-ups and a gentle nudge before it's been too long.",
+    image: goodCompany,
+    imageAlt:
+      "Good Company banner: five phones showing the home screen, a friend's page, the I'm with… check-in, the Coming up agenda in dark mode and AI ideas",
+    links: [
+      {
+        store: 'google-play',
+        href: 'https://play.google.com/store/apps/details?id=org.goodcompany.app',
+      },
+    ],
+  },
+  {
+    kind: 'New app',
     date: '2026-11',
     title: 'Receipt2Sheet',
     href: '/my-apps#invoice2gdrive',
@@ -249,17 +266,6 @@ export const recent: Recent[] = [
         href: 'https://play.google.com/store/apps/details?id=org.neteinstein.dashface',
       },
     ],
-  },
-  {
-    kind: 'New app',
-    date: '2026-11',
-    title: 'Good Company',
-    href: '/my-apps#good-company',
-    description:
-      "A little CRM for friendship, now in alpha testing: birthdays, catch-ups and a gentle nudge before it's been too long.",
-    image: goodCompany,
-    imageAlt:
-      "Good Company banner: five phones showing the home screen, a friend's page, the I'm with… check-in, the Coming up agenda in dark mode and AI ideas",
   },
   {
     kind: 'Browser extension',
