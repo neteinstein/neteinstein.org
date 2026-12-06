@@ -66,14 +66,17 @@ export const highlights: ArticleHighlightGroup[] = [
           {
             label: 'Android: Multi module/Global test code coverage',
             href: 'https://medium.com/code-procedure-and-rants/global-test-code-coverage-on-android-ui-tests-unit-tests-50bcec68b16a',
+            date: '2018-06',
           },
           {
             label: 'Android: My default Proguard configuration',
             href: 'https://medium.com/code-procedure-and-rants/android-my-standard-proguard-ffeceaf65521',
+            date: '2018-06',
           },
           {
             label: 'Retrofit or Apollo + RxJava: How to reuse requests',
             href: 'https://medium.com/code-procedure-and-rants/retrofit-rxjava-how-to-do-one-rest-call-for-multiple-subscribers-feb263c5b992',
+            date: '2018-06',
           },
         ],
       },
@@ -83,6 +86,7 @@ export const highlights: ArticleHighlightGroup[] = [
           {
             label: 'Used modified hosts on Android Emulator',
             href: 'https://medium.com/code-procedure-and-rants/use-modified-hosts-file-on-android-emulator-4f29f5d12ac1',
+            date: '2017-10',
           },
         ],
       },
@@ -92,6 +96,7 @@ export const highlights: ArticleHighlightGroup[] = [
           {
             label: 'Not another interviews article',
             href: 'https://medium.com/code-procedure-and-rants/not-another-android-interviews-article-5b478671793b',
+            date: '2016-07',
           },
         ],
       },
@@ -126,6 +131,7 @@ export const highlights: ArticleHighlightGroup[] = [
           {
             label: 'Mindera: A story about salaries - part 2',
             href: 'https://medium.com/mindera/a-story-about-salaries-part-2-9597a1348524',
+            date: '2019-01',
           },
         ],
       },
@@ -135,6 +141,7 @@ export const highlights: ArticleHighlightGroup[] = [
           {
             label: 'Not another Android interviews article',
             href: 'https://medium.com/@neteinstein/not-another-android-interviews-article-5b478671793b',
+            date: '2016-07',
           },
         ],
       },

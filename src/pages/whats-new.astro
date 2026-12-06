@@ -37,12 +37,14 @@ const episodes = shows.flatMap((show) =>
     date ? [{ ...episode, date, show: show.name, slug: show.slug }] : [],
   ),
 );
-// An article listed in two highlight columns shows up once.
+// An article listed in two highlight columns shows up once, even under two
+// URLs: Medium's end in the post's id.
+const articleKey = (href: string) => /-?([0-9a-f]{10,12})$/.exec(href)?.[1] ?? href;
 const writing = new Map(
   highlights
     .flatMap((group) => group.years.flatMap((year) => year.articles))
     .flatMap(({ date, ...article }) => (date ? [{ ...article, date }] : []))
-    .map((article) => [article.href, article]),
+    .map((article) => [articleKey(article.href), article]),
 );
 const outletOf = (href: string) =>
   outlets.find((outlet) => new URL(href).hostname.endsWith(new URL(outlet.href).hostname))?.name ??

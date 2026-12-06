@@ -36,6 +36,9 @@ import mathClashApp from '../assets/my-apps/math-clash-feature.webp';
 import memoryClash from '../assets/my-apps/memory-clash-feature.webp';
 import halloweenMinder from '../assets/my-apps/halloween-minder-feature.webp';
 import privateDns from '../assets/my-apps/private-dns-changer-feature.webp';
+import gameNightArticle from '../assets/what-i-do/articles/game-night-medium.webp';
+import appsArticle from '../assets/what-i-do/articles/apps-ive-written-medium.webp';
+import mediumLogo from '../assets/what-i-do/articles/medium-logo.webp';
 
 export const welcome = {
   title: 'Welcome to my little virtual home',
@@ -135,6 +138,39 @@ export const glimpses: Glimpse[] = [
  * so adding one pushes the oldest off — delete it here when that happens.
  */
 export const recent: Recent[] = [
+  {
+    kind: 'New article',
+    date: '2026-11',
+    title: 'Game night? I have you covered!',
+    href: 'https://neteinstein.medium.com/game-night-i-have-you-covered-4f018b1fd479',
+    description:
+      'Every game I made, in one Medium post: party games, three that teach, a spooky maze and one still on the drawing board.',
+    image: gameNightArticle,
+    imageAlt:
+      'App icons of my games scattered around a dotted circle on a dark background: a gift box with a balloon and a gamepad, plus and times signs, a four-colour flower, dice, a halo and devil horns, and a one-eyed pumpkin',
+  },
+  {
+    kind: 'New article',
+    date: '2026-11',
+    title: 'Apps I’ve written',
+    href: 'https://neteinstein.medium.com/apps-ive-written-b98f74892347',
+    description:
+      'Every app I’ve built, all of them free, grouped by where they run, in one Medium post.',
+    image: appsArticle,
+    imageAlt:
+      'App icons of my apps scattered around a dotted circle on a dark background: a terminal prompt in a speech bubble, a calendar with sync arrows, a moon over hills, shields with an exclamation mark and a padlock, a checklist grid, a microphone and a watch face',
+  },
+  {
+    kind: 'New article',
+    date: '2026-10',
+    title: 'My AI Toolkit',
+    href: 'https://neteinstein.medium.com/my-ai-toolkit-096f057025c2',
+    description:
+      'AI made code cheap: the AI tools I use every day, shared like my lists of macOS apps, Android apps and Chrome extensions.',
+    image: mediumLogo,
+    imageAlt: 'Medium logo',
+    imageFit: 'contain',
+  },
   {
     kind: 'New app',
     date: '2026-12',
