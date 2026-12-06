@@ -120,6 +120,14 @@ export const DONATE: NavLeaf = { label: 'Donate', href: '/donate' };
 export const WHATS_NEW: NavLeaf = { label: "What's new", href: '/whats-new' };
 
 /**
+ * The family's gift ideas. Shared by link rather than from the header or the
+ * footer, and kept out of search results and the sitemap since it names the
+ * boys; `navPages()` still lists it so it gets a Portuguese mirror and a
+ * breadcrumb label (the 404 page leaves it out).
+ */
+export const WISHLIST: NavLeaf = { label: 'Wishlist', href: '/wishlist' };
+
+/**
  * The apps' privacy policies, moved here from a Google Sites page of their own
  * (sites.google.com/view/neteinstein-privacy-policies) and kept at the same
  * slugs. Like the donate page they are outside the header: each app's card
@@ -172,14 +180,14 @@ export const SOCIALS: SocialLink[] = [
   },
 ];
 
-/** Every leaf page in the nav, in menu order, then the footer's donate page, the what's-new page, the privacy policies and the child safety standards. Used by the sitemap and 404 page. */
+/** Every leaf page in the nav, in menu order, then the footer's donate page, the what's-new page, the wishlist, the privacy policies and the child safety standards. Used by the sitemap and 404 page. */
 export function navPages(): NavLeaf[] {
   return NAV.flatMap((item) => [
     ...(item.href ? [{ label: item.label, href: item.href }] : []),
     ...(item.children ?? []),
   ])
     .filter((page) => page.href.startsWith('/'))
-    .concat(DONATE, WHATS_NEW, PRIVACY, PRIVACY_POLICIES, CHILD_SAFETY_STANDARDS);
+    .concat(DONATE, WHATS_NEW, WISHLIST, PRIVACY, PRIVACY_POLICIES, CHILD_SAFETY_STANDARDS);
 }
 
 /**

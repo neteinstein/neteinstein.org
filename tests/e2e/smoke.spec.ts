@@ -117,3 +117,27 @@ test.describe('the feedback talk deck on /teams/feedback', () => {
     await expect(total).not.toHaveText(before);
   });
 });
+
+test('a wishlist section sorts its gifts by price and back to A–Z', async ({ page }) => {
+  await page.goto('/wishlist');
+  const toggle = page.locator('[data-gift-sort]').first();
+  await expect(toggle).toBeVisible();
+  const list = page.locator(`#${await toggle.getAttribute('data-gift-sort')}`);
+  const prices = () =>
+    list.locator(':scope > li').evaluateAll((items) => items.map((item) => item.dataset.price));
+  const titles = () => list.locator(':scope > li h3').allInnerTexts();
+
+  const alphabetical = await titles();
+  expect(alphabetical.length).toBeGreaterThan(1);
+
+  await toggle.locator('button[data-order="price"]').click();
+  await expect(toggle.locator('button[data-order="price"]')).toHaveAttribute(
+    'aria-pressed',
+    'true',
+  );
+  const sorted = (await prices()).map(Number);
+  expect(sorted).toEqual([...sorted].sort((a, b) => a - b));
+
+  await toggle.locator('button[data-order="name"]').click();
+  expect(await titles()).toEqual(alphabetical);
+});

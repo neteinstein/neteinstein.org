@@ -24,3 +24,4 @@ export * from './porto';
 export * from './kids';
 export * from './tesla';
 export * from './donate';
+export * from './wishlist';

@@ -23,6 +23,7 @@ import { tech } from './tech';
 import { tesla } from './tesla';
 import { tools } from './tools';
 import { ui } from './ui';
+import { wishlist } from './wishlist';
 import { workshops } from './workshops';
 
 export const pt: Catalog = {
@@ -46,4 +47,5 @@ export const pt: Catalog = {
   ...portoKids,
   ...tesla,
   ...donate,
+  ...wishlist,
 };
