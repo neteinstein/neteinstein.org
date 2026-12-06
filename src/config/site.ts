@@ -120,6 +120,20 @@ export const DONATE: NavLeaf = { label: 'Donate', href: '/donate' };
 export const WHATS_NEW: NavLeaf = { label: "What's new", href: '/whats-new' };
 
 /**
+ * The family's gift ideas. Only reachable by its link: never in a menu, the
+ * footer, the 404 page or the sitemap, and kept out of search results, since
+ * it names the boys. Listed in `UNLISTED_PAGES`, not `navPages()`.
+ */
+export const WISHLIST: NavLeaf = { label: 'Wishlist', href: '/wishlist' };
+
+/**
+ * Pages reachable only by their link, so they stay out of `navPages()` and
+ * everything built from it. The i18n helpers still know them, so each gets its
+ * Portuguese mirror and a working language switch.
+ */
+export const UNLISTED_PAGES: NavLeaf[] = [WISHLIST];
+
+/**
  * The apps' privacy policies, moved here from a Google Sites page of their own
  * (sites.google.com/view/neteinstein-privacy-policies) and kept at the same
  * slugs. Like the donate page they are outside the header: each app's card

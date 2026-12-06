@@ -6,7 +6,7 @@ import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 
-import { SITE, navPages } from './src/config/site.ts';
+import { SITE, UNLISTED_PAGES, navPages } from './src/config/site.ts';
 import { DEFAULT_LOCALE, LOCALES, LOCALE_INFO } from './src/i18n/config.ts';
 import cloudflareRedirects from './src/integrations/cloudflare-redirects.ts';
 import directoryIndexes from './src/integrations/directory-indexes.ts';
@@ -26,6 +26,9 @@ const base = process.env.BASE_PATH || undefined;
  */
 const to = (path) => (base ? `${base.replace(/\/+$/, '')}${path === '/' ? '/' : path}` : path);
 
+/** Pages kept out of the sitemap, in every locale. */
+const SITEMAP_EXCLUDED = ['/easter-egg', ...UNLISTED_PAGES.map((page) => page.href)];
+
 // https://astro.build/config
 export default defineConfig({
   site: SITE.url,
@@ -37,8 +40,12 @@ export default defineConfig({
     react(),
     mdx(),
     sitemap({
-      // The easter egg is meant to be found in the source, not the sitemap.
-      filter: (page) => !page.endsWith('/easter-egg'),
+      // The easter egg is meant to be found in the source, not the sitemap,
+      // and the unlisted pages (the wishlist) only by their link.
+      filter: (page) => {
+        const path = new URL(page).pathname.replace(/\/+$/, '');
+        return !SITEMAP_EXCLUDED.some((href) => path.endsWith(href));
+      },
       i18n: {
         defaultLocale: DEFAULT_LOCALE,
         locales: Object.fromEntries(LOCALES.map((locale) => [locale, LOCALE_INFO[locale].tag])),

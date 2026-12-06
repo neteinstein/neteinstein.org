@@ -10,10 +10,16 @@
  *   BASE_PATH  the deploy base the build used (e.g. `/__base-check__`). Every
  *              internal link must then start with it — a link that doesn't
  *              skipped `withBase()` and would 404 under a sub-path.
+ *
+ * It also fails any page that links to one of `UNLISTED_PAGES` (`/wishlist`),
+ * which must stay reachable only by their own link. The page itself and its
+ * other-language twin may link to each other (the language switch, hreflang).
  */
 import { readdir, readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
+import { UNLISTED_PAGES } from '../src/config/site.ts';
+import { DEFAULT_LOCALE, LOCALES } from '../src/i18n/config.ts';
 
 const DIST = path.resolve(process.env.DIST ?? 'dist');
 const BASE = (process.env.BASE_PATH ?? '').replace(/\/+$/, '');
@@ -48,6 +54,24 @@ function candidatesFor(urlPath) {
   return [base, `${base}.html`, path.join(base, 'index.html')];
 }
 
+/**
+ * A base-free URL path as the page it names, without locale prefix, `.html`,
+ * trailing `/index` or slash: `/pt/wishlist.html` → `/wishlist`.
+ */
+function pageOf(sitePath) {
+  let page = sitePath
+    .replace(/\.html$/, '')
+    .replace(/\/index$/, '')
+    .replace(/\/+$/, '');
+  const locale = LOCALES.find(
+    (candidate) => candidate !== DEFAULT_LOCALE && `${page}/`.startsWith(`/${candidate}/`),
+  );
+  if (locale) page = page.slice(locale.length + 1);
+  return page || '/';
+}
+
+const UNLISTED = new Set(UNLISTED_PAGES.map((page) => page.href));
+
 const pages = await htmlFiles(DIST);
 
 // A stale or half-written dist/ would otherwise sail through with nothing to
@@ -63,6 +87,7 @@ let checked = 0;
 for (const page of pages) {
   const html = await readFile(page, 'utf8');
   const seen = new Set();
+  const self = pageOf(`/${path.relative(DIST, page).split(path.sep).join('/')}`);
 
   for (const [, raw] of html.matchAll(ATTR_PATTERN)) {
     // Skip external, protocol-relative, and non-navigational schemes.
@@ -92,6 +117,11 @@ for (const page of pages) {
     if (!candidatesFor(sitePath).some((candidate) => existsSync(candidate))) {
       failures.push(`${rel(page)} → ${withoutHash} (no matching file in dist/)`);
     }
+
+    const target = pageOf(sitePath);
+    if (UNLISTED.has(target) && target !== self) {
+      failures.push(`${rel(page)} → ${withoutHash} (unlisted page — only reachable by its link)`);
+    }
   }
 }
 
@@ -102,7 +132,7 @@ function rel(file) {
 console.log(`Checked ${checked} internal links across ${pages.length} pages.`);
 
 if (failures.length > 0) {
-  console.error(`\n${failures.length} broken link(s):`);
+  console.error(`\n${failures.length} bad link(s):`);
   for (const failure of failures) console.error(`  ✗ ${failure}`);
   process.exit(1);
 }
