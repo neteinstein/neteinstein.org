@@ -15,7 +15,7 @@
  *
  * Components get all three from `useI18n(Astro)`.
  */
-import { navPages } from '../config/site';
+import { UNLISTED_PAGES, navPages } from '../config/site';
 import { stripBase, withBase } from '../lib/url';
 import { DEFAULT_LOCALE, LOCALES } from './config';
 import type { Locale } from './config';
@@ -28,8 +28,11 @@ export type Catalog = Record<string, string>;
 
 const CATALOGS: Record<Locale, Catalog> = { en: {}, pt };
 
-/** Site-absolute, base-free paths of every page — the ones that exist in every locale. */
-const PAGE_PATHS = new Set(['/', ...navPages().map((page) => page.href)]);
+/**
+ * Site-absolute, base-free paths of every page — the ones that exist in every
+ * locale — including those reachable only by their link.
+ */
+const PAGE_PATHS = new Set(['/', ...[...navPages(), ...UNLISTED_PAGES].map((page) => page.href)]);
 
 function isLocale(value: string | undefined): value is Locale {
   return (LOCALES as readonly string[]).includes(value ?? '');

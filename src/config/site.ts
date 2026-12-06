@@ -120,12 +120,18 @@ export const DONATE: NavLeaf = { label: 'Donate', href: '/donate' };
 export const WHATS_NEW: NavLeaf = { label: "What's new", href: '/whats-new' };
 
 /**
- * The family's gift ideas. Shared by link rather than from the header or the
- * footer, and kept out of search results and the sitemap since it names the
- * boys; `navPages()` still lists it so it gets a Portuguese mirror and a
- * breadcrumb label (the 404 page leaves it out).
+ * The family's gift ideas. Only reachable by its link: never in a menu, the
+ * footer, the 404 page or the sitemap, and kept out of search results, since
+ * it names the boys. Listed in `UNLISTED_PAGES`, not `navPages()`.
  */
 export const WISHLIST: NavLeaf = { label: 'Wishlist', href: '/wishlist' };
+
+/**
+ * Pages reachable only by their link, so they stay out of `navPages()` and
+ * everything built from it. The i18n helpers still know them, so each gets its
+ * Portuguese mirror and a working language switch.
+ */
+export const UNLISTED_PAGES: NavLeaf[] = [WISHLIST];
 
 /**
  * The apps' privacy policies, moved here from a Google Sites page of their own
@@ -180,14 +186,14 @@ export const SOCIALS: SocialLink[] = [
   },
 ];
 
-/** Every leaf page in the nav, in menu order, then the footer's donate page, the what's-new page, the wishlist, the privacy policies and the child safety standards. Used by the sitemap and 404 page. */
+/** Every leaf page in the nav, in menu order, then the footer's donate page, the what's-new page, the privacy policies and the child safety standards. Used by the sitemap and 404 page. */
 export function navPages(): NavLeaf[] {
   return NAV.flatMap((item) => [
     ...(item.href ? [{ label: item.label, href: item.href }] : []),
     ...(item.children ?? []),
   ])
     .filter((page) => page.href.startsWith('/'))
-    .concat(DONATE, WHATS_NEW, WISHLIST, PRIVACY, PRIVACY_POLICIES, CHILD_SAFETY_STANDARDS);
+    .concat(DONATE, WHATS_NEW, PRIVACY, PRIVACY_POLICIES, CHILD_SAFETY_STANDARDS);
 }
 
 /**

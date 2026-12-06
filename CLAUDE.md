@@ -129,7 +129,7 @@ which always wins.
 
 Every route under `src/pages/` maps to a URL that exists on the Google Sites
 original, except `/friend-apps`, `/my-games`, `/donate` (linked from the footer, not the header), `/whats-new` (new, no original; the full list behind the home page's "Recently", linked from that section's title),
-`/wishlist` (new, no original; the family's gift ideas, shared by link only: not in the header or footer, `noindex` and left out of the sitemap since it names the boys),
+`/wishlist` (new, no original; the family's gift ideas, reachable only by its link since it names the boys: listed in `UNLISTED_PAGES` in `src/config/site.ts`, never in `NAV` or `navPages()`, so it is in no menu, footer, 404 page or sitemap; `noindex`; `npm run check:links` fails any other page that links to it),
 `/teams/feedback` (new, no original; the LoopGain feedback and family chapters of the former `/what-i-do/improver`), `/teams/workshops` (new, no original; it now also holds the former `/what-i-do/improver` and `/teams/icebreakers`, which redirect to its `#improver` and `#icebreakers` sections), `/privacy` and
 `/privacy/<app>` (moved from the separate `neteinstein-privacy-policies` Google Site, same
 slugs; linked from each app's card, not the header), `/child-safety/<app>` (new: the child

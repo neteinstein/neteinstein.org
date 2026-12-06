@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
+import { NAV, SOCIALS, UNLISTED_PAGES, WISHLIST, navPages } from '../../src/config/site';
 import { people } from '../../src/data/wishlist';
+import { localizePath } from '../../src/i18n';
 import { byName, byPrice, formatPrice } from '../../src/lib/wishlist';
 
 const gift = (title: string, price = 10) => ({ title, price });
@@ -63,5 +65,24 @@ describe('the wishlist data', () => {
         expect(Boolean(entry.image) !== Boolean(entry.emoji), entry.title).toBe(true);
       }
     }
+  });
+});
+
+describe('the wishlist page', () => {
+  // Header, MobileNav and Footer read NAV and the footer leaves; the sitemap,
+  // breadcrumb labels and 404 suggestions read navPages().
+  const linked = [
+    ...NAV.flatMap((item) => [item.href, ...(item.children ?? []).map((child) => child.href)]),
+    ...navPages().map((page) => page.href),
+    ...SOCIALS.map((social) => social.href),
+  ];
+
+  it('is only reachable by its link', () => {
+    expect(UNLISTED_PAGES).toContainEqual(WISHLIST);
+    expect(linked).not.toContain(WISHLIST.href);
+  });
+
+  it('still has a Portuguese mirror', () => {
+    expect(localizePath(WISHLIST.href, 'pt')).toBe('/pt/wishlist');
   });
 });
