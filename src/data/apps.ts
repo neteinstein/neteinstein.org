@@ -33,6 +33,8 @@ import instaMaps from '../assets/my-apps/instamaps-feature.webp';
 import instaMapsIcon from '../assets/my-apps/instamaps-icon.webp';
 import instaProducts from '../assets/my-apps/instaproducts-feature.webp';
 import instaProductsIcon from '../assets/my-apps/instaproducts-icon.webp';
+import instaMapsDemoMp4 from '../assets/my-apps/instamaps-demo.mp4?url';
+import instaProductsDemoMp4 from '../assets/my-apps/instaproducts-demo.mp4?url';
 import invoice2gdrive from '../assets/my-apps/invoice2gdrive-feature.webp';
 import invoice2gdriveIcon from '../assets/my-apps/invoice2gdrive-icon.webp';
 import netWorth from '../assets/my-apps/net-worth-feature.webp';
@@ -264,6 +266,7 @@ const instaMapsApp: AppListing = {
   icon: instaMapsIcon,
   platform: 'Android',
   links: [{ store: 'github', href: 'https://github.com/neteinstein/InstaMaps' }],
+  videoFile: [{ src: instaMapsDemoMp4, type: 'video/mp4' }],
 };
 
 const instaProductsApp: AppListing = {
@@ -278,6 +281,7 @@ const instaProductsApp: AppListing = {
   icon: instaProductsIcon,
   platform: 'Android',
   links: [{ store: 'github', href: 'https://github.com/neteinstein/InstaProducts' }],
+  videoFile: [{ src: instaProductsDemoMp4, type: 'video/mp4' }],
 };
 
 const allowedNamesApp: AppListing = {
