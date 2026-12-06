@@ -73,10 +73,12 @@ requirement**.
 The home page opens with a "Recently" section: the four newest things on the
 site (an app, a game, a talk, a page…), from `recent` in `src/data/home.ts`.
 `latest()` (`src/lib/recent.ts`) picks the newest four by `date`. The
-section's title links to `/whats-new`, which lists every entry of `recent`
-and every line of the talk log (`talkLog` in `src/data/talks.ts`), newest
-first, one section per month (`byMonth()`). A talk added to the log shows up
-there on its own.
+section's title links to `/whats-new`, which lists every entry of `recent`,
+every line of the talk log (`talkLog` in `src/data/talks.ts`), every podcast
+episode (`shows` in `src/data/podcasts.ts`) and every highlighted article with
+a `date` (`highlights` in `src/data/articles.ts`), newest first, one section
+per month (`byMonth()`). A talk, episode or dated article added to its data
+shows up there on its own; give new episodes and articles a `YYYY-MM` `date`.
 
 - **Every time something new is added to the site, ask the user whether it
   should go into "Recently"** before finishing the change. Don't add it

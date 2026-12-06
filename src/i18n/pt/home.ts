@@ -33,6 +33,17 @@ export const home: Catalog = {
     'A minha palestra no Mindera AI Insights Event 2026: o que os nossos erros com IA nos ensinaram sobre construir software.',
   'New app': 'Nova app',
   'New game': 'Novo jogo',
+  'New article': 'Novo artigo',
+  'Every game I made, in one Medium post: party games, three that teach, a spooky maze and one still on the drawing board.':
+    'Todos os jogos que fiz, num só post no Medium: jogos de festa, três que ensinam, um labirinto assustador e um ainda no papel.',
+  'App icons of my games scattered around a dotted circle on a dark background: a gift box with a balloon and a gamepad, plus and times signs, a four-colour flower, dice, a halo and devil horns, and a one-eyed pumpkin':
+    'Ícones dos meus jogos espalhados à volta de um círculo pontilhado num fundo escuro: uma caixa de presente com um balão e um comando, sinais de mais e vezes, uma flor de quatro cores, um dado, uma auréola e cornos de diabo, e uma abóbora de um só olho',
+  'Every app I’ve built, all of them free, grouped by where they run, in one Medium post.':
+    'Todas as apps que fiz, todas gratuitas, agrupadas por onde correm, num só post no Medium.',
+  'App icons of my apps scattered around a dotted circle on a dark background: a terminal prompt in a speech bubble, a calendar with sync arrows, a moon over hills, shields with an exclamation mark and a padlock, a checklist grid, a microphone and a watch face':
+    'Ícones das minhas apps espalhados à volta de um círculo pontilhado num fundo escuro: uma linha de comandos num balão de fala, um calendário com setas de sincronização, uma lua sobre colinas, escudos com um ponto de exclamação e um cadeado, uma grelha de tarefas, um microfone e um mostrador de relógio',
+  'AI made code cheap: the AI tools I use every day, shared like my lists of macOS apps, Android apps and Chrome extensions.':
+    'A IA tornou o código barato: as ferramentas de IA que uso todos os dias, partilhadas como as minhas listas de apps macOS, apps Android e extensões do Chrome.',
   'New page': 'Nova página',
   'Watch face': 'Mostrador de relógio',
   'Browser extension': 'Extensão para browser',

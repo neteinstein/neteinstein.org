@@ -7,15 +7,19 @@ import Card from '../components/Card.astro';
 import Tag from '../components/Tag.astro';
 import TalkText from '../components/talks/TalkText.astro';
 import StoreBadges from '../components/apps/StoreBadges.astro';
+import LogList from '../components/whats-new/LogList.astro';
 import * as home from '../data/home';
 import * as talks from '../data/talks';
+import { shows } from '../data/podcasts';
+import { highlights, outlets } from '../data/articles';
 import { byMonth, formatMonth, talkDate } from '../lib/recent';
 import { useI18n } from '../i18n';
 import { getPage } from '../i18n/content';
 import { LOCALE_INFO } from '../i18n/config';
 
 // Every entry of the home page's "Recently" (which shows only the newest few),
-// and every line of the talks page's year-by-year log, month by month.
+// every line of the talks page's year-by-year log, every podcast episode and
+// every dated article, month by month.
 const { t, locale, localize, localHref } = useI18n(Astro);
 const { recent } = localize(home);
 const { talkLog, talkTagTones } = localize(talks);
@@ -28,12 +32,37 @@ const dates = talks.talkLog.flatMap((year) =>
 const talkLines = talkLog
   .flatMap((year) => year.entries)
   .map((entry, index) => ({ ...entry, date: dates[index]! }));
+const episodes = shows.flatMap((show) =>
+  show.episodes.flatMap(({ date, ...episode }) =>
+    date ? [{ ...episode, date, show: show.name, slug: show.slug }] : [],
+  ),
+);
+// An article listed in two highlight columns shows up once, even under two
+// URLs: Medium's end in the post's id.
+const articleKey = (href: string) => /-?([0-9a-f]{10,12})$/.exec(href)?.[1] ?? href;
+const writing = new Map(
+  highlights
+    .flatMap((group) => group.years.flatMap((year) => year.articles))
+    .flatMap(({ date, ...article }) => (date ? [{ ...article, date }] : []))
+    .map((article) => [articleKey(article.href), article]),
+);
+const outletOf = (href: string) =>
+  outlets.find((outlet) => new URL(href).hostname.endsWith(new URL(outlet.href).hostname))?.name ??
+  new URL(href).hostname.replace(/^www\./, '');
+const articles = [...writing.values()].map((article) => ({
+  ...article,
+  outlet: outletOf(article.href),
+}));
+const episodeNumber = (episode: (typeof episodes)[number]) =>
+  episode.episode === undefined
+    ? `S${episode.season}`
+    : `S${episode.season} · E${String(episode.episode).padStart(2, '0')}`;
 ---
 
 <BaseLayout title={page.title} description={page.description}>
   <PageHero title={page.title} eyebrow={page.eyebrow} highlight={page.highlight} lead={page.lead} />
 
-  {byMonth(recent, talkLines).map((month) => (
+  {byMonth({ items: recent, talks: talkLines, episodes, articles }).map((month) => (
     <Section id={month.date} title={formatMonth(month.date, tag)}>
       {month.items.length > 0 && (
         <CardGrid cols={4}>
@@ -56,38 +85,88 @@ const talkLines = talkLog
         </CardGrid>
       )}
       {month.talks.length > 0 && (
-        <div class:list={['max-w-4xl', month.items.length > 0 && 'mt-8']} data-reveal>
-          <p class="eyebrow mb-3">
-            <a href={localHref('/what-i-do/talks-workshops#all-talks')} class="hover:underline">
-              {t('Talks & workshops')}
-            </a>
-          </p>
-          <ol class="border-line bg-surface-raised divide-line divide-y overflow-hidden rounded-3xl border shadow-[var(--shadow-sm)]">
-            {month.talks.map((entry) => (
-              <li class="p-4 sm:px-6 sm:py-5">
-                <p class="leading-relaxed text-pretty [overflow-wrap:anywhere]">
-                  <span class="text-accent-2 font-semibold">@</span>{' '}
-                  <span class="font-semibold">
-                    <TalkText text={entry.event} />
-                  </span>
-                  {entry.talk && (
-                    <>
-                      <span class="text-muted">{entry.separator ?? ' - '}</span>
-                      <TalkText text={entry.talk} />
-                    </>
-                  )}
-                </p>
-                <ul class="mt-2 flex flex-wrap gap-1.5" aria-label={t('Tags')}>
-                  {entry.tags.map((name) => (
-                    <li>
-                      <Tag tone={talkTagTones[name]}>#{t(name)}</Tag>
-                    </li>
-                  ))}
-                </ul>
-              </li>
-            ))}
-          </ol>
-        </div>
+        <LogList
+          label={t('Talks & workshops')}
+          href="/what-i-do/talks-workshops#all-talks"
+          spaced={month.items.length > 0}
+        >
+          {month.talks.map((entry) => (
+            <li class="p-4 sm:px-6 sm:py-5">
+              <p class="leading-relaxed text-pretty [overflow-wrap:anywhere]">
+                <span class="text-accent-2 font-semibold">@</span>{' '}
+                <span class="font-semibold">
+                  <TalkText text={entry.event} />
+                </span>
+                {entry.talk && (
+                  <>
+                    <span class="text-muted">{entry.separator ?? ' - '}</span>
+                    <TalkText text={entry.talk} />
+                  </>
+                )}
+              </p>
+              <ul class="mt-2 flex flex-wrap gap-1.5" aria-label={t('Tags')}>
+                {entry.tags.map((name) => (
+                  <li>
+                    <Tag tone={talkTagTones[name]}>#{t(name)}</Tag>
+                  </li>
+                ))}
+              </ul>
+            </li>
+          ))}
+        </LogList>
+      )}
+      {month.episodes.length > 0 && (
+        <LogList
+          label={t('Podcasts')}
+          href="/what-i-do/podcasts"
+          spaced={month.items.length + month.talks.length > 0}
+        >
+          {month.episodes.map((episode) => (
+            <li class="p-4 sm:px-6 sm:py-5">
+              <p class="leading-relaxed text-pretty [overflow-wrap:anywhere]">
+                <a
+                  href={localHref(`/what-i-do/podcasts#${episode.slug}`)}
+                  class="text-link link-underline font-semibold"
+                >
+                  {episode.show}
+                </a>
+                <span class="text-muted"> · {episodeNumber(episode)} - </span>
+                <a
+                  href={`https://www.youtube.com/watch?v=${episode.youtubeId}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link-underline"
+                >
+                  {episode.title}
+                </a>
+                {episode.format && <span class="text-muted"> ({t(episode.format)})</span>}
+              </p>
+            </li>
+          ))}
+        </LogList>
+      )}
+      {month.articles.length > 0 && (
+        <LogList
+          label={t('Articles')}
+          href="/what-i-do/articles#articles"
+          spaced={month.items.length + month.talks.length + month.episodes.length > 0}
+        >
+          {month.articles.map((article) => (
+            <li class="p-4 sm:px-6 sm:py-5">
+              <p class="leading-relaxed text-pretty [overflow-wrap:anywhere]">
+                <a
+                  href={article.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link link-underline font-semibold"
+                >
+                  {article.label}
+                </a>
+                <span class="text-muted"> · {article.outlet}</span>
+              </p>
+            </li>
+          ))}
+        </LogList>
       )}
     </Section>
   ))}
