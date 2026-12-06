@@ -17,10 +17,16 @@ export interface ArticleOutlet {
   logoAlt: string;
 }
 
+/** An article Pedro wrote. */
+export interface ArticleLink extends LinkRef {
+  /** When it was published, as `YYYY-MM`; with one, /whats-new lists it in that month. */
+  date?: string;
+}
+
 /** One year of a highlights column: the articles published that year. */
 export interface ArticleHighlightYear {
   year: string;
-  articles: LinkRef[];
+  articles: ArticleLink[];
 }
 
 /** "Tech highlights", "Company/Team highlights", … */

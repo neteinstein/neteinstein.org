@@ -1,0 +1,31 @@
+---
+import { useI18n } from '../../i18n';
+
+/**
+ * One month's run of log lines on /whats-new (talks, podcast episodes,
+ * articles): an eyebrow linking to the page that holds them all, then the
+ * lines, each an `<li>` passed in the slot.
+ */
+interface Props {
+  /** The eyebrow, already translated. */
+  label: string;
+  /** Where the eyebrow links: the page that lists every one of them. */
+  href: string;
+  /** Leaves room above when something precedes it in the month. */
+  spaced?: boolean;
+}
+
+const { label, href, spaced = false } = Astro.props;
+const { localHref } = useI18n(Astro);
+---
+
+<div class:list={['max-w-4xl', spaced && 'mt-8']} data-reveal>
+  <p class="eyebrow mb-3">
+    <a href={localHref(href)} class="hover:underline">
+      {label}
+    </a>
+  </p>
+  <ol class="border-line bg-surface-raised divide-line divide-y overflow-hidden rounded-3xl border shadow-[var(--shadow-sm)]">
+    <slot />
+  </ol>
+</div>

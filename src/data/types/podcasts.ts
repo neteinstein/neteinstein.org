@@ -15,6 +15,8 @@ export interface PodcastEpisode {
   episode?: number;
   /** Format note carried in the YouTube title — "Short", "Special Episode". */
   format?: string;
+  /** When it went out on YouTube, as `YYYY-MM`; every numbered episode has one (/whats-new lists them). */
+  date?: string;
 }
 
 /** A show on the page: its header block and, when it has any, its episode wall. */

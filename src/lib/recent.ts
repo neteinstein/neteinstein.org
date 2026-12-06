@@ -31,20 +31,27 @@ export function talkDate(year: string, month: string): string {
 }
 
 /**
- * Every item and every talk, newest month first, one group per month
- * (`YYYY-MM`). Within a month, items and talks keep their listed order.
+ * Every dated entry, newest month first, one group per month (`YYYY-MM`).
+ * `groups` names the kinds of entry (`{ items, talks, episodes }`); each month
+ * holds every kind, empty where it has none, and keeps the listed order.
  */
-export function byMonth<T extends { date: string }, U extends { date: string } = never>(
-  items: readonly T[],
-  talks: readonly U[] = [],
-): { date: string; items: T[]; talks: U[] }[] {
-  const months = new Map<string, { date: string; items: T[]; talks: U[] }>();
-  const month = (date: string) => {
-    let group = months.get(date);
-    if (!group) months.set(date, (group = { date, items: [], talks: [] }));
-    return group;
-  };
-  for (const item of items) month(item.date).items.push(item);
-  for (const talk of talks) month(talk.date).talks.push(talk);
+export function byMonth<G extends Record<string, readonly { date: string }[]>>(
+  groups: G,
+): ({ date: string } & { [K in keyof G]: G[K][number][] })[] {
+  type Month = { date: string } & { [K in keyof G]: G[K][number][] };
+  const months = new Map<string, Month>();
+  const entries = Object.entries(groups) as [keyof G, G[keyof G]][];
+  const keys = entries.map(([key]) => key);
+  for (const [key, group] of entries) {
+    for (const entry of group) {
+      let month = months.get(entry.date);
+      if (!month) {
+        month = { date: entry.date } as Month;
+        for (const name of keys) (month as Record<keyof G, unknown[]>)[name] = [];
+        months.set(entry.date, month);
+      }
+      month[key].push(entry);
+    }
+  }
   return [...months.values()].sort((a, b) => b.date.localeCompare(a.date));
 }

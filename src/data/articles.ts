@@ -106,11 +106,17 @@ export const highlights: ArticleHighlightGroup[] = [
           {
             label: 'The road of growth of a tech lead: stop being one',
             href: 'https://medium.com/mindera/how-should-we-measure-the-success-of-a-leader-b0e5c9d9bfee',
+            date: '2021-05',
           },
-          { label: 'What’s your (box) role?', href: 'https://medium.com/p/27fb85826a57' },
+          {
+            label: 'What’s your (box) role?',
+            href: 'https://medium.com/p/27fb85826a57',
+            date: '2021-01',
+          },
           {
             label: 'Team icebreakers',
             href: 'https://medium.com/code-procedure-and-rants/team-icebreakers-7c4996f7642c',
+            date: '2021-09',
           },
         ],
       },
@@ -143,6 +149,7 @@ export const highlights: ArticleHighlightGroup[] = [
           {
             label: 'Not being a luddite, neither a “what’s the problem?” parent',
             href: 'https://neteinstein.medium.com/not-being-a-luddite-neither-a-whats-the-problem-parent-70cc1bfac31a',
+            date: '2024-06',
           },
         ],
       },
@@ -152,14 +159,17 @@ export const highlights: ArticleHighlightGroup[] = [
           {
             label: 'O que queres ser quando fores grande?',
             href: 'https://pontosj.pt/opiniao/o-que-queres-ser-quando-fores-grande/',
+            date: '2021-10',
           },
           {
             label: 'Pai... tenho vergonha...',
             href: 'https://pontosj.pt/opiniao/pai-tenho-vergonha/',
+            date: '2021-08',
           },
           {
             label: 'Pai, porque é que o céu é azul?',
             href: 'https://pontosj.pt/opiniao/pai-porque-e-que-o-ceu-e-azul/',
+            date: '2021-01',
           },
         ],
       },
@@ -169,14 +179,17 @@ export const highlights: ArticleHighlightGroup[] = [
           {
             label: 'O melhor de todos nós',
             href: 'https://pontosj.pt/opiniao/o-melhor-de-todos-nos/',
+            date: '2020-02',
           },
           {
             label: 'Com que educação sonhamos?',
             href: 'https://medium.com/improver/o-melhor-de-todos-n%C3%B3s-2ae469f5ad5',
+            date: '2020-02',
           },
           {
             label: 'Educação de Placebos?',
             href: 'https://medium.com/improver/educa%C3%A7%C3%A3o-de-placebos-4c8157bd59ab',
+            date: '2020-07',
           },
         ],
       },
@@ -198,9 +211,25 @@ export const highlights: ArticleHighlightGroup[] = [
         year: '2026',
         articles: [
           {
+            label: 'Game night? I have you covered!',
+            href: 'https://neteinstein.medium.com/game-night-i-have-you-covered-4f018b1fd479',
+            date: '2026-11',
+          },
+          {
+            label: 'Apps I’ve written',
+            href: 'https://neteinstein.medium.com/apps-ive-written-b98f74892347',
+            date: '2026-11',
+          },
+          {
+            label: 'My AI Toolkit',
+            href: 'https://neteinstein.medium.com/my-ai-toolkit-096f057025c2',
+            date: '2026-10',
+          },
+          {
             label:
               'Trigger an Alert when Internet or Electricity goes down at home (via Google Home)',
             href: 'https://medium.com/code-procedure-and-rants/trigger-an-alert-when-internet-or-electricity-goes-down-at-home-via-google-home-46fde38a4989',
+            date: '2026-02',
           },
         ],
       },
@@ -210,10 +239,12 @@ export const highlights: ArticleHighlightGroup[] = [
           {
             label: 'How to download Teams / Sharepoint videos',
             href: 'https://neteinstein.medium.com/how-to-download-teams-sharepoint-videos-8b81eff4026d',
+            date: '2023-11',
           },
           {
             label: 'My Android Apps',
             href: 'https://neteinstein.medium.com/my-android-apps-396cd2266040',
+            date: '2023-10',
           },
         ],
       },
@@ -223,10 +254,12 @@ export const highlights: ArticleHighlightGroup[] = [
           {
             label: 'My Mac OS Software Toolkit',
             href: 'https://medium.com/code-procedure-and-rants/my-software-tool-kit-94e07b731486',
+            date: '2020-11',
           },
           {
             label: 'My Chrome Extensions',
             href: 'https://medium.com/code-procedure-and-rants/my-chrome-plugins-ba7c3a6cdea2',
+            date: '2020-07',
           },
         ],
       },

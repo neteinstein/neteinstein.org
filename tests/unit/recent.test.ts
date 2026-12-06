@@ -48,7 +48,7 @@ describe('byMonth', () => {
       item('2026-11', 'f'),
     ];
     expect(
-      byMonth(items).map((month) => [month.date, month.items.map((entry) => entry.title)]),
+      byMonth({ items }).map((month) => [month.date, month.items.map((entry) => entry.title)]),
     ).toEqual([
       ['2026-12', ['c']],
       ['2026-11', ['a', 'd', 'f']],
@@ -58,15 +58,15 @@ describe('byMonth', () => {
   });
 
   it('is empty for no items', () => {
-    expect(byMonth([])).toEqual([]);
+    expect(byMonth({ items: [] })).toEqual([]);
   });
 
   it('puts talks in their month, alongside the items or on their own', () => {
     const talk = (date: string, event: string) => ({ date, event });
-    const months = byMonth(
-      [item('2026-11', 'app')],
-      [talk('2026-11', 'meetup'), talk('2024-06', 'school'), talk('2026-11', 'workshop')],
-    );
+    const months = byMonth({
+      items: [item('2026-11', 'app')],
+      talks: [talk('2026-11', 'meetup'), talk('2024-06', 'school'), talk('2026-11', 'workshop')],
+    });
     expect(months.map((month) => month.date)).toEqual(['2026-11', '2024-06']);
     expect(months[0]!.items.map((entry) => entry.title)).toEqual(['app']);
     expect(months[0]!.talks.map((entry) => entry.event)).toEqual(['meetup', 'workshop']);
