@@ -206,6 +206,7 @@ export const highlights: ArticleHighlightGroup[] = [
           {
             label: 'Contracto de Associação?',
             href: 'https://medium.com/me/stats/post/2a52ee799ae3?source=main_stats_page',
+            date: '2016-07',
           },
         ],
       },
