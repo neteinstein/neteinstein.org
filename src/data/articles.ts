@@ -1168,7 +1168,7 @@ export const readingGroups: ReadingGroup[] = [
             '[Portuguese] ',
             {
               label: 'Higienização politicamente correta',
-              href: 'http://visao.sapo.pt/opiniao/editorial/2018-06-14-Higienizacao-politicamente-correta',
+              href: 'https://visao.pt/opiniao/editorial/2018-06-14-higienizacao-politicamente-correta/',
             },
           ],
         ],
