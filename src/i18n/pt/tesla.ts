@@ -23,14 +23,10 @@ export const tesla: Catalog = {
     'Mapa escuro de Portugal e Espanha pontilhado com os preços dos Superchargers, com o de Matosinhos selecionado',
   'TeslaLightShare home page, “Share and download custom Tesla Light Shows”, with Halloween, Christmas, Themes and Fun categories':
     'Página inicial do TeslaLightShare, “Share and download custom Tesla Light Shows”, com as categorias Halloween, Christmas, Themes e Fun',
-  'Hands on a Tesla steering wheel next to the touchscreen, captioned “Apps for Tesla — Enter www.tes.app in your Tesla browser!”':
-    'Mãos no volante de um Tesla ao lado do ecrã tátil, com a legenda “Apps for Tesla — Enter www.tes.app in your Tesla browser!”',
   '“Web Apps for Teslas” page with a big Go Full Screen button and instructions':
     'Página “Web Apps for Teslas” com um grande botão Go Full Screen e instruções',
   'Grid of app icons including A Better Route Planner, Waze, PlugShare, ChargePoint, Google Maps and Apple Carplay':
     'Grelha de ícones de apps, incluindo A Better Route Planner, Waze, PlugShare, ChargePoint, Google Maps e Apple Carplay',
-  '“MF’s Web App” page with round Calculator, Stickies and View All Apps icons':
-    'Página “MF’s Web App” com os ícones redondos Calculator, Stickies e View All Apps',
   'Dark launcher with icons for Reminders, Notes, Mail, Calculator, Microsoft 365, Gmail, Google Drive and Keep':
     'Lançador escuro com ícones de Reminders, Notes, Mail, Calculator, Microsoft 365, Gmail, Google Drive e Keep',
   'Routing & Charging': 'Rotas & Carregamento',
