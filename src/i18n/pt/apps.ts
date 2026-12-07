@@ -107,6 +107,12 @@ export const apps: Catalog = {
   'Install the APK': 'Instalar o APK',
   'Get the add-on for Firefox': 'Obter o extra para Firefox',
   Finance: 'Finanças',
+  Domotics: 'Domótica',
+  'The unofficial Android app for ': 'A app Android não oficial para as casas inteligentes ',
+  ' smart homes: control lights, blinds, gates, garage doors, scenes and sensors, with every room on one screen. Sign in with your usual DONA account and unlock it with your fingerprint. Automations run on the phone itself: when you arrive home or leave, at sunrise or sunset, or when the phone joins or leaves the home Wi-Fi. Free, no ads, no tracking. For Android 11 or newer. Made independently, not affiliated with WinWel.':
+    ': controla luzes, estores, portões, portas de garagem, cenários e sensores, com todas as divisões num só ecrã. Entra com a tua conta DONA de sempre e desbloqueia com a impressão digital. As automações correm no próprio telemóvel: quando chegas a casa ou sais, ao nascer ou ao pôr do sol, ou quando o telemóvel se liga ou desliga do Wi-Fi de casa. Grátis, sem anúncios, sem rastreio. Para Android 11 ou mais recente. Feita de forma independente, sem ligação à WinWel.',
+  'DONA banner: a green house app icon, the tagline "Your home, back in your hands." and a phone showing the living room, kitchen and garage with their lights, blinds, sockets and garage door, next to a Movie night scene and a fingerprint unlock':
+    'Banner do DONA: um ícone verde de uma casa, o slogan "Your home, back in your hands." e um telemóvel a mostrar a sala, a cozinha e a garagem com as luzes, os estores, as tomadas e a porta da garagem, ao lado de um cenário Movie night e de um desbloqueio por impressão digital',
   'Skills on Steroids': 'Skills com esteroides',
   'Link to this app': 'Ligação para esta app',
   'My Mobile Apps': 'As minhas apps móveis',
