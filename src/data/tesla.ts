@@ -14,10 +14,8 @@ import testube from '../assets/tesla/testube.webp';
 import kinetic from '../assets/tesla/kinetic-teslascreens.webp';
 import sucTracker from '../assets/tesla/suc-tracker.webp';
 import teslaLightShare from '../assets/tesla/teslalightshare.webp';
-import tesApp from '../assets/tesla/tes-app.webp';
 import technologyBloggers from '../assets/tesla/technologybloggers.webp';
 import teslaWebApps from '../assets/tesla/teslawebapps.webp';
-import motherFrunker from '../assets/tesla/motherfrunker.webp';
 import inCarWeb from '../assets/tesla/incarweb.webp';
 import aBetterRoutePlanner from '../assets/tesla/abetterrouteplanner.webp';
 import teslaNav from '../assets/tesla/teslanav.webp';
@@ -179,13 +177,6 @@ export const categories: TeslaCategory[] = [
           'TeslaLightShare home page, “Share and download custom Tesla Light Shows”, with Halloween, Christmas, Themes and Fun categories',
       },
       {
-        label: 'tes.app',
-        href: 'https://tes.app/',
-        image: tesApp,
-        imageAlt:
-          'Hands on a Tesla steering wheel next to the touchscreen, captioned “Apps for Tesla — Enter www.tes.app in your Tesla browser!”',
-      },
-      {
         label: 'technologybloggers.org/t/',
         href: 'https://www.technologybloggers.org/t/',
         image: technologyBloggers,
@@ -197,12 +188,6 @@ export const categories: TeslaCategory[] = [
         image: teslaWebApps,
         imageAlt:
           'Grid of app icons including A Better Route Planner, Waze, PlugShare, ChargePoint, Google Maps and Apple Carplay',
-      },
-      {
-        label: 'motherfrunker.ca',
-        href: 'https://motherfrunker.ca/app/index.php',
-        image: motherFrunker,
-        imageAlt: '“MF’s Web App” page with round Calculator, Stickies and View All Apps icons',
       },
       {
         label: 'incarweb.app',
