@@ -83,6 +83,8 @@ import dashface from '../assets/my-apps/dashface-feature.webp';
 import dashfaceIcon from '../assets/my-apps/dashface-icon.webp';
 import perfsentientDemoMp4 from '../assets/my-apps/perfsentient-demo.mp4?url';
 import dashfaceDemoMp4 from '../assets/my-apps/dashface-demo.mp4?url';
+import dona from '../assets/my-apps/dona-feature.webp';
+import donaIcon from '../assets/my-apps/dona-icon.webp';
 import googlePlayBadge from '../assets/my-apps/badge-google-play.webp';
 import webBadge from '../assets/my-apps/badge-web.webp';
 import githubBadge from '../assets/my-apps/badge-github.webp';
@@ -637,6 +639,23 @@ const dashfaceApp: AppListing = {
   videoFile: [{ src: dashfaceDemoMp4, type: 'video/mp4' }],
 };
 
+const donaApp: AppListing = {
+  id: 'dona',
+  title: 'DONA',
+  description: [
+    'The unofficial Android app for ',
+    { label: 'DONA', href: 'https://dona.life' },
+    ' smart homes: control lights, blinds, gates, garage doors, scenes and sensors, with every room on one screen. Sign in with your usual DONA account and unlock it with your fingerprint. Automations run on the phone itself: when you arrive home or leave, at sunrise or sunset, or when the phone joins or leaves the home Wi-Fi. Free, no ads, no tracking. For Android 11 or newer. Made independently, not affiliated with WinWel.',
+  ],
+  image: dona,
+  imageAlt:
+    'DONA banner: a green house app icon, the tagline "Your home, back in your hands." and a phone showing the living room, kitchen and garage with their lights, blinds, sockets and garage door, next to a Movie night scene and a fingerprint unlock',
+  icon: donaIcon,
+  platform: 'Android',
+  // Not on Google Play: the APK is downloaded from the app's own site.
+  links: [{ store: 'apk', href: 'https://dona.pedrovicente.pt' }],
+};
+
 /** /my-apps's tabs — phone apps, watch faces, Mac tools, browser extensions, then AI tools — each split into sections. */
 export const appPlatforms: AppPlatform[] = [
   {
@@ -668,6 +687,12 @@ export const appPlatforms: AppPlatform[] = [
         title: 'Finance',
         category: 'FinanceApplication',
         apps: [invoice2gdriveApp, netWorthApp],
+      },
+      {
+        id: 'domotics',
+        title: 'Domotics',
+        category: 'HomeApplication',
+        apps: [donaApp],
       },
     ],
   },
