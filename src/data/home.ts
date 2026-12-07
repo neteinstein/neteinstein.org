@@ -15,6 +15,7 @@ import bachelorPartyBox from '../assets/my-apps/bachelor-party-box-feature.webp'
 import pensatempo from '../assets/my-apps/pensatempo-feature.webp';
 import privateDnsMacos from '../assets/my-apps/private-dns-macos-feature.webp';
 import perfsentient from '../assets/my-apps/perfsentient-feature.webp';
+import dona from '../assets/my-apps/dona-feature.webp';
 import dashface from '../assets/my-apps/dashface-feature.webp';
 import goodCompany from '../assets/my-apps/good-company-feature.webp';
 import scamDetector from '../assets/my-apps/scam-detector-feature.webp';
@@ -138,6 +139,18 @@ export const glimpses: Glimpse[] = [
  * so adding one pushes the oldest off — delete it here when that happens.
  */
 export const recent: Recent[] = [
+  {
+    kind: 'New app',
+    date: '2026-12',
+    title: 'DONA',
+    href: '/my-apps#dona',
+    description:
+      'The unofficial Android app for DONA smart homes: every room on one screen, fingerprint unlock and automations on the phone.',
+    image: dona,
+    imageAlt:
+      'DONA banner: a green house app icon, the tagline "Your home, back in your hands." and a phone showing the living room, kitchen and garage with their lights, blinds, sockets and garage door, next to a Movie night scene and a fingerprint unlock',
+    links: [{ store: 'apk', href: 'https://dona.pedrovicente.pt' }],
+  },
   {
     kind: 'New article',
     date: '2026-11',
