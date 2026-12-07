@@ -539,9 +539,7 @@ export const portoGuide: PlaceGroup[] = [
           {
             id: 'vegan-buffet',
             title: 'Buffet',
-            venues: [
-              { name: 'daTerra Baixa', href: 'https://www.daterra.pt/contactos-daterra-baixa/' },
-            ],
+            venues: [{ name: 'daTerra Baixa', href: 'https://www.daterra.pt/' }],
             photos: [
               {
                 image: daterraBuffet,

@@ -16,8 +16,16 @@ exclude = [
   # resets the HTTP/2 stream for anything that is not a real browser.
   '^https?://(www\.)?teslatap\.com',
   '^https?://(www\.)?waitrose\.com',
-  # SMS Redirect is not published on Google Play yet; drop this once it is.
+  # Live, but not to lychee: Linha Internet Segura redirects bots to itself in
+  # a loop, and Weekly Family Log takes longer than the timeout to answer.
+  '^https?://(www\.)?internetsegura\.pt',
+  '^https?://weeklyfamilylog\.marioc\.eu',
+  # Not published on Google Play yet (SMS Redirect; GameBox, Receipt2Sheet and
+  # Dashface are in review); drop each line once its listing is live.
   '^https://play\.google\.com/store/apps/details\?id=com\.neteinstein\.smsredirect',
+  '^https://play\.google\.com/store/apps/details\?id=org\.neteinstein\.gamebox',
+  '^https://play\.google\.com/store/apps/details\?id=org\.neteinstein\.receipt2sheet',
+  '^https://play\.google\.com/store/apps/details\?id=org\.neteinstein\.dashface',
 ]
 exclude_all_private = true
 
