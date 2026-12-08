@@ -253,12 +253,7 @@ export const recent: Recent[] = [
     image: windDown,
     imageAlt:
       'Wind-down banner: the title "Your Mac, winding down with you." over a night sky, and the menu bar menu showing "Wind down, winding down until 7:00 AM" with the sound going down, the screen dimmed and warmer, Focus on and Slack and Mail quit until the morning',
-    links: [
-      {
-        store: 'macos',
-        href: 'https://github.com/neteinstein/MacOS-Wind-down/blob/main/docs/download.md',
-      },
-    ],
+    links: [{ store: 'macos', href: 'https://wind-down.pedrovicente.pt/#install' }],
   },
   {
     kind: 'New app',
@@ -363,12 +358,7 @@ export const recent: Recent[] = [
     image: calendarHub,
     imageAlt:
       'Calendar Hub demo: a client calendar next to the main calendar, where each meeting is copied as "[Calendar A] meeting name" with a Teams Join button, under the heading "Named by its calendar."',
-    links: [
-      {
-        store: 'macos',
-        href: 'https://github.com/neteinstein/Calendar-Hub/blob/main/docs/download.md',
-      },
-    ],
+    links: [{ store: 'macos', href: 'https://calendarhub.pedrovicente.pt/#install' }],
   },
   {
     kind: 'New app',

@@ -509,11 +509,8 @@ const calendarHubApp: AppListing = {
   icon: calendarHubIcon,
   platform: 'macOS',
   links: [
-    {
-      store: 'macos',
-      href: 'https://github.com/neteinstein/Calendar-Hub/blob/main/docs/download.md',
-    },
-    { store: 'github', href: 'https://github.com/neteinstein/Calendar-Hub' },
+    { store: 'macos', href: 'https://calendarhub.pedrovicente.pt/#install' },
+    { store: 'web', href: 'https://calendarhub.pedrovicente.pt/' },
   ],
   // The demo from the repo's README, as published there.
   videoFile: [{ src: calendarHubDemoMp4, type: 'video/mp4' }],
@@ -553,11 +550,8 @@ const windDownApp: AppListing = {
   icon: windDownIcon,
   platform: 'macOS',
   links: [
-    {
-      store: 'macos',
-      href: 'https://github.com/neteinstein/MacOS-Wind-down/blob/main/docs/download.md',
-    },
-    { store: 'github', href: 'https://github.com/neteinstein/MacOS-Wind-down' },
+    { store: 'macos', href: 'https://wind-down.pedrovicente.pt/#install' },
+    { store: 'web', href: 'https://wind-down.pedrovicente.pt/' },
   ],
 };
 
