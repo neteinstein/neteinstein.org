@@ -467,13 +467,13 @@ const pensatempoApp: AppListing = {
 
 const abecedarioApp: AppListing = {
   id: 'abecedario',
-  title: 'Abc-dario',
+  title: 'Abecedário',
   description: [
     'Learn the alphabet in Portuguese from Portugal, alone or in pairs: hear a letter and tap it among six (in pairs, a race to tap first), or say the letter out loud into the microphone. Colourful avatars, sounds, streaks and stars, plus a history of the letters to practise. Also in English and French.',
   ],
   image: abecedario,
   imageAlt:
-    'Abc-dario banner: the app icon, three tiles with the letters A, B and C, the title, the tagline "Learn the alphabet, playing.", the chips Hear & tap and Say it aloud, and two phones showing the menu and a round with the F for Foca card',
+    'Abecedário banner: the app icon, three tiles with the letters A, B and C, the title, the tagline "Learn the alphabet, playing.", the chips Hear & tap and Say it aloud, and two phones showing the menu and a round with the F for Foca card',
   icon: abecedarioIcon,
   links: [
     { store: 'web', href: 'https://abecedario.pedrovicente.pt/' },
