@@ -10,6 +10,8 @@ import { useI18n } from '../../i18n';
  * one by one, bob gently and magnify under the pointer (neighbours grow a
  * little too). From `lg` up the same list floats in the hero's empty right
  * half as a loose constellation of big, tilted tiles around a dashed orbit.
+ * The dock wraps onto more rows rather than squeezing the icons, and a long
+ * list swaps the hand-placed constellation for an even honeycomb.
  * Placed inside `PageHero`'s default slot; the wide layout positions itself
  * against the hero `<section>` (the nearest positioned ancestor). All CSS.
  */
@@ -23,8 +25,8 @@ interface Props {
 const { apps, delay = 0, class: className } = Astro.props;
 const { t } = useI18n(Astro);
 
-/** Wide-layout slots: top-left corner (% of the square), tilt, and tile size. Decorative. */
-const SLOTS = [
+/** Hand-placed wide-layout slots: top-left corner (% of the square), tilt, and tile size. Decorative. */
+const SLOTS: Slot[] = [
   { x: 4, y: 30, r: -9, s: 8.25 },
   { x: 44, y: 3, r: 7, s: 6.5 },
   { x: 70, y: 32, r: -6, s: 6.25 },
@@ -34,18 +36,75 @@ const SLOTS = [
   { x: 6, y: 2, r: -5, s: 5 },
   { x: 76, y: 3, r: 8, s: 4.75 },
 ];
+
+interface Slot {
+  x: number;
+  y: number;
+  r: number;
+  s: number;
+}
+
+/** Side of the wide-layout square, in rem (matches `.dock-nav`). */
+const SQUARE = 24;
+const TILTS = [-8, 6, -4, 9, -6, 4, -9, 7];
+
+/**
+ * More apps than hand-placed slots: lay them out on a loose honeycomb that
+ * fills the square, every tile the same size and nudged off-grid a little, so
+ * none hides behind another.
+ */
+function honeycomb(count: number): Slot[] {
+  const rows = Math.round(Math.sqrt(count));
+  // Spread the apps evenly over the rows; the extra ones go to the middle rows.
+  const base = Math.floor(count / rows);
+  const extra = count % rows;
+  const first = Math.floor((rows - extra) / 2);
+  const perRow = Array.from(
+    { length: rows },
+    (_, row) => base + (row >= first && row < first + extra ? 1 : 0),
+  );
+  const cols = Math.max(...perRow);
+  const cell = 100 / Math.max(cols + 0.5, rows);
+  const size = (cell / 100) * SQUARE * 0.8;
+  const tile = (size / SQUARE) * 100;
+  const top = (100 - rows * cell) / 2;
+  const slots: Slot[] = [];
+  perRow.forEach((inRow, row) => {
+    // Alternate rows lean left and right by a quarter cell, like a honeycomb.
+    const left = (100 - inRow * cell) / 2 + ((row % 2 ? 1 : -1) * cell) / 4;
+    for (let col = 0; col < inRow; col++) {
+      const index = slots.length;
+      slots.push({
+        x: +(left + col * cell + (cell - tile) / 2 + (((index * 37) % 7) - 3) * 0.35).toFixed(2),
+        y: +(top + row * cell + (cell - tile) / 2 + (((index * 53) % 5) - 2) * 0.5).toFixed(2),
+        r: TILTS[index % TILTS.length]!,
+        s: +size.toFixed(2),
+      });
+    }
+  });
+  return slots;
+}
+
+const slots = apps.length <= SLOTS.length ? SLOTS : honeycomb(apps.length);
+
+/** Icons per dock row when it wraps, so rows come out even (6 → 3 + 3, not 5 + 1). */
+const evenRow = (most: number) => Math.ceil(apps.length / Math.ceil(apps.length / most));
+const dockCols = `--cols-xs: ${evenRow(5)}; --cols-sm: ${evenRow(11)}`;
 ---
 
 <div class:list={['dock-slot', className]}>
   <nav aria-label={t('Apps on this page')} class="dock-nav max-w-full">
     <span class="dock-glow" aria-hidden="true"></span>
     <span class="dock-orbit" aria-hidden="true"></span>
-    <ul class="dock-list glass border-line flex items-end gap-2.5 rounded-[1.9rem] border p-2.5 shadow-[var(--shadow-lg)] sm:gap-3 sm:p-3">
+    <ul
+      style={dockCols}
+      class="dock-list glass border-line flex flex-wrap items-end justify-center gap-2.5 rounded-[1.9rem] border p-2.5 shadow-[var(--shadow-lg)] sm:gap-3 sm:p-3"
+    >
       {apps.map((app, index) => {
-        const slot = SLOTS[index % SLOTS.length]!;
+        const slot = slots[index]!;
         return (
           <li
-            class="dock-li"
+            class="dock-li shrink-0"
             data-enter
             style={`--delay: ${delay + index * 80}; --x: ${slot.x}%; --y: ${slot.y}%; --r: ${slot.r}deg; --s: ${slot.s}rem`}
           >
@@ -83,6 +142,23 @@ const SLOTS = [
   .dock-glow,
   .dock-orbit {
     display: none;
+  }
+
+  /* Wide enough for an even number of icons per row; narrower screens wrap sooner. */
+  .dock-list {
+    --icon: 3rem;
+    --gap: 0.625rem;
+    --pad: 0.625rem;
+    --cols: var(--cols-xs);
+    max-width: calc(var(--cols) * (var(--icon) + var(--gap)) - var(--gap) + 2 * var(--pad) + 2px);
+  }
+  @media (width >= 40rem) {
+    .dock-list {
+      --icon: 4rem;
+      --gap: 0.75rem;
+      --pad: 0.75rem;
+      --cols: var(--cols-sm);
+    }
   }
 
   .dock-item {
@@ -156,6 +232,7 @@ const SLOTS = [
       position: absolute;
       inset: 0;
       display: block;
+      max-width: none;
       padding: 0;
       border: 0;
       border-radius: 0;
