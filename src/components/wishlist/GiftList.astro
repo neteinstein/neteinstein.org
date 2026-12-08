@@ -1,17 +1,21 @@
 ---
 import GiftCard from './GiftCard.astro';
-import type { WishlistPerson } from '../../data/types';
+import type { ClaimableGift, WishlistPerson } from '../../data/types';
 import { LOCALE_INFO, useI18n } from '../../i18n';
 import { byName } from '../../lib/wishlist';
+import { CLAIMS_API } from '../../lib/wishlist-claims';
+import { withBase } from '../../lib/url';
 
 /**
  * One person's section of /wishlist: their face and name, how many gift ideas
  * they have, an A–Z / price toggle and the cards, A–Z. Sorting by price is a
  * progressive enhancement (`src/scripts/wishlist-sort.ts`): the toggle ships
- * `hidden`, so without JS the list stays alphabetical.
+ * `hidden`, so without JS the list stays alphabetical. So does each card's
+ * "I'll give this" (`src/scripts/wishlist-claims.ts`), shown only once the
+ * claims API has answered.
  */
 interface Props {
-  person: WishlistPerson;
+  person: Omit<WishlistPerson, 'gifts'> & { gifts: ClaimableGift[] };
 }
 
 const { person } = Astro.props;
@@ -75,6 +79,7 @@ const button =
     id={listId}
     class="grid gap-5 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3 xl:grid-cols-4"
     data-reveal-stagger
+    data-claims-api={withBase(CLAIMS_API)}
   >
     {gifts.map((gift) => (
       <li data-price={gift.price}>
@@ -86,4 +91,5 @@ const button =
 
 <script>
   import '../../scripts/wishlist-sort';
+  import '../../scripts/wishlist-claims';
 </script>

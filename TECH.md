@@ -4,7 +4,7 @@ The technical side of [pedrovicente.pt](https://www.pedrovicente.pt). For the fr
 the [README](README.md).
 
 This is a static [Astro](https://astro.build) site with a few React islands, deployed to
-**Cloudflare Workers** (static assets) by GitHub Actions. It replaces the original Google Sites site (served at both
+**Cloudflare Workers** (static assets, plus a Worker for `/api/*`) by GitHub Actions. It replaces the original Google Sites site (served at both
 `www.neteinstein.org` and `www.pedrovicente.pt`), keeping every published URL intact.
 
 ## Architecture
@@ -31,7 +31,7 @@ flowchart LR
     INT["Integrations<br/>og-cards · redirects · sitemap"]
   end
 
-  subgraph Edge["Cloudflare Workers (static assets)"]
+  subgraph Edge["Cloudflare Workers (static assets + /api Worker)"]
     DIST["dist/<br/>HTML · CSS · a little JS<br/>WebP · OG cards · _redirects"]
   end
 
@@ -257,10 +257,16 @@ calls this out.
 
 ## Deployment
 
-**Cloudflare Workers** (free plan, Worker `pedrovicente`, static assets only — no Worker
-script), built and deployed by GitHub Actions with `wrangler deploy`. `wrangler.jsonc` points
-the assets at `dist/`, serves `404.html` for unknown paths and attaches the
-`www.pedrovicente.pt` custom domain. `public/_headers` sets the long-lived cache on `/_astro/*`
+**Cloudflare Workers** (free plan, Worker `pedrovicente`), built and deployed by GitHub Actions
+with `wrangler deploy`. `wrangler.jsonc` points the assets at `dist/`, serves `404.html` for
+unknown paths and attaches the `www.pedrovicente.pt` custom domain. A small Worker script
+(`worker/index.ts`) runs only for `/api/*` (`run_worker_first`): it keeps the /wishlist "I'll
+give this" claims in one SQLite-backed Durable Object, `WishlistClaims` (`worker/claims.ts`,
+created by the `v1` migration in `wrangler.jsonc`). Each claim stores the SHA-256 of a random
+token the claiming browser keeps in localStorage; only a request with that token can undo it.
+Without the API (`astro preview`, base-path builds) the buttons simply stay hidden. Run it
+locally with `npm run build && npx wrangler dev`; `npm run check:worker` (CI) bundles it
+without deploying. `public/_headers` sets the long-lived cache on `/_astro/*`
 and keeps `*.workers.dev` out of search results.
 
 Search engines: `redirects` in `astro.config.mjs` become real `301`s through a generated

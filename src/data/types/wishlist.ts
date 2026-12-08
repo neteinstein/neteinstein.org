@@ -26,6 +26,13 @@ export type Gift = GiftPicture & {
   links: [LinkRef, ...LinkRef[]];
 };
 
+/**
+ * A gift as the page renders it: `id` is its claim key (`giftKey()` in
+ * `src/lib/wishlist-claims.ts`), worked out from the English title before the
+ * page is translated. Data never sets it.
+ */
+export type ClaimableGift = Gift & { id: string };
+
 /** Someone's list: a section with their face, name and gift ideas. */
 export interface WishlistPerson {
   /** The section's anchor (`/wishlist#gui`). */

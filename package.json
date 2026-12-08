@@ -22,6 +22,7 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "check:i18n": "vitest run tests/i18n",
+    "check:worker": "wrangler deploy --dry-run --outdir .wrangler/dry-run",
     "check:links": "node scripts/check-links.mjs",
     "crawl": "node scripts/crawl.mjs",
     "check:base": "BASE_PATH=/__base-check__ astro build --outDir dist-base && BASE_PATH=/__base-check__ DIST=dist-base node scripts/check-links.mjs",

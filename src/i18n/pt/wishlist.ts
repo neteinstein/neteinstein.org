@@ -13,6 +13,16 @@ export const wishlist: Catalog = {
   'Expected price': 'Preço previsto',
   'Where to buy it': 'Onde comprar',
 
+  // "I'll give this"
+  "I'll give this": 'Vou oferecer',
+  "You're giving this": 'Vais oferecer este',
+  'Only this browser can undo it.': 'Só este browser o pode anular.',
+  Undo: 'Anular',
+  'Someone is already giving this': 'Alguém já vai oferecer este',
+  "Couldn't save that. Please try again.": 'Não foi possível guardar. Tenta outra vez.',
+  "Done: you're giving this.": 'Feito: vais oferecer este.',
+  'Done: this gift is free again.': 'Feito: este presente está outra vez livre.',
+
   // Shop links
   'Similar on Worten': 'Semelhantes na Worten',
   'UGREEN store': 'Loja UGREEN',
@@ -53,6 +63,14 @@ export const wishlist: Catalog = {
   'Electric Wine Bottle Opener Set': 'Conjunto de saca-rolhas elétrico',
   'A rechargeable corkscrew with a foil cutter, a pourer and a vacuum stopper.':
     'Um saca-rolhas recarregável com corta-cápsulas, vertedor e tampa de vácuo.',
+  'FG 500 SW Floating Polarised Fishing Sunglasses':
+    'Óculos de pesca flutuantes com lentes polarizadas FG 500 SW',
+  'Polarised sunglasses that float if they fall in the water.':
+    'Óculos de sol polarizados que flutuam se caírem à água.',
+  'Polarised Sunglasses, Black and Ice Blue (Regular)':
+    'Óculos de sol polarizados, preto e azul-gelo (Regular)',
+  'Unisex polarised sunglasses with a black frame and ice-blue lenses.':
+    'Óculos de sol polarizados unissexo, com armação preta e lentes azul-gelo.',
 
   // Maria
   'Meyer Lemon Seeds (35)': 'Sementes de limoeiro Meyer (35)',
