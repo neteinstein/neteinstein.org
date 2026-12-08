@@ -62,6 +62,7 @@ export const NAV: NavItem[] = [
   {
     label: 'What I do',
     children: [
+      { label: 'Recently', href: '/whats-new' },
       { label: 'Tech Engineer', href: '/what-i-do/tech-engineer' },
       { label: 'Talks & Workshops', href: '/what-i-do/talks-workshops' },
       { label: 'Podcasts', href: '/what-i-do/podcasts' },
@@ -114,8 +115,8 @@ export const DONATE: NavLeaf = { label: 'Donate', href: '/donate' };
 
 /**
  * Everything new on the site, newest first: the full list behind the home
- * page's "Recently" section, whose title links here. Outside the header like
- * the donate page; `navPages()` lists it for the sitemap, breadcrumb and 404.
+ * page's "Recently" section, whose title links here. Also the first entry of
+ * the "What I do" menu, as "Recently", so `navPages()` lists it from `NAV`.
  */
 export const WHATS_NEW: NavLeaf = { label: "What's new", href: '/whats-new' };
 
@@ -186,14 +187,14 @@ export const SOCIALS: SocialLink[] = [
   },
 ];
 
-/** Every leaf page in the nav, in menu order, then the footer's donate page, the what's-new page, the privacy policies and the child safety standards. Used by the sitemap and 404 page. */
+/** Every leaf page in the nav, in menu order, then the footer's donate page, the privacy policies and the child safety standards. Used by the sitemap and 404 page. */
 export function navPages(): NavLeaf[] {
   return NAV.flatMap((item) => [
     ...(item.href ? [{ label: item.label, href: item.href }] : []),
     ...(item.children ?? []),
   ])
     .filter((page) => page.href.startsWith('/'))
-    .concat(DONATE, WHATS_NEW, PRIVACY, PRIVACY_POLICIES, CHILD_SAFETY_STANDARDS);
+    .concat(DONATE, PRIVACY, PRIVACY_POLICIES, CHILD_SAFETY_STANDARDS);
 }
 
 /**

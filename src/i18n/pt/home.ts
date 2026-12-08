@@ -102,4 +102,9 @@ export const home: Catalog = {
     'Lê uma fatura portuguesa: passa a ser uma linha na tua Google Sheet e a fotografia vai para o teu Drive. Agora no Google Play.',
   'Your Mac, winding down with you: sound off, screen dimmed and warm at night, all back in the morning.':
     'O teu Mac a abrandar contigo: som desligado, ecrã escurecido e mais quente à noite, e tudo de volta de manhã.',
+  'New site': 'Novo site',
+  'Practical AI courses designed for your profession, for teachers, doctors and everyone else: no jargon, examples from your daily work.':
+    'Cursos práticos de IA pensados para a sua profissão, para professores, médicos e todos os outros: sem jargão, com exemplos do dia a dia.',
+  'The AI Training home page: the headline "Artificial Intelligence at your service", a See the courses button and course chips for teachers, attorneys and generic AI around a blue sparkle':
+    'A página inicial da Formação em IA: o título "Inteligência Artificial ao seu serviço", um botão Ver cursos e etiquetas de cursos para professores, advogados e IA generalista à volta de uma estrela azul',
 };

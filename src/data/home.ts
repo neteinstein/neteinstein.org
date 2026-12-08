@@ -16,6 +16,7 @@ import pensatempo from '../assets/my-apps/pensatempo-feature.webp';
 import privateDnsMacos from '../assets/my-apps/private-dns-macos-feature.webp';
 import perfsentient from '../assets/my-apps/perfsentient-feature.webp';
 import dona from '../assets/my-apps/dona-feature.webp';
+import aiTraining from '../assets/home/ai-training.webp';
 import dashface from '../assets/my-apps/dashface-feature.webp';
 import goodCompany from '../assets/my-apps/good-company-feature.webp';
 import scamDetector from '../assets/my-apps/scam-detector-feature.webp';
@@ -140,6 +141,17 @@ export const glimpses: Glimpse[] = [
  */
 export const recent: Recent[] = [
   {
+    kind: 'New site',
+    date: '2026-12',
+    title: 'AI Training',
+    href: 'https://training.pedrovicente.pt',
+    description:
+      'Practical AI courses designed for your profession, for teachers, doctors and everyone else: no jargon, examples from your daily work.',
+    image: aiTraining,
+    imageAlt:
+      'The AI Training home page: the headline "Artificial Intelligence at your service", a See the courses button and course chips for teachers, attorneys and generic AI around a blue sparkle',
+  },
+  {
     kind: 'New app',
     date: '2026-09',
     title: 'DONA',
@@ -149,7 +161,7 @@ export const recent: Recent[] = [
     image: dona,
     imageAlt:
       'DONA banner: a green house app icon, the tagline "Your home, back in your hands." and a phone showing the living room, kitchen and garage with their lights, blinds, sockets and garage door, next to a Movie night scene and a fingerprint unlock',
-    links: [{ store: 'apk', href: 'https://dona.pedrovicente.pt' }],
+    links: [{ store: 'web', href: 'https://dona.pedrovicente.pt' }],
   },
   {
     kind: 'New article',
