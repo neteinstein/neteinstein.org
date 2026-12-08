@@ -65,6 +65,8 @@ export const home: Catalog = {
     'Jogos para 2 a 4 jogadores no mesmo ecrã: MathClash, Memory Clash e Halloween Minder, grátis no browser.',
   'The slides behind LoopGain feedback sessions: why feedback matters, how a session runs and how to facilitate one.':
     'Os slides por trás das sessões de feedback LoopGain: porque é que o feedback importa, como corre uma sessão e como facilitar uma.',
+  'Learn the alphabet in Portuguese, alone or in pairs: hear a letter and tap it, or say it out loud into the microphone.':
+    'Aprende o abecedário em português, sozinho ou a pares: ouve uma letra e toca nela, ou diz a letra em voz alta ao microfone.',
   'The send-off, sorted: 39 games for bachelor and bachelorette parties, to search, filter and play offline, in one app.':
     'A despedida resolvida: 39 jogos para despedidas de solteiro e de solteira, para pesquisar, filtrar e jogar offline, numa só app.',
   'A macOS menu bar app that copies meetings from your other calendars into your main one, so nobody books over them.':

@@ -49,6 +49,8 @@ import bachelorPartyBox from '../assets/my-apps/bachelor-party-box-feature.webp'
 import bachelorPartyBoxIcon from '../assets/my-apps/bachelor-party-box-icon.webp';
 import pensatempo from '../assets/my-apps/pensatempo-feature.webp';
 import pensatempoIcon from '../assets/my-apps/pensatempo-icon.webp';
+import abecedario from '../assets/my-apps/abecedario-feature.webp';
+import abecedarioIcon from '../assets/my-apps/abecedario-icon.webp';
 import halloweenMinder from '../assets/my-apps/halloween-minder-feature.webp';
 import halloweenMinderIcon from '../assets/my-apps/halloween-minder-icon.webp';
 import podcastShorts from '../assets/my-apps/podcast-shorts-feature.webp';
@@ -463,6 +465,22 @@ const pensatempoApp: AppListing = {
   videoFile: [{ src: pensatempoDemoMp4, type: 'video/mp4' }],
 };
 
+const abecedarioApp: AppListing = {
+  id: 'abecedario',
+  title: 'Abc-dario',
+  description: [
+    'Learn the alphabet in Portuguese from Portugal, alone or in pairs: hear a letter and tap it among six (in pairs, a race to tap first), or say the letter out loud into the microphone. Colourful avatars, sounds, streaks and stars, plus a history of the letters to practise. Also in English and French.',
+  ],
+  image: abecedario,
+  imageAlt:
+    'Abc-dario banner: the app icon, three tiles with the letters A, B and C, the title, the tagline "Learn the alphabet, playing.", the chips Hear & tap and Say it aloud, and two phones showing the menu and a round with the F for Foca card',
+  icon: abecedarioIcon,
+  links: [
+    { store: 'web', href: 'https://abecedario.pedrovicente.pt/' },
+    { store: 'github', href: 'https://github.com/neteinstein/Abecedario' },
+  ],
+};
+
 const halloweenMinderApp: AppListing = {
   id: 'halloween-minder',
   title: 'Halloween Minder',
@@ -740,25 +758,19 @@ export const appPlatforms: AppPlatform[] = [
   },
 ];
 
-/** The sections of /my-games, which has no tabs: the all-in-one app (featured), party, educational, festivity, then concept games. */
+/** The sections of /my-games, which has no tabs: the all-in-one apps (GameBox featured, then Bachelor Party Box), educational, then festivity games. */
 export const gameGroups: AppGroup[] = [
   {
     id: 'all-in-one',
     title: 'All-in-One',
     category: 'GameApplication',
-    apps: [gameboxApp],
-  },
-  {
-    id: 'party-games',
-    title: 'Party Games',
-    category: 'GameApplication',
-    apps: [bachelorPartyBoxApp],
+    apps: [gameboxApp, bachelorPartyBoxApp],
   },
   {
     id: 'educational-games',
     title: 'Educational Games',
     category: 'GameApplication',
-    apps: [mathClashApp, memoryClashApp, pensatempoApp],
+    apps: [mathClashApp, memoryClashApp, pensatempoApp, abecedarioApp],
   },
   {
     id: 'festivity-games',
