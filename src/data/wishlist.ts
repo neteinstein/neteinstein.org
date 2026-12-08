@@ -3,8 +3,8 @@
  * hero copy lives in `src/content/pages/wishlist.mdx`. New to this site: the
  * Google Sites original had no wishlist.
  *
- * Each gift's first link is the listing it was wished for (an Amazon.es
- * product, kept as shared so the list it came from still knows); the others
+ * Each gift's first link is the listing it was wished for (usually an
+ * Amazon.es product, kept as shared so the list it came from still knows); the others
  * are shops that sell the same thing, or a search for something similar when
  * nobody else does. `price` is what that first listing asked, rounded, when
  * the gift was added. Photos come from the maker or a shop selling it; gifts
@@ -173,6 +173,32 @@ export const people: WishlistPerson[] = [
             href: 'https://www.amazon.es/-/pt/dp/B09HH4CXT5/?coliid=I1KPT7OHH1UU9C&colid=DF07CRB5LCGG&psc=1&ref_=list_c_wl_gv_dp_ii',
           },
           similarOnWorten('saca-rolhas elétrico'),
+        ],
+      },
+      {
+        title: 'FG 500 SW Floating Polarised Fishing Sunglasses',
+        brand: 'Caperlan',
+        description: 'Polarised sunglasses that float if they fall in the water.',
+        price: 25,
+        emoji: '🎣',
+        links: [
+          {
+            label: 'Decathlon',
+            href: 'https://www.decathlon.pt/p/oculos-de-pesca-flutuantes-com-lentes-polarizadas-fg-500-sw/336028/c231m8872855',
+          },
+        ],
+      },
+      {
+        title: 'Polarised Sunglasses, Black and Ice Blue (Regular)',
+        brand: 'Hawkers',
+        description: 'Unisex polarised sunglasses with a black frame and ice-blue lenses.',
+        price: 19,
+        emoji: '🕶️',
+        links: [
+          {
+            label: 'Decathlon',
+            href: 'https://www.decathlon.pt/p/mp/oculos-de-sol-para-homens-e-mulheres-polarizado-em-azul-de-gelo-preto-regular/68e4506a-8296-48e3-bb7c-9670dc4df57e/c5c1c148',
+          },
         ],
       },
     ],
