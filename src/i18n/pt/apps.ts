@@ -75,7 +75,6 @@ export const apps: Catalog = {
     ' para o espaço onde estás, para pesquisar e filtrar por local, idade, tamanho do grupo ou materiais, e os jogos web abaixo para jogarem juntos num só ecrã. Funciona offline, em português e inglês.',
   'GameBox banner: a gift-box app icon with a balloon and a play button, the title, the tagline "Game night, sorted.", the chips In person and Digital, and two phones showing the home screen and the digital games':
     'Banner do GameBox: um ícone de caixa de presente com um balão e um botão de play, o título, o slogan "Game night, sorted.", as etiquetas In person e Digital, e dois telemóveis a mostrar o ecrã inicial e os jogos digitais',
-  'Party Games': 'Jogos de festa',
   'The send-off, sorted: the ': 'A despedida resolvida: os ',
   '39 bachelor party games': '39 jogos de despedida de solteiro',
   ' in one app, for bachelor and bachelorette parties. Search and filter by place, age or group size, roll a "surprise me" and tick off the materials as you gather them. Works offline, in English and Portuguese.':
@@ -98,6 +97,10 @@ export const apps: Catalog = {
     'Um jogo de tabuleiro de perguntas para 2 a 10 jogadores, no mesmo dispositivo ou online, cada um no seu telemóvel: lança o dado, responde a perguntas de matemática, história de Portugal, ciências, português e inglês, e sê o primeiro a chegar exatamente à casa 75. Cada jogador escolhe a sua dificuldade.',
   'Pensatempo banner: the app icon, a white die with coloured dots, next to the title and the tagline "Quiz board game, 2–10 players"':
     'Banner do Pensatempo: o ícone da app, um dado branco com pintas coloridas, junto ao título e ao slogan "Quiz board game, 2–10 players"',
+  'Learn the alphabet in Portuguese from Portugal, alone or in pairs: hear a letter and tap it among six (in pairs, a race to tap first), or say the letter out loud into the microphone. Colourful avatars, sounds, streaks and stars, plus a history of the letters to practise. Also in English and French.':
+    'Aprende o abecedário em português de Portugal, sozinho ou a pares: ouve uma letra e toca nela entre seis (a pares, ganha quem tocar primeiro), ou diz a letra em voz alta ao microfone. Avatares coloridos, sons, sequências e estrelas, e um histórico das letras para treinar. Também em inglês e francês.',
+  'Abc-dario banner: the app icon, three tiles with the letters A, B and C, the title, the tagline "Learn the alphabet, playing.", the chips Hear & tap and Say it aloud, and two phones showing the menu and a round with the F for Foca card':
+    'Banner do Abc-dario: o ícone da app, três peças com as letras A, B e C, o título, o slogan "Learn the alphabet, playing.", as etiquetas Hear & tap e Say it aloud, e dois telemóveis a mostrar o menu e uma ronda com o cartão F de Foca',
   'Halloween Minder banner: a spooky maze with monsters and the title "Halloween Minder"':
     'Banner do Halloween Minder: um labirinto assustador com monstros e o título "Halloween Minder"',
   'LoopGain Toolbox Apps': 'Apps da LoopGain Toolbox',

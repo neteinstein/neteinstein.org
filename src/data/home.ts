@@ -13,6 +13,7 @@ import minderaJourneyMap from '../assets/what-i-do/tech-engineer/mindera-journey
 import gamebox from '../assets/my-apps/gamebox-feature.webp';
 import bachelorPartyBox from '../assets/my-apps/bachelor-party-box-feature.webp';
 import pensatempo from '../assets/my-apps/pensatempo-feature.webp';
+import abecedario from '../assets/my-apps/abecedario-feature.webp';
 import privateDnsMacos from '../assets/my-apps/private-dns-macos-feature.webp';
 import perfsentient from '../assets/my-apps/perfsentient-feature.webp';
 import dona from '../assets/my-apps/dona-feature.webp';
@@ -140,6 +141,18 @@ export const glimpses: Glimpse[] = [
  * so adding one pushes the oldest off — delete it here when that happens.
  */
 export const recent: Recent[] = [
+  {
+    kind: 'New game',
+    date: '2026-12',
+    title: 'Abc-dario',
+    href: '/my-games#abecedario',
+    description:
+      'Learn the alphabet in Portuguese, alone or in pairs: hear a letter and tap it, or say it out loud into the microphone.',
+    image: abecedario,
+    imageAlt:
+      'Abc-dario banner: the app icon, three tiles with the letters A, B and C, the title, the tagline "Learn the alphabet, playing.", the chips Hear & tap and Say it aloud, and two phones showing the menu and a round with the F for Foca card',
+    links: [{ store: 'web', href: 'https://abecedario.pedrovicente.pt/' }],
+  },
   {
     kind: 'New site',
     date: '2026-12',
