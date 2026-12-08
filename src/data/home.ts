@@ -144,13 +144,13 @@ export const recent: Recent[] = [
   {
     kind: 'New game',
     date: '2026-12',
-    title: 'Abc-dario',
+    title: 'Abecedário',
     href: '/my-games#abecedario',
     description:
       'Learn the alphabet in Portuguese, alone or in pairs: hear a letter and tap it, or say it out loud into the microphone.',
     image: abecedario,
     imageAlt:
-      'Abc-dario banner: the app icon, three tiles with the letters A, B and C, the title, the tagline "Learn the alphabet, playing.", the chips Hear & tap and Say it aloud, and two phones showing the menu and a round with the F for Foca card',
+      'Abecedário banner: the app icon, three tiles with the letters A, B and C, the title, the tagline "Learn the alphabet, playing.", the chips Hear & tap and Say it aloud, and two phones showing the menu and a round with the F for Foca card',
     links: [{ store: 'web', href: 'https://abecedario.pedrovicente.pt/' }],
   },
   {
