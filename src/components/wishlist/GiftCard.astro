@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import Icon from '../Icon.astro';
-import type { Gift } from '../../data/types';
+import type { ClaimableGift } from '../../data/types';
 import { LOCALE_INFO, useI18n } from '../../i18n';
 import { formatPrice } from '../../lib/wishlist';
 
@@ -10,9 +10,13 @@ import { formatPrice } from '../../lib/wishlist';
  * when there is none, the maker, the name, what it is, the expected price and
  * where to buy it. The title links to the listing it was wished for and is
  * stretched over the whole card; the shop links stay clickable on their own.
+ *
+ * Below them, "I'll give this" lets a visitor claim the gift for everyone to
+ * see, and undo it from the same browser (`src/scripts/wishlist-claims.ts`).
+ * It ships `hidden`, so with JS off, or without the API, the card is as before.
  */
 interface Props {
-  gift: Gift;
+  gift: ClaimableGift;
 }
 
 const { gift } = Astro.props;
@@ -24,7 +28,7 @@ const [wished, ...others] = gift.links;
   class="group glow-ring border-line bg-surface-raised relative flex h-full flex-col overflow-hidden rounded-3xl border shadow-[var(--shadow-sm)] transition-[translate,box-shadow] duration-500 ease-[var(--ease-out-expo)] hover:-translate-y-1.5 hover:shadow-[var(--shadow-lg)]"
   data-spotlight
 >
-  <div class="border-line relative aspect-[4/3] overflow-hidden border-b bg-white">
+  <div class="border-line relative aspect-[4/3] overflow-hidden border-b bg-white transition-opacity duration-500 group-data-[claim=taken]:opacity-45">
     {gift.image ? (
       <Image
         src={gift.image}
@@ -87,6 +91,50 @@ const [wished, ...others] = gift.links;
           </li>
         ))}
       </ul>
+
+      <div
+        class="border-line mt-5 border-t pt-4"
+        hidden
+        data-gift-claim={gift.id}
+        data-claim-error={t("Couldn't save that. Please try again.")}
+        data-claim-done={t("Done: you're giving this.")}
+        data-claim-undone={t('Done: this gift is free again.')}
+      >
+        <button
+          type="button"
+          class="text-on-accent inline-flex items-center gap-2 rounded-full bg-[image:var(--gradient-brand)] px-4 py-2 text-sm font-semibold shadow-[var(--shadow-sm)] transition-transform duration-300 ease-[var(--ease-spring)] hover:-translate-y-0.5 disabled:opacity-60"
+          data-claim-when="free"
+          data-claim-action="claim"
+        >
+          <span aria-hidden="true">🎁</span>
+          {t("I'll give this")}
+        </button>
+        <div data-claim-when="mine" hidden>
+          <p class="text-accent flex items-center gap-2 text-sm font-semibold">
+            <span aria-hidden="true">✓</span>
+            {t("You're giving this")}
+          </p>
+          <p class="text-muted mt-1 text-xs">
+            {t('Only this browser can undo it.')}{' '}
+            <button
+              type="button"
+              class="link-underline text-link font-semibold disabled:opacity-60"
+              data-claim-action="release"
+            >
+              {t('Undo')}
+            </button>
+          </p>
+        </div>
+        <p
+          class="text-muted flex items-center gap-2 text-sm font-semibold"
+          data-claim-when="taken"
+          hidden
+        >
+          <span aria-hidden="true">🎁</span>
+          {t('Someone is already giving this')}
+        </p>
+        <p class="text-muted mt-1 text-xs empty:hidden" role="status" data-claim-status></p>
+      </div>
     </div>
   </div>
 </article>

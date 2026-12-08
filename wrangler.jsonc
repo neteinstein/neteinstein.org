@@ -1,17 +1,27 @@
-// Cloudflare Workers (static assets only, no Worker script). deploy.yml builds
-// the site and runs `wrangler deploy` on every push to main. The site is the
-// Astro build in dist/, which carries its own _redirects (301s from
-// astro.config.mjs) and _headers.
+// Cloudflare Workers: static assets, plus a small Worker script for /api/*.
+// deploy.yml builds the site and runs `wrangler deploy` on every push to main.
+// The site is the Astro build in dist/, which carries its own _redirects (301s
+// from astro.config.mjs) and _headers.
 {
   "name": "pedrovicente",
   "compatibility_date": "2026-11-26",
+  // Only /api/* reaches it (run_worker_first): the "I'll give this" claims on
+  // /wishlist. Every other request is served straight from the assets.
+  "main": "./worker/index.ts",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"],
     // build.format is 'file': /about is served from about.html, and the
     // /tools/index.html twin next to tools/ still resolves.
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
   },
+  // One SQLite-backed Durable Object (free plan) keeps every wishlist claim.
+  "durable_objects": {
+    "bindings": [{ "name": "CLAIMS", "class_name": "WishlistClaims" }],
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["WishlistClaims"] }],
   // pedrovicente.<account>.workers.dev stays reachable for checks; _headers
   // marks it noindex. Deploys come only from main, so no preview URLs.
   "workers_dev": true,

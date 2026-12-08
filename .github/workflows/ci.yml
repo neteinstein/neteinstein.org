@@ -82,6 +82,11 @@ jobs:
       - name: Check internal links
         run: npm run check:links
 
+      # Bundles worker/ and validates wrangler.jsonc against the build, without
+      # deploying: a broken Worker would take the whole site down on deploy.
+      - name: Check the Worker bundles
+        run: npm run check:worker
+
       - name: Upload build output
         # Nothing downloads it, so a full artifact quota must not fail the build.
         continue-on-error: true

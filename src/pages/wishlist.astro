@@ -5,11 +5,19 @@ import GiftList from '../components/wishlist/GiftList.astro';
 import * as wishlist from '../data/wishlist';
 import { useI18n } from '../i18n';
 import { getPage } from '../i18n/content';
+import { giftKey } from '../lib/wishlist-claims';
 
 // Shared by link with family and friends, not from the nav: kept out of
 // search results and the sitemap (`astro.config.mjs`), since it names the boys.
 const { t, locale, localize } = useI18n(Astro);
-const { people } = localize(wishlist);
+// Each gift gets its claim key from the English title, before translation,
+// so a claim made on /pt/wishlist shows on /wishlist too.
+const people = localize(
+  wishlist.people.map((person) => ({
+    ...person,
+    gifts: person.gifts.map((gift) => ({ ...gift, id: giftKey(person.id, gift.title) })),
+  })),
+);
 const page = (await getPage('wishlist', locale)).data;
 ---
 

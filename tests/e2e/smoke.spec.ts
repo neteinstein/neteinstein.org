@@ -141,3 +141,43 @@ test('a wishlist section sorts its gifts by price and back to A–Z', async ({ p
   await toggle.locator('button[data-order="name"]').click();
   expect(await titles()).toEqual(alphabetical);
 });
+
+test('a wishlist gift can be claimed and undone, with the API mocked', async ({ page }) => {
+  const claims = new Map<string, boolean>([['pedro/the-diary-of-a-ceo', false]]);
+  await page.route('**/api/wishlist/claims**', async (route) => {
+    const request = route.request();
+    const key = new URL(request.url()).pathname.split('/api/wishlist/claims/')[1];
+    if (!key) {
+      await route.fulfill({
+        json: { claims: [...claims].map(([gift, mine]) => ({ gift, mine })) },
+      });
+    } else if (request.method() === 'PUT') {
+      claims.set(key, true);
+      await route.fulfill({ status: 201 });
+    } else {
+      claims.delete(key);
+      await route.fulfill({ status: 204 });
+    }
+  });
+
+  await page.goto('/wishlist');
+  const taken = page.locator('[data-gift-claim="pedro/the-diary-of-a-ceo"]');
+  await expect(taken.locator('[data-claim-when="taken"]')).toBeVisible();
+  await expect(taken.locator('button')).toHaveCount(2);
+  await expect(taken.locator('button:visible')).toHaveCount(0);
+
+  const box = page.locator('[data-gift-claim="pedro/finetrack-g-4-pack"]');
+  await box.locator('[data-claim-action="claim"]').click();
+  await expect(box.locator('[data-claim-when="mine"]')).toBeVisible();
+  expect(claims.get('pedro/finetrack-g-4-pack')).toBe(true);
+
+  await box.locator('[data-claim-action="release"]').click();
+  await expect(box.locator('[data-claim-action="claim"]')).toBeVisible();
+  expect(claims.has('pedro/finetrack-g-4-pack')).toBe(false);
+});
+
+test('wishlist cards hide "I\'ll give this" when there is no API', async ({ page }) => {
+  await page.goto('/wishlist');
+  await expect(page.locator('[data-gift-sort]').first()).toBeVisible();
+  await expect(page.locator('[data-gift-claim]:visible')).toHaveCount(0);
+});

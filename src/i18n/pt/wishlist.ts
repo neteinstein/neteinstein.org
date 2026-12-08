@@ -13,6 +13,16 @@ export const wishlist: Catalog = {
   'Expected price': 'Preço previsto',
   'Where to buy it': 'Onde comprar',
 
+  // "I'll give this"
+  "I'll give this": 'Vou oferecer',
+  "You're giving this": 'Vais oferecer este',
+  'Only this browser can undo it.': 'Só este browser o pode anular.',
+  Undo: 'Anular',
+  'Someone is already giving this': 'Alguém já vai oferecer este',
+  "Couldn't save that. Please try again.": 'Não foi possível guardar. Tenta outra vez.',
+  "Done: you're giving this.": 'Feito: vais oferecer este.',
+  'Done: this gift is free again.': 'Feito: este presente está outra vez livre.',
+
   // Shop links
   'Similar on Worten': 'Semelhantes na Worten',
   'UGREEN store': 'Loja UGREEN',

@@ -1,7 +1,8 @@
 # Working in this repo
 
 Static Astro 7 site with React 19 islands, deployed to Cloudflare Workers static assets by GitHub
-Actions (`deploy.yml`, `wrangler deploy` with `wrangler.jsonc`). It replaces a Google Sites original, so **preserving URLs is a hard
+Actions (`deploy.yml`, `wrangler deploy` with `wrangler.jsonc`), plus one small Worker script
+(`worker/`) that answers only `/api/*`. It replaces a Google Sites original, so **preserving URLs is a hard
 requirement**.
 
 ## Conventions
@@ -17,7 +18,8 @@ requirement**.
   banners, the home page's cookie button, the hero video's buttons in
   `PageHero.astro`, the /games PDF counter in `PdfCount.astro`, `src/scripts/slide-deck.ts` for
   the feedback talk deck on /teams/feedback, `src/scripts/wishlist-sort.ts` for
-  the A–Z / price toggle on /wishlist). Do not reach for a React component because it feels
+  the A–Z / price toggle on /wishlist, `src/scripts/wishlist-claims.ts` for its
+  "I'll give this" buttons). Do not reach for a React component because it feels
   familiar; check whether an `.astro` component does the job first.
 - **Content is data, not markup.** Prose goes in `src/content/pages/*.mdx`
   (schema in `src/content.config.ts`); structured lists go in `src/data/*.ts`
@@ -63,6 +65,15 @@ requirement**.
   heading is longer, set `metaTitle` in the MDX frontmatter. `BaseLayout` emits
   one JSON-LD graph (person, site, page, breadcrumb); pages add their own nodes
   through its `schema` prop, built with the helpers in `src/lib/schema.ts`.
+- **The Worker is for data, not pages.** `worker/index.ts` gets only `/api/*`
+  (`run_worker_first`); everything else is a static asset. Today it serves the
+  /wishlist claims (`worker/claims.ts`, one SQLite Durable Object): anyone can
+  mark a gift "I'll give this", and only the browser holding that claim's token
+  (localStorage) can undo it. Claims are keyed by person and the gift's English
+  title (`giftKey()` in `src/lib/wishlist-claims.ts`), so renaming a gift drops
+  its claim. Pages must work without the API (`astro preview`, BASE_PATH builds):
+  UI that needs it ships `hidden` and appears only once it answers. Try it
+  locally with `npm run build && npx wrangler dev`.
 - **Images** live in `src/assets/<area>/<page>/` and render through
   `astro:assets`. Import them from the crawl with `npm run import:image`.
   The /games drawings for the "More Web Games" games are drawn in code:
@@ -95,11 +106,11 @@ shows up there on its own; give new episodes and articles a `YYYY-MM` `date`.
 ## Before pushing
 
 ```bash
-npm run format:check && npm run lint && npm run typecheck && npm test && npm run build && npm run check:links && npm run check:base && npm run test:e2e
+npm run format:check && npm run lint && npm run typecheck && npm test && npm run build && npm run check:links && npm run check:worker && npm run check:base && npm run test:e2e
 ```
 
 CI (`ci.yml`) runs exactly these, split into parallel jobs (static checks,
-unit tests, build + link check, base-path build, browser smoke tests) summed
+unit tests, build + link and Worker checks, base-path build, browser smoke tests) summed
 up by the required `Validate` job. Unit tests are Vitest (`tests/unit/`,
 plus `tests/i18n/` — the catalogue drift check, also exposed as
 `npm run check:i18n`); the pure logic they cover lives out of the islands in
