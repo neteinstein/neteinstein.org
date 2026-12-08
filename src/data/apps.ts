@@ -652,8 +652,8 @@ const donaApp: AppListing = {
     'DONA banner: a green house app icon, the tagline "Your home, back in your hands." and a phone showing the living room, kitchen and garage with their lights, blinds, sockets and garage door, next to a Movie night scene and a fingerprint unlock',
   icon: donaIcon,
   platform: 'Android',
-  // Not on Google Play: the APK is downloaded from the app's own site.
-  links: [{ store: 'apk', href: 'https://dona.pedrovicente.pt' }],
+  // Not on Google Play: the app's own site has the download.
+  links: [{ store: 'web', href: 'https://dona.pedrovicente.pt' }],
 };
 
 /** /my-apps's tabs — phone apps, watch faces, Mac tools, browser extensions, then AI tools — each split into sections. */
