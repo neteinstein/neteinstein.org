@@ -51,6 +51,8 @@ export const home: Catalog = {
     'Um jogo de tabuleiro de perguntas para 2 a 10 jogadores no mesmo dispositivo: lança o dado, acerta na pergunta e chega primeiro à casa 75.',
   "Encrypted DNS from your Mac's menu bar: one click and every app looks up sites over TLS.":
     'DNS encriptado na barra de menus do teu Mac: um clique e todas as apps pesquisam os sites sobre TLS.',
+  'The unofficial Android app for DONA smart homes: every room on one screen, fingerprint unlock and automations on the phone.':
+    'A app Android não oficial para as casas inteligentes DONA: todas as divisões num só ecrã, desbloqueio por impressão digital e automações no telemóvel.',
   "Your phone's watchdog: finds the apps draining your battery or showing pop-up ads, in one daily report.":
     'O cão de guarda do teu telemóvel: encontra as apps que gastam a bateria ou mostram anúncios, num relatório diário.',
   'A battery-friendly Wear OS watch face: health bars around the bezel, the weather and your next meetings in the middle.':
