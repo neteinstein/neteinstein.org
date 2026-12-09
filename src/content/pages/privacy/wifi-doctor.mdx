@@ -1,0 +1,132 @@
+---
+title: 'WiFi Doctor'
+description: 'Privacy policy for WiFi Doctor: what data it handles, where it is kept and who to contact.'
+---
+
+_Last updated: 9 December 2026_
+
+WiFi Doctor ("the app") is an open-source Android app that scans the Wi-Fi networks around you and
+shows which radio frequencies they occupy. This policy explains what the app does with data. In
+short: **it collects nothing. The only traffic it sends is a ping that carries no data, to measure
+how fast your connection answers, and, when you open the list of devices on your network, a few
+standard questions to the devices on your own Wi-Fi network. Nothing about you leaves your phone.**
+
+## Network access
+
+The app requests Android's `INTERNET` permission for two purposes: the ping and the list of devices
+on your network.
+
+### Ping
+
+While the dashboard is on screen and you are connected to Wi-Fi, the app sends a ping (an ICMP echo
+request whose payload is all zeros) once a second to your router and to `1.1.1.1`, a public server
+run by Cloudflare, and shows how long the replies take. If your phone does not allow pings, it
+instead opens and immediately closes a connection to port 80 of the same two addresses, without
+sending anything over it. These packets contain no information about you or your device. Like any
+connection, they reveal your public IP address to the server they reach.
+
+A pause button next to the ping stops it: while paused, nothing is sent, and the app remembers that
+choice when you open it again.
+
+### Devices on your network
+
+Only while the "Devices on your network" screen is open (and again when you tap "Scan again"), the
+app looks for the devices connected to the same Wi-Fi network as your phone. All of this traffic
+stays on that network: it is only sent to addresses in your network's own range (at most 254 of
+them), never to the internet. The app:
+
+- sends each address a ping, and tries to open (and immediately closes) a connection to a few
+  common ports, without sending anything over it, to see which addresses answer;
+- asks, using the standard local discovery protocols mDNS (Bonjour), SSDP (UPnP) and NetBIOS, which
+  devices and services are present and what they are called, and reads the short description a
+  UPnP device publishes on the local network (its name, maker and model);
+- asks your router, when it is also your network's name server, for the names it gave each address.
+
+These questions carry nothing about you; like any device on the network, the ones that answer can
+see your phone's local address. What the devices answer (their address, name, maker, model and the
+services they announce) is shown on that screen only, kept in memory, and discarded when you leave
+it. The app never stores it and never sends it anywhere. Android does not give apps the hardware
+(MAC) addresses of other devices, and the app does not try to obtain them.
+
+The app sends nothing else. It contains no analytics, advertising, crash reporting or other
+third-party SDKs that collect data.
+
+## Speedtest and bufferbloat test
+
+The dashboard offers two buttons to run a fuller test elsewhere: one opens the Speedtest app by
+Ookla, or [speedtest.net](https://www.speedtest.net) if that app is not installed, and the other
+opens [Waveform's bufferbloat test](https://www.waveform.com/tools/bufferbloat) in your browser.
+WiFi Doctor passes nothing to them. Those tests run in those apps and sites, under their own privacy
+policies. The app only checks whether the Speedtest app is installed, to decide which of the two to
+open.
+
+## Wi-Fi scan results
+
+To draw the spectrum, the app asks Android for the list of nearby access points: network name
+(SSID), hardware address (BSSID), channel, channel width, signal strength, security type and Wi-Fi
+standard, plus the same details of the network you are connected to. This information is processed
+in memory, on your device, to compute channel congestion and recommendations. It is never written
+to storage, except for the networks you mark as yours (see below), and is discarded when the app
+closes.
+
+The signal tracker, which helps you walk towards one access point, uses the same scan results, or,
+for the network you are connected to, the signal strength Android reports for that connection. When
+the access point supports Wi-Fi Round Trip Time (802.11mc or 802.11az) and you allow it, the tracker
+also asks Android to measure the distance to it: your phone exchanges timing frames with that access
+point, which reveal nothing about you beyond what any Wi-Fi connection does. The tracker sends
+nothing over the network. Its readings are kept in memory while the tracker is on screen and
+discarded when you leave it.
+
+## Bluetooth devices
+
+If you choose the Bluetooth tab of the signal tracker and allow it, the app listens for the
+Bluetooth Low Energy advertisements that devices around you broadcast (headphones, watches, trackers
+and so on) to list them and show how strong each one's signal is. It only listens: it never connects
+or pairs to a device, and sends nothing over Bluetooth. What it hears (the device's name if it
+announces one, its Bluetooth address, which most phones and many accessories change regularly, the
+maker's identifier and the signal strength) is kept in memory while that tab is on screen and
+discarded when you leave it. It is never stored or sent anywhere.
+
+## Permissions
+
+- `ACCESS_FINE_LOCATION` and `ACCESS_COARSE_LOCATION`: Android only gives Wi-Fi scan results, and
+  the name of the network you are connected to, to apps allowed precise location, on every Android
+  version, and only while the phone's Location setting is on. Nearby networks could in principle
+  reveal where you are, which is why Android asks. The app never requests your location from the
+  location services, and the scan results never leave your device.
+- `INTERNET`: only for the ping and the list of devices on your network, described above.
+- `ACCESS_LOCAL_NETWORK` (shown by Android 17 and later as part of "Nearby devices"): Android asks
+  before an app reaches devices on your home network. The app uses it to ping your router and, on
+  the "Devices on your network" screen, to find the devices on your network. If you decline, the
+  router ping is skipped (only the ping to `1.1.1.1` runs) and the device list stays empty.
+- `NEARBY_WIFI_DEVICES` ("Nearby devices", Android 13 and later): only to measure the distance to an
+  access point with Wi-Fi Round Trip Time in the signal tracker, when you ask for it. On older
+  Android versions the location permission above covers this.
+- `BLUETOOTH_SCAN` ("Nearby devices"): only to list Bluetooth devices in the signal tracker, when you
+  ask for it. Android treats Bluetooth scanning as able to reveal your location, as with Wi-Fi
+  scans; the app does not use it for that.
+- `ACCESS_WIFI_STATE`, `CHANGE_WIFI_STATE` and `ACCESS_NETWORK_STATE`: to read scan results, request
+  a new scan and see which network you are connected to.
+
+## What the app stores
+
+Only your settings (theme, dynamic colour, automatic scanning and whether the ping is paused) and the
+networks you mark as yours (their name, or their hardware address for a hidden network), in the
+app's private storage.
+
+## Backups
+
+If you have Android backup enabled, those settings and networks are included in your device's own
+backup to your Google Account, so they survive a phone change. Android, not the app, handles that
+backup under Google's terms; the developer never receives it.
+
+## Children
+
+The app is not directed at children and collects no personal information from anyone.
+
+## Changes and contact
+
+This policy is published at https://www.pedrovicente.pt/privacy/wifi-doctor.
+If it changes, the new version will be published at the same address with a new date. The app's
+source code is public on [GitHub](https://github.com/neteinstein/WiFi-Doctor).
+Questions: email [play-store-neteinstein@googlegroups.com](mailto:play-store-neteinstein@googlegroups.com).
