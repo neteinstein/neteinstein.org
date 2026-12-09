@@ -48,6 +48,10 @@ import memoryClash from '../assets/my-apps/memory-clash-feature.webp';
 import memoryClashIcon from '../assets/my-apps/memory-clash-icon.webp';
 import gamebox from '../assets/my-apps/gamebox-feature.webp';
 import gameboxIcon from '../assets/my-apps/gamebox-icon.webp';
+import gameboxLaunchMp4 from '../assets/my-apps/gamebox-launch.mp4?url';
+import gameboxLaunchWebm from '../assets/my-apps/gamebox-launch.webm?url';
+import gameboxLaunchPtMp4 from '../assets/my-apps/gamebox-launch-pt.mp4?url';
+import gameboxLaunchPtWebm from '../assets/my-apps/gamebox-launch-pt.webm?url';
 import bachelorPartyBox from '../assets/my-apps/bachelor-party-box-feature.webp';
 import bachelorPartyBoxIcon from '../assets/my-apps/bachelor-party-box-icon.webp';
 import pensatempo from '../assets/my-apps/pensatempo-feature.webp';
@@ -430,6 +434,19 @@ const gameboxApp: AppListing = {
     },
     { store: 'web', href: 'https://gamebox.pedrovicente.pt/' },
   ],
+  // The 24-second launch video, made with brag from the app's real screens, with music (it starts muted).
+  // H.264 first, VP9 for browsers without it.
+  videoFile: [
+    { src: gameboxLaunchMp4, type: 'video/mp4' },
+    { src: gameboxLaunchWebm, type: 'video/webm' },
+  ],
+  // The same video with Portuguese copy over the app's Portuguese screens.
+  videoFileByLocale: {
+    pt: [
+      { src: gameboxLaunchPtMp4, type: 'video/mp4' },
+      { src: gameboxLaunchPtWebm, type: 'video/webm' },
+    ],
+  },
 };
 
 const bachelorPartyBoxApp: AppListing = {
