@@ -70,6 +70,7 @@ import wifiDoctorDemoMp4 from '../assets/my-apps/wifi-doctor-demo.mp4?url';
 import mathClashDemoMp4 from '../assets/my-apps/math-clash-demo.mp4?url';
 import memoryClashDemoMp4 from '../assets/my-apps/memory-clash-demo.mp4?url';
 import pensatempoDemoMp4 from '../assets/my-apps/pensatempo-demo.mp4?url';
+import abecedarioDemoMp4 from '../assets/my-apps/abecedario-demo.mp4?url';
 import halloweenMinderDemoMp4 from '../assets/my-apps/halloween-minder-demo.mp4?url';
 import podcastShortsDemoMp4 from '../assets/my-apps/podcast-shorts-demo.mp4?url';
 import calendarHubDemoMp4 from '../assets/my-apps/calendar-hub-demo.mp4?url';
@@ -507,6 +508,8 @@ const abecedarioApp: AppListing = {
     { store: 'web', href: 'https://abecedario.pedrovicente.pt/' },
     { store: 'github', href: 'https://github.com/neteinstein/Abecedario' },
   ],
+  // A launch video made with /brag (latent-spaces/brag) from real gameplay.
+  videoFile: [{ src: abecedarioDemoMp4, type: 'video/mp4' }],
 };
 
 const halloweenMinderApp: AppListing = {
