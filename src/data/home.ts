@@ -152,7 +152,12 @@ export const recent: Recent[] = [
     image: wifiDoctor,
     imageAlt:
       'WiFi Doctor banner: the app icon, Wi-Fi arcs over a pulse line, the tagline "See every Wi-Fi channel, and what is on your network", chips for 2.4 · 5 · 6 GHz, Devices and Signal tracker, and a phone showing the dashboard with 13 networks nearby and a live ping',
-    links: [{ store: 'github', href: 'https://github.com/neteinstein/WiFi-Doctor' }],
+    links: [
+      {
+        store: 'google-play',
+        href: 'https://play.google.com/store/apps/details?id=org.neteinstein.wifidoctor',
+      },
+    ],
   },
   {
     kind: 'New game',
