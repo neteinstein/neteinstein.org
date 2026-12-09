@@ -21,6 +21,7 @@ import coupleMoments from '../assets/my-apps/couple-moments-feature.webp';
 import coupleMomentsIcon from '../assets/my-apps/couple-moments-icon.webp';
 import goodCompany from '../assets/my-apps/good-company-feature.webp';
 import goodCompanyIcon from '../assets/my-apps/good-company-icon.webp';
+import goodCompanyDemoMp4 from '../assets/my-apps/good-company-demo.mp4?url';
 import perfsentient from '../assets/my-apps/perfsentient-feature.webp';
 import perfsentientIcon from '../assets/my-apps/perfsentient-icon.webp';
 import smsRedirect from '../assets/my-apps/sms-redirect-feature.webp';
@@ -214,6 +215,8 @@ const goodCompanyApp: AppListing = {
     },
     { store: 'github', href: 'https://github.com/neteinstein/Good-Company' },
   ],
+  // The 21-second launch video from the repo's README.
+  videoFile: [{ src: goodCompanyDemoMp4, type: 'video/mp4' }],
 };
 
 const perfsentientApp: AppListing = {
