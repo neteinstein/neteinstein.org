@@ -438,14 +438,16 @@ const bachelorPartyBoxApp: AppListing = {
   description: [
     'The send-off, sorted: the ',
     { label: '39 bachelor party games', href: '/games#bachelor-olympics' },
-    ' in one app, for bachelor and bachelorette parties. Search and filter by place, age or group size, roll a "surprise me" and tick off the materials as you gather them. Works offline, in English and Portuguese.',
+    ' in one app, for bachelor and bachelorette parties. Search and filter by place, age or group size, roll a "surprise me" and tick off the materials as you gather them, even offline. Its Digital tab adds web apps to play and sort out the party: Moral Hazard and ',
+    { label: 'Quites', href: '/friend-apps#quites' },
+    ', the bill splitter. In English and Portuguese.',
   ],
   image: bachelorPartyBox,
   imageAlt:
-    'Bachelor Party Box banner: a gift-box app icon with a ring and a cocktail glass, the title, the tagline "The send-off, sorted.", the chips In person and Works offline, and two phones showing the game list and the Ring Hunt game',
+    'Bachelor Party Box banner: a beer mug app icon with an engagement ring in the foam, the title, the tagline "The send-off, sorted.", the chips In person and Digital, and two phones showing the start screen and the Ring Hunt game',
   icon: bachelorPartyBoxIcon,
   privacy: '/privacy/bachelor-party-box-app',
-  links: [{ store: 'web', href: 'https://batchelorpartybox.pedrovicente.pt/' }],
+  links: [{ store: 'web', href: 'https://bachelorpartybox.pedrovicente.pt/' }],
 };
 
 const mathClashApp: AppListing = {

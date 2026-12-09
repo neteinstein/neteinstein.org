@@ -81,10 +81,12 @@ export const apps: Catalog = {
     'Banner do GameBox: um ícone de caixa de presente com um balão e um botão de play, o título, o slogan "Game night, sorted.", as etiquetas In person e Digital, e dois telemóveis a mostrar o ecrã inicial e os jogos digitais',
   'The send-off, sorted: the ': 'A despedida resolvida: os ',
   '39 bachelor party games': '39 jogos de despedida de solteiro',
-  ' in one app, for bachelor and bachelorette parties. Search and filter by place, age or group size, roll a "surprise me" and tick off the materials as you gather them. Works offline, in English and Portuguese.':
-    ' numa só app, para despedidas de solteiro e de solteira. Pesquisa e filtra por local, idade ou tamanho do grupo, pede um "surpreende-me" e risca os materiais à medida que os juntas. Funciona offline, em português e inglês.',
-  'Bachelor Party Box banner: a gift-box app icon with a ring and a cocktail glass, the title, the tagline "The send-off, sorted.", the chips In person and Works offline, and two phones showing the game list and the Ring Hunt game':
-    'Banner do Bachelor Party Box: um ícone de caixa de presente com um anel e um copo de cocktail, o título, o slogan "The send-off, sorted.", as etiquetas In person e Works offline, e dois telemóveis a mostrar a lista de jogos e o jogo Ring Hunt',
+  ' in one app, for bachelor and bachelorette parties. Search and filter by place, age or group size, roll a "surprise me" and tick off the materials as you gather them, even offline. Its Digital tab adds web apps to play and sort out the party: Moral Hazard and ':
+    ' numa só app, para despedidas de solteiro e de solteira. Pesquisa e filtra por local, idade ou tamanho do grupo, pede um "surpreende-me" e risca os materiais à medida que os juntas, mesmo offline. O separador Digital junta apps web para jogar e organizar a festa: o Moral Hazard e o ',
+  ', the bill splitter. In English and Portuguese.':
+    ', para dividir as contas. Em português e inglês.',
+  'Bachelor Party Box banner: a beer mug app icon with an engagement ring in the foam, the title, the tagline "The send-off, sorted.", the chips In person and Digital, and two phones showing the start screen and the Ring Hunt game':
+    'Banner do Bachelor Party Box: um ícone de caneca de cerveja com um anel de noivado na espuma, o título, o slogan "The send-off, sorted.", as etiquetas In person e Digital, e dois telemóveis a mostrar o ecrã inicial e o jogo Ring Hunt',
   'Educational Games': 'Jogos educativos',
   'Festivity Games': 'Jogos festivos',
   'A maths game for 2 to 4 players at the same time: answer the sums right and paint the board in your colour. Two on a phone, three (on a triangle board) or four on a tablet.':

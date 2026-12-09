@@ -67,8 +67,8 @@ export const home: Catalog = {
     'Os slides por trás das sessões de feedback LoopGain: porque é que o feedback importa, como corre uma sessão e como facilitar uma.',
   'Learn the alphabet in Portuguese, alone or in pairs: hear a letter and tap it, or say it out loud into the microphone.':
     'Aprende o abecedário em português, sozinho ou a pares: ouve uma letra e toca nela, ou diz a letra em voz alta ao microfone.',
-  'The send-off, sorted: 39 games for bachelor and bachelorette parties, to search, filter and play offline, in one app.':
-    'A despedida resolvida: 39 jogos para despedidas de solteiro e de solteira, para pesquisar, filtrar e jogar offline, numa só app.',
+  'The send-off, sorted: 39 games for bachelor and bachelorette parties to search, filter and play offline, plus web apps to play and sort out the party.':
+    'A despedida resolvida: 39 jogos para despedidas de solteiro e de solteira para pesquisar, filtrar e jogar offline, e apps web para jogar e organizar a festa.',
   'A macOS menu bar app that copies meetings from your other calendars into your main one, so nobody books over them.':
     'Uma app da barra de menus do macOS que copia reuniões dos teus outros calendários para o principal, para que ninguém marque por cima.',
   'One command turns a podcast episode into vertical shorts: the crop follows who is talking and captions light up word by word.':
