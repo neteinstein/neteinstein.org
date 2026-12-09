@@ -233,11 +233,11 @@ export const recent: Recent[] = [
     title: 'Bachelor Party Box',
     href: '/my-games#bachelor-party-box',
     description:
-      'The send-off, sorted: 39 games for bachelor and bachelorette parties, to search, filter and play offline, in one app.',
+      'The send-off, sorted: 39 games for bachelor and bachelorette parties to search, filter and play offline, plus web apps to play and sort out the party.',
     image: bachelorPartyBox,
     imageAlt:
-      'Bachelor Party Box banner: a gift-box app icon with a ring and a cocktail glass, the title, the tagline "The send-off, sorted.", the chips In person and Works offline, and two phones showing the game list and the Ring Hunt game',
-    links: [{ store: 'web', href: 'https://batchelorpartybox.pedrovicente.pt/' }],
+      'Bachelor Party Box banner: a beer mug app icon with an engagement ring in the foam, the title, the tagline "The send-off, sorted.", the chips In person and Digital, and two phones showing the start screen and the Ring Hunt game',
+    links: [{ store: 'web', href: 'https://bachelorpartybox.pedrovicente.pt/' }],
   },
   {
     kind: 'New app',
