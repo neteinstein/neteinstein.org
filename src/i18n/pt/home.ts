@@ -93,6 +93,8 @@ export const home: Catalog = {
     'Um jogo de labirinto assustador e parvo: dispara globos oculares a zombies, bruxas e abóboras e sobrevive a 100 níveis.',
   "One-tap on/off for Android's Private DNS, set to the provider you choose. On Google Play.":
     'Liga e desliga o DNS privado do Android com um toque, com o fornecedor que escolheres. No Google Play.',
+  'See which channels every Wi-Fi network around you takes up, what is on your network, and walk to a router or a Bluetooth device by its signal.':
+    'Vê que canais ocupa cada rede Wi-Fi à tua volta, o que está ligado à tua rede, e chega a um router ou a um dispositivo Bluetooth seguindo o seu sinal.',
   'Share a Reel or TikTok, get a Google Maps pin: it reads the place off the video and opens it in Maps.':
     'Partilha um Reel ou TikTok e recebe um pin do Google Maps: lê o sítio no vídeo e abre-o no Maps.',
   "Share a Reel or TikTok, get the product link: it spots what is featured and opens it on Sainsbury's or Argos.":

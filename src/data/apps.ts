@@ -29,6 +29,8 @@ import allowedNames from '../assets/my-apps/allowed-names-feature.webp';
 import allowedNamesIcon from '../assets/my-apps/allowed-names-icon.webp';
 import privateDns from '../assets/my-apps/private-dns-changer-feature.webp';
 import privateDnsIcon from '../assets/my-apps/private-dns-changer-icon.webp';
+import wifiDoctor from '../assets/my-apps/wifi-doctor-feature.webp';
+import wifiDoctorIcon from '../assets/my-apps/wifi-doctor-icon.webp';
 import instaMaps from '../assets/my-apps/instamaps-feature.webp';
 import instaMapsIcon from '../assets/my-apps/instamaps-icon.webp';
 import instaProducts from '../assets/my-apps/instaproducts-feature.webp';
@@ -333,6 +335,22 @@ const privateDnsApp: AppListing = {
   ],
   // A launch video made with /brag (latent-spaces/brag), including the one-time ADB command that makes the app work.
   videoFile: [{ src: privateDnsDemoMp4, type: 'video/mp4' }],
+};
+
+const wifiDoctorApp: AppListing = {
+  id: 'wifi-doctor',
+  title: 'WiFi Doctor',
+  description: [
+    'See which channels every Wi-Fi network around you takes up on 2.4, 5 and 6 GHz, and what to change on your own router to make it faster. It also lists the devices on your network and helps you walk to an access point or a Bluetooth device by following its signal.',
+  ],
+  image: wifiDoctor,
+  imageAlt:
+    'WiFi Doctor banner: the app icon, Wi-Fi arcs over a pulse line, the tagline "See every Wi-Fi channel, and what is on your network", chips for 2.4 · 5 · 6 GHz, Devices and Signal tracker, and a phone showing the dashboard with 13 networks nearby and a live ping',
+  icon: wifiDoctorIcon,
+  privacy: '/privacy/wifi-doctor',
+  platform: 'Android',
+  // Not on Google Play yet: the source and its GitHub Releases APKs until then.
+  links: [{ store: 'github', href: 'https://github.com/neteinstein/WiFi-Doctor' }],
 };
 
 const invoice2gdriveApp: AppListing = {
@@ -688,6 +706,7 @@ export const appPlatforms: AppPlatform[] = [
           goodCompanyApp,
           smsToolbox,
           privateDnsApp,
+          wifiDoctorApp,
           perfsentientApp,
           allowedNamesApp,
           instaMapsApp,

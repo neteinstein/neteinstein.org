@@ -151,6 +151,7 @@ export const PRIVACY_POLICIES: NavLeaf[] = [
   { label: 'Portuguese Allowed Names', href: '/privacy/portuguese-allowed-names' },
   { label: 'Tempus Remedium', href: '/privacy/tempus-remedium' },
   { label: 'Private DNS Changer', href: '/privacy/private-dns-changer' },
+  { label: 'WiFi Doctor', href: '/privacy/wifi-doctor' },
   { label: 'Scam Detector', href: '/privacy/scam-detector-chrome-plugin' },
   { label: 'Perfsentient', href: '/privacy/perfsentient' },
   { label: 'GameBox', href: '/privacy/gamebox-app' },
