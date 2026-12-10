@@ -101,10 +101,30 @@ open.
 
 To draw the spectrum, the app asks Android for the list of nearby access points: network name
 (SSID), hardware address (BSSID), channel, channel width, signal strength, security type and Wi-Fi
-standard, plus the same details of the network you are connected to. This information is processed
-in memory, on your device, to compute channel congestion and recommendations. It is never written
-to storage, except for the networks you mark as yours (see below), and is discarded when the app
-closes.
+standard, plus the same details of the network you are connected to, including the link speeds
+your phone negotiated with it. Android also passes on what each access point announces about itself
+in its beacon frames, which any device nearby can hear: how many devices are connected to it and
+how busy its channel is, its country, its security and roaming features, and the raw bytes of those
+announcements, which the network details screen can show. This information is processed in memory,
+on your device, to compute channel congestion, signal quality and recommendations. It is never
+written to storage, except for the networks you mark as yours (see below), and is discarded when the
+app closes.
+
+## Signal meter, interference check, scan log and site survey
+
+These tools only use the scan results and connection details described above, and send nothing
+over the network:
+
+- The signal meter and the interference check read your connection's signal and link speed once a
+  second while they are on screen, and keep those readings in memory until you leave them. The
+  signal-to-noise ratio they show is an estimate: Android does not report the noise level, and the
+  app does not measure radio noise in any other way.
+- The scan log compares each scan with the one before it while that screen is open, in memory.
+- The site survey records the signal at the spots you tap on a floor plan, and where you placed the
+  router, in memory until the app closes. If you choose a picture of your floor plan, you pick it
+  with Android's photo picker, which needs no permission and gives the app access to that one
+  picture only. The app only displays it: it does not copy, store or upload it, and forgets it when
+  the app closes.
 
 The signal tracker, which helps you walk towards one access point, uses the same scan results, or,
 for the network you are connected to, the signal strength Android reports for that connection. When
