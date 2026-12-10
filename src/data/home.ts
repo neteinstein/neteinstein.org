@@ -587,7 +587,7 @@ export const recent: Recent[] = [
     title: 'InstaProducts',
     href: '/my-apps#instaproducts',
     description:
-      "Share a Reel or TikTok, get the product link: it spots what is featured and opens it on Sainsbury's or Argos.",
+      'Share a Reel or TikTok, get the product link: it spots what is featured and opens it on the Retailer that sells it.',
     image: instaProducts,
     imageAlt:
       'InstaProducts banner: the app icon, a shopping bag with a play button, the title, the tagline "Spot the product in the Reel you just watched." and a phone showing a list of products found with an Open on retailer button',
