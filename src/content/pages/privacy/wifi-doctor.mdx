@@ -3,18 +3,20 @@ title: 'WiFi Doctor'
 description: 'Privacy policy for WiFi Doctor: what data it handles, where it is kept and who to contact.'
 ---
 
-_Last updated: 9 December 2026_
+_Last updated: 10 December 2026_
 
 WiFi Doctor ("the app") is an open-source Android app that scans the Wi-Fi networks around you and
 shows which radio frequencies they occupy. This policy explains what the app does with data. In
 short: **it collects nothing. The only traffic it sends is a ping that carries no data, to measure
-how fast your connection answers, and, when you open the list of devices on your network, a few
-standard questions to the devices on your own Wi-Fi network. Nothing about you leaves your phone.**
+how fast your connection answers; when you open the list of devices on your network, a few standard
+questions to the devices on your own Wi-Fi network; and, only if you choose to log in to your
+router, that login, sent to your router alone. Nothing about you leaves your phone or your home
+network.**
 
 ## Network access
 
-The app requests Android's `INTERNET` permission for two purposes: the ping and the list of devices
-on your network.
+The app requests Android's `INTERNET` permission for three purposes: the ping, the list of devices
+on your network and, if you use it, the connection to your own router.
 
 ### Ping
 
@@ -46,7 +48,42 @@ These questions carry nothing about you; like any device on the network, the one
 see your phone's local address. What the devices answer (their address, name, maker, model and the
 services they announce) is shown on that screen only, kept in memory, and discarded when you leave
 it. The app never stores it and never sends it anywhere. Android does not give apps the hardware
-(MAC) addresses of other devices, and the app does not try to obtain them.
+(MAC) addresses of other devices, and this screen does not try to obtain them.
+
+### Your router
+
+The "Your router" screen is optional and does nothing until you use it. If you pick your internet
+provider and router model, type the router's administrator user name and password and tap
+"Connect", the app logs in to the router's own administration interface, the same one you would
+open in a browser, to show what Android cannot see by itself:
+
+- the devices connected to the router: their name, local address, hardware (MAC) address, whether
+  they use Wi-Fi or a cable, the Wi-Fi band, signal strength and link speed;
+- the Wi-Fi settings: channel, channel width, transmit power, Wi-Fi standards and network names;
+- the internet line: whether it is up, the fibre optical levels or the DSL noise margin and speed;
+- the router's model, firmware version and how long it has been on.
+
+From these, it suggests what to check when your Wi-Fi is slow.
+
+The app only connects to your Wi-Fi network's router (its default gateway), or to an address you
+type that is inside your Wi-Fi network's own range, and only over that Wi-Fi network. It never sends
+your router's password or anything the router answers anywhere else, and none of it goes to the
+internet. While the screen is open it reads the router again every 30 seconds; if your phone joins
+another network, the session ends without sending anything. Depending on the router, the login
+travels encrypted (HTTPS, with the router's certificate remembered so a different one is refused) or
+unencrypted over your home network (Telnet or HTTP); the app tells you before you connect when it is
+unencrypted. Some routers' pages also contain your Wi-Fi passwords: the app reads only the radio
+settings from them and discards the rest.
+
+What the router answers is shown on that screen only, kept in memory, and discarded when you
+disconnect or the app closes. It is never stored or sent anywhere.
+
+Your router password is kept in memory only, until you disconnect or the app closes, unless you
+tick "Remember this login". Then the user name, password, router model and address, the name of
+your Wi-Fi network (so the app only reconnects on that network) and the fingerprint of the router's
+certificate are stored in the app's private storage, encrypted with a key held by Android's
+Keystore that never leaves the phone. They are excluded from backups and from transfers to a new
+phone. "Forget saved login" deletes them and the key.
 
 The app sends nothing else. It contains no analytics, advertising, crash reporting or other
 third-party SDKs that collect data.
@@ -94,11 +131,13 @@ discarded when you leave it. It is never stored or sent anywhere.
   version, and only while the phone's Location setting is on. Nearby networks could in principle
   reveal where you are, which is why Android asks. The app never requests your location from the
   location services, and the scan results never leave your device.
-- `INTERNET`: only for the ping and the list of devices on your network, described above.
+- `INTERNET`: only for the ping, the list of devices on your network and the connection to your
+  router, described above.
 - `ACCESS_LOCAL_NETWORK` (shown by Android 17 and later as part of "Nearby devices"): Android asks
-  before an app reaches devices on your home network. The app uses it to ping your router and, on
-  the "Devices on your network" screen, to find the devices on your network. If you decline, the
-  router ping is skipped (only the ping to `1.1.1.1` runs) and the device list stays empty.
+  before an app reaches devices on your home network. The app uses it to ping your router, on the
+  "Devices on your network" screen to find the devices on your network, and on the "Your router"
+  screen to log in to your router. If you decline, the router ping is skipped (only the ping to
+  `1.1.1.1` runs), the device list stays empty and the app cannot reach your router.
 - `NEARBY_WIFI_DEVICES` ("Nearby devices", Android 13 and later): only to measure the distance to an
   access point with Wi-Fi Round Trip Time in the signal tracker, when you ask for it. On older
   Android versions the location permission above covers this.
@@ -112,13 +151,15 @@ discarded when you leave it. It is never stored or sent anywhere.
 
 Only your settings (theme, dynamic colour, automatic scanning and whether the ping is paused) and the
 networks you mark as yours (their name, or their hardware address for a hidden network), in the
-app's private storage.
+app's private storage, and, only if you tick "Remember this login", your router login, encrypted
+as described in "Your router".
 
 ## Backups
 
 If you have Android backup enabled, those settings and networks are included in your device's own
 backup to your Google Account, so they survive a phone change. Android, not the app, handles that
-backup under Google's terms; the developer never receives it.
+backup under Google's terms; the developer never receives it. A remembered router login is never
+included in a backup or a transfer to another phone.
 
 ## Children
 
