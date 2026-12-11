@@ -163,6 +163,19 @@ export const people: WishlistPerson[] = [
         ],
       },
       {
+        title: 'Any book from my to-read list',
+        brand: 'Goodreads',
+        description: 'Pick any book on my Goodreads "Want to Read" shelf.',
+        price: 15,
+        emoji: '📚',
+        links: [
+          {
+            label: 'Goodreads',
+            href: 'https://www.goodreads.com/review/list/8177117-pedro-vicente?shelf=to-read',
+          },
+        ],
+      },
+      {
         title: 'Electric Wine Bottle Opener Set',
         brand: 'EBUYFIRE',
         description: 'A rechargeable corkscrew with a foil cutter, a pourer and a vacuum stopper.',
