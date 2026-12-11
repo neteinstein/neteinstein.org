@@ -288,7 +288,7 @@ const instaProductsApp: AppListing = {
   id: 'instaproducts',
   title: 'InstaProducts',
   description: [
-    "Share an Instagram Reel or TikTok video and get the product link: it reads the caption and on-screen text, asks Gemini what is being featured and opens it on Sainsbury's, or Argos when Sainsbury's doesn't sell it. Everything runs on your phone, with your own free Gemini key.",
+    'Share an Instagram Reel or TikTok video and get the product link: it reads the caption and on-screen text, asks Gemini what is being featured and opens it on the Retailer that sells the product. Everything runs on your phone, with your own Gemini key.',
   ],
   image: instaProducts,
   imageAlt:

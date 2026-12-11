@@ -97,8 +97,8 @@ export const home: Catalog = {
     'Vê que canais ocupa cada rede Wi-Fi à tua volta, o que está ligado à tua rede, e chega a um router ou a um dispositivo Bluetooth seguindo o seu sinal.',
   'Share a Reel or TikTok, get a Google Maps pin: it reads the place off the video and opens it in Maps.':
     'Partilha um Reel ou TikTok e recebe um pin do Google Maps: lê o sítio no vídeo e abre-o no Maps.',
-  "Share a Reel or TikTok, get the product link: it spots what is featured and opens it on Sainsbury's or Argos.":
-    "Partilha um Reel ou TikTok e recebe o link do produto: percebe o que aparece e abre-o no Sainsbury's ou no Argos.",
+  'Share a Reel or TikTok, get the product link: it spots what is featured and opens it on the Retailer that sells it.':
+    'Partilha um Reel ou TikTok e recebe o link do produto: percebe o que aparece e abre-o no Retalhista que o vende.',
   Talk: 'Palestra',
   'Game night, sorted: 365 party games for the room and web games to play together on one screen, in one app.':
     'A noite de jogos resolvida: 365 jogos de grupo para a sala e jogos web para jogarem juntos num só ecrã, numa só app.',
