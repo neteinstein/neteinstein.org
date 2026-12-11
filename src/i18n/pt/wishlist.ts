@@ -60,6 +60,9 @@ export const wishlist: Catalog = {
   'The 33 laws of business and life, from the host of the podcast.':
     'As 33 leis dos negócios e da vida, do anfitrião do podcast.',
   'The black and gold cover of The Diary of a CEO': 'A capa preta e dourada de The Diary of a CEO',
+  'Any book from my to-read list': 'Qualquer livro da minha lista para ler',
+  'Pick any book on my Goodreads "Want to Read" shelf.':
+    'Escolhe qualquer livro da minha estante "Quero ler" no Goodreads.',
   'Electric Wine Bottle Opener Set': 'Conjunto de saca-rolhas elétrico',
   'A rechargeable corkscrew with a foil cutter, a pourer and a vacuum stopper.':
     'Um saca-rolhas recarregável com corta-cápsulas, vertedor e tampa de vácuo.',
