@@ -23,6 +23,7 @@ import achBrito from '../assets/wishlist/ach-brito-lavanda.webp';
 import brennenstuhl from '../assets/wishlist/brennenstuhl-premium-line.webp';
 import danishEndurance from '../assets/wishlist/danish-endurance-socks.webp';
 import diaryOfACeo from '../assets/wishlist/diary-of-a-ceo.webp';
+import lexibook from '../assets/wishlist/lexibook-planetarium.webp';
 import monopoly from '../assets/wishlist/monopoly-cheaters.webp';
 import partyAndCo from '../assets/wishlist/party-co-family.webp';
 import prixton from '../assets/wishlist/prixton-tempo.webp';
@@ -30,6 +31,7 @@ import subbuteo from '../assets/wishlist/subbuteo-champions-league.webp';
 import tapo from '../assets/wishlist/tapo-t300.webp';
 import ugreen from '../assets/wishlist/ugreen-finetrack-g.webp';
 import unoFlip from '../assets/wishlist/uno-flip.webp';
+import wahu from '../assets/wishlist/wahu-phlat-ball.webp';
 
 /** A Worten search, for gifts no other shop sells under the same name. */
 const similarOnWorten = (query: string) => ({
@@ -331,6 +333,21 @@ export const people: WishlistPerson[] = [
           similarOnWorten('matraquilhos de mesa'),
         ],
       },
+      {
+        title: 'Talking Planetarium Projector 360°',
+        brand: 'Lexibook',
+        description:
+          'Projects the night sky and 24 pictures on the ceiling, and tells about the constellations (English and Spanish).',
+        price: 40,
+        image: lexibook,
+        imageAlt: 'A black planetarium projector with a star-map dome on a white stand',
+        links: [
+          {
+            label: 'Worten',
+            href: 'https://www.worten.pt/produtos/projetor-falante-de-planetario-360deg-incl-24-imagens-projectadas-mapa-de-constelacoes-e-folheto-educativo-ingles-espanhol-mrkean-3380743093390',
+          },
+        ],
+      },
     ],
   },
   {
@@ -339,14 +356,18 @@ export const people: WishlistPerson[] = [
     face: simaoFace,
     gifts: [
       {
-        title: 'Bath Bombs with a Surprise Toy (12)',
-        brand: 'HeaoHao',
-        description: 'Fizzy bath bombs with a little toy hidden inside each one.',
-        price: 15,
-        emoji: '🛁',
+        title: 'Phlat Ball Classic',
+        brand: 'Wahu',
+        description: 'Throw it flat like a flying disc and it pops into a ball in the air.',
+        price: 14,
+        image: wahu,
+        imageAlt: 'A red Phlat Ball in its blue and yellow box',
         links: [
-          { label: 'Amazon', href: 'https://www.amazon.es/-/pt/dp/B0DZHJT8NY/?psc=1' },
-          similarOnWorten('bombas de banho'),
+          {
+            label: 'Amazon',
+            href: 'https://www.amazon.es/-/pt/dp/B09NWFCLRV/?th=1',
+          },
+          similarOnWorten('phlat ball'),
         ],
       },
     ],
