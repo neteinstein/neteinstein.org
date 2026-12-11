@@ -15,7 +15,13 @@ test('the home page renders with the site title', async ({ page }) => {
 
 test('the theme toggle switches to dark and the choice survives a reload', async ({ page }) => {
   await page.goto('/');
-  await page.getByRole('button', { name: 'Switch to dark theme' }).click();
+  const toggle = page.getByRole('button', { name: 'Switch to dark theme' });
+
+  // `client:load` — React arrives just after the load event that `goto` waits
+  // for, and a click before the island hydrates is lost. Wait for it.
+  await expect(page.locator('astro-island', { has: toggle })).not.toHaveAttribute('ssr');
+
+  await toggle.click();
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
   await page.reload();
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
