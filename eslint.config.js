@@ -6,7 +6,17 @@ import astro from 'eslint-plugin-astro';
 import jsxA11y from 'eslint-plugin-jsx-a11y';
 
 export default defineConfig([
-  globalIgnores(['dist/**', 'dist-base/**', '.astro/**', '.crawl/**', 'node_modules/**']),
+  globalIgnores([
+    'dist/**',
+    'dist-base/**',
+    '.astro/**',
+    '.crawl/**',
+    'node_modules/**',
+    // `check:worker` bundles the Worker here; generated, not source.
+    '.wrangler/**',
+    // Nested checkouts of this repo, each linted in its own right.
+    '.claude/worktrees/**',
+  ]),
 
   js.configs.recommended,
   tseslint.configs.recommended,
