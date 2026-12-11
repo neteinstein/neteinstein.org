@@ -80,14 +80,6 @@ export const wishlist: Catalog = {
     'Mantém o café à temperatura que escolheres, até hora e meia.',
   'A black smart mug sitting on its charging coaster':
     'Uma caneca inteligente preta pousada na base de carregamento',
-  'Neck and Shoulder Heating Pad': 'Almofada térmica para pescoço e ombros',
-  'An electric heat pad that wraps the neck and shoulders, with three heat levels.':
-    'Uma almofada elétrica que envolve o pescoço e os ombros, com três níveis de calor.',
-  'A beige fleece heating pad shaped like a hood, with its hand controller':
-    'Uma almofada térmica bege de fleece em forma de capuz, com o seu comando',
-  'Muscle Massage Gun': 'Pistola de massagem muscular',
-  'A quiet percussion massager with 30 speeds and 8 heads.':
-    'Um massajador de percussão silencioso, com 30 velocidades e 8 cabeças.',
   'Stainless Steel Cookie Press': 'Pistola de bolachas em aço inoxidável',
   'A biscuit gun with 20 shape discs, for butter cookies.':
     'Uma pistola de bolachas com 20 discos de formas, para bolachas de manteiga.',
@@ -96,6 +88,11 @@ export const wishlist: Catalog = {
     'Uma forma de alumínio fundido para um bolo bundt esculpido. Qualquer modelo serve.',
 
   // Gui
+  'Talking Planetarium Projector 360°': 'Projetor falante de planetário 360°',
+  'Projects the night sky and 24 pictures on the ceiling, and tells about the constellations (English and Spanish).':
+    'Projeta o céu noturno e 24 imagens no teto, e fala sobre as constelações (em inglês e espanhol).',
+  'A black planetarium projector with a star-map dome on a white stand':
+    'Um projetor de planetário preto, com uma cúpula de mapa estelar, num suporte branco',
   'A team board game of questions, drawing and mime, from 8 years old (Spanish edition).':
     'Um jogo de tabuleiro em equipas, com perguntas, desenho e mímica, a partir dos 8 anos (edição espanhola).',
   'The colourful Party & Co Family box': 'A caixa colorida do Party & Co Family',
@@ -108,9 +105,10 @@ export const wishlist: Catalog = {
     'Um jogo de futebol de mesa para dois, com seis bolas.',
 
   // Simão
-  'Bath Bombs with a Surprise Toy (12)': 'Bombas de banho com brinquedo surpresa (12)',
-  'Fizzy bath bombs with a little toy hidden inside each one.':
-    'Bombas de banho efervescentes, cada uma com um pequeno brinquedo escondido lá dentro.',
+  'Throw it flat like a flying disc and it pops into a ball in the air.':
+    'Lança-se espalmada como um disco voador e transforma-se numa bola no ar.',
+  'A red Phlat Ball in its blue and yellow box':
+    'Uma Phlat Ball vermelha na sua caixa azul e amarela',
 
   // Benji
   'The Monopoly where cheating is part of the game (Spanish edition).':
