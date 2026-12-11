@@ -293,6 +293,20 @@ export const people: WishlistPerson[] = [
           similarOnWorten('pistola de bolachas'),
         ],
       },
+      {
+        title: 'Bundt Cake Pan',
+        brand: 'Nordic Ware',
+        description: 'A cast-aluminium mould for a sculpted bundt cake. Any design will do.',
+        price: 55,
+        emoji: '🍰',
+        links: [
+          {
+            label: 'María Lunarillos',
+            href: 'https://www.marialunarillos.com/nordic-ware.html',
+          },
+          { label: 'Nordic Ware', href: 'https://www.nordicware.com/bundt/' },
+        ],
+      },
     ],
   },
   {
