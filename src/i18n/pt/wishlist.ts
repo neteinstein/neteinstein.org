@@ -91,6 +91,9 @@ export const wishlist: Catalog = {
   'Stainless Steel Cookie Press': 'Pistola de bolachas em aço inoxidável',
   'A biscuit gun with 20 shape discs, for butter cookies.':
     'Uma pistola de bolachas com 20 discos de formas, para bolachas de manteiga.',
+  'Bundt Cake Pan': 'Forma de bolo bundt',
+  'A cast-aluminium mould for a sculpted bundt cake. Any design will do.':
+    'Uma forma de alumínio fundido para um bolo bundt esculpido. Qualquer modelo serve.',
 
   // Gui
   'A team board game of questions, drawing and mime, from 8 years old (Spanish edition).':
