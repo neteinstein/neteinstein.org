@@ -80,14 +80,6 @@ export const wishlist: Catalog = {
     'Mantém o café à temperatura que escolheres, até hora e meia.',
   'A black smart mug sitting on its charging coaster':
     'Uma caneca inteligente preta pousada na base de carregamento',
-  'Neck and Shoulder Heating Pad': 'Almofada térmica para pescoço e ombros',
-  'An electric heat pad that wraps the neck and shoulders, with three heat levels.':
-    'Uma almofada elétrica que envolve o pescoço e os ombros, com três níveis de calor.',
-  'A beige fleece heating pad shaped like a hood, with its hand controller':
-    'Uma almofada térmica bege de fleece em forma de capuz, com o seu comando',
-  'Muscle Massage Gun': 'Pistola de massagem muscular',
-  'A quiet percussion massager with 30 speeds and 8 heads.':
-    'Um massajador de percussão silencioso, com 30 velocidades e 8 cabeças.',
   'Stainless Steel Cookie Press': 'Pistola de bolachas em aço inoxidável',
   'A biscuit gun with 20 shape discs, for butter cookies.':
     'Uma pistola de bolachas com 20 discos de formas, para bolachas de manteiga.',

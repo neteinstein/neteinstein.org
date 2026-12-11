@@ -23,7 +23,6 @@ import achBrito from '../assets/wishlist/ach-brito-lavanda.webp';
 import brennenstuhl from '../assets/wishlist/brennenstuhl-premium-line.webp';
 import danishEndurance from '../assets/wishlist/danish-endurance-socks.webp';
 import diaryOfACeo from '../assets/wishlist/diary-of-a-ceo.webp';
-import mobiclinic from '../assets/wishlist/mobiclinic-neck-pad.webp';
 import monopoly from '../assets/wishlist/monopoly-cheaters.webp';
 import partyAndCo from '../assets/wishlist/party-co-family.webp';
 import prixton from '../assets/wishlist/prixton-tempo.webp';
@@ -241,43 +240,6 @@ export const people: WishlistPerson[] = [
             label: 'MediaMarkt',
             href: 'https://www.mediamarkt.es/es/product/_taza-inteligente-tempo-prixton-negro-159802307.html',
           },
-        ],
-      },
-      {
-        title: 'Neck and Shoulder Heating Pad',
-        brand: 'Mobiclinic',
-        description:
-          'An electric heat pad that wraps the neck and shoulders, with three heat levels.',
-        price: 25,
-        image: mobiclinic,
-        imageAlt: 'A beige fleece heating pad shaped like a hood, with its hand controller',
-        links: [
-          {
-            label: 'Amazon',
-            href: 'https://www.amazon.es/-/pt/dp/B08TMBB26Q/?coliid=IVUTB73V18UD8&colid=H5D9NRV5G52H&psc=1',
-          },
-          {
-            label: 'Farmacias Direct',
-            href: 'https://www.farmaciasdirect.eu/products/mobiclinic-cervical-heating-pad-62-x-60-cm',
-          },
-          {
-            label: 'MediaMarkt',
-            href: 'https://www.mediamarkt.es/es/product/_almohadilla-termica-mobiclinic-ae-04-100-w-beige-169013392.html',
-          },
-        ],
-      },
-      {
-        title: 'Muscle Massage Gun',
-        brand: 'ANSGEC',
-        description: 'A quiet percussion massager with 30 speeds and 8 heads.',
-        price: 28,
-        emoji: '💆',
-        links: [
-          {
-            label: 'Amazon',
-            href: 'https://www.amazon.es/-/pt/dp/B08JTMSBCH/?coliid=I30ARHBWVRRPOL&colid=H5D9NRV5G52H&psc=1&ref_=list_c_wl_gv_dp_it',
-          },
-          similarOnWorten('pistola de massagem'),
         ],
       },
       {
