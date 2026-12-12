@@ -58,6 +58,8 @@ import pensatempo from '../assets/my-apps/pensatempo-feature.webp';
 import pensatempoIcon from '../assets/my-apps/pensatempo-icon.webp';
 import abecedario from '../assets/my-apps/abecedario-feature.webp';
 import abecedarioIcon from '../assets/my-apps/abecedario-icon.webp';
+import desvioFatal from '../assets/my-apps/desvio-fatal-feature.webp';
+import desvioFatalIcon from '../assets/my-apps/desvio-fatal-icon.webp';
 import halloweenMinder from '../assets/my-apps/halloween-minder-feature.webp';
 import halloweenMinderIcon from '../assets/my-apps/halloween-minder-icon.webp';
 import podcastShorts from '../assets/my-apps/podcast-shorts-feature.webp';
@@ -531,6 +533,23 @@ const abecedarioApp: AppListing = {
   videoFile: [{ src: abecedarioDemoMp4, type: 'video/mp4' }],
 };
 
+const desvioFatalApp: AppListing = {
+  id: 'desvio-fatal',
+  title: 'Desvio Fatal',
+  description: [
+    'A virtual board game in 3D and first person, in the labyrinth of the Minotaur: 2 to 7 heroes roll the die and race to the centre on one device, while the Minotaur moves in the dark. Answer school questions on history, science and philosophy, from the 1st to the 12th grade, to earn the powers of the gods. In Portuguese.',
+  ],
+  image: desvioFatal,
+  imageAlt:
+    'Desvio Fatal banner: a golden labyrinth app icon with the Minotaur\'s horns, the title, the subtitle "O Labirinto do Minotauro", the tagline "Race to the centre. Don\'t meet the Minotaur.", the chips 2–7 heroes, 3D maze and Quiz powers, and two phones showing a science question and the stone maze in first person',
+  icon: desvioFatalIcon,
+  platform: 'Web',
+  links: [
+    { store: 'web', href: 'https://desviofatal.pedrovicente.pt/' },
+    { store: 'github', href: 'https://github.com/neteinstein/DesvioFatal' },
+  ],
+};
+
 const halloweenMinderApp: AppListing = {
   id: 'halloween-minder',
   title: 'Halloween Minder',
@@ -718,7 +737,7 @@ const donaApp: AppListing = {
   links: [{ store: 'web', href: 'https://dona.pedrovicente.pt' }],
 };
 
-/** /my-apps's tabs — phone apps, watch faces, Mac tools, browser extensions, then AI tools — each split into sections. */
+/** /my-apps's tabs — phone and watch apps, web apps, Mac tools, browser extensions, then AI tools — each split into sections. */
 export const appPlatforms: AppPlatform[] = [
   {
     id: 'mobile',
@@ -757,17 +776,23 @@ export const appPlatforms: AppPlatform[] = [
         category: 'HomeApplication',
         apps: [donaApp],
       },
-    ],
-  },
-  {
-    id: 'watch',
-    title: 'My Watch Apps',
-    groups: [
       {
         id: 'watch-faces',
         title: 'Watch Faces',
         category: 'LifestyleApplication',
         apps: [dashfaceApp],
+      },
+    ],
+  },
+  {
+    id: 'web',
+    title: 'My Web Apps',
+    groups: [
+      {
+        id: 'web-games',
+        title: 'Games',
+        category: 'GameApplication',
+        apps: [desvioFatalApp],
       },
     ],
   },
@@ -821,7 +846,7 @@ export const gameGroups: AppGroup[] = [
     id: 'educational-games',
     title: 'Educational Games',
     category: 'GameApplication',
-    apps: [mathClashApp, memoryClashApp, pensatempoApp, abecedarioApp],
+    apps: [mathClashApp, memoryClashApp, pensatempoApp, abecedarioApp, desvioFatalApp],
   },
   {
     id: 'festivity-games',
