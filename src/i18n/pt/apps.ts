@@ -92,6 +92,7 @@ export const apps: Catalog = {
   'From age 5': 'A partir dos 5 anos',
   'From age 6': 'A partir dos 6 anos',
   'From age 7': 'A partir dos 7 anos',
+  'From age 18': 'A partir dos 18 anos',
   'A maths game for 2 to 4 players at the same time: answer the sums right and paint the board in your colour. Two on a phone, three (on a triangle board) or four on a tablet.':
     'Um jogo de matemática para 2 a 4 jogadores em simultâneo: acerta nas contas e pinta o tabuleiro com a tua cor. Dois num telemóvel, três (num tabuleiro em triângulo) ou quatro num tablet.',
   'A memory game for 2 to 4 players at the same time: repeat the sequences and conquer the board. Two on a phone, three (on a triangle board) or four on a tablet.':
