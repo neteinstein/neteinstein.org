@@ -737,7 +737,7 @@ const donaApp: AppListing = {
   links: [{ store: 'web', href: 'https://dona.pedrovicente.pt' }],
 };
 
-/** /my-apps's tabs — phone and watch apps, web apps, Mac tools, browser extensions, then AI tools — each split into sections. */
+/** /my-apps's tabs — phone and watch apps, Mac tools, browser extensions, then AI tools — each split into sections. */
 export const appPlatforms: AppPlatform[] = [
   {
     id: 'mobile',
@@ -785,18 +785,6 @@ export const appPlatforms: AppPlatform[] = [
     ],
   },
   {
-    id: 'web',
-    title: 'My Web Apps',
-    groups: [
-      {
-        id: 'web-games',
-        title: 'Games',
-        category: 'GameApplication',
-        apps: [desvioFatalApp],
-      },
-    ],
-  },
-  {
     id: 'macos',
     title: 'My macOS Apps',
     groups: [
@@ -834,7 +822,11 @@ export const appPlatforms: AppPlatform[] = [
   },
 ];
 
-/** The sections of /my-games, which has no tabs: the all-in-one apps (GameBox featured, then Bachelor Party Box), educational, then festivity games. */
+/**
+ * The sections of /my-games, which has no tabs: the all-in-one apps (GameBox featured, then Bachelor
+ * Party Box), then the web games by the age they're for, youngest first and alphabetical within an
+ * age — the same sections as GameBox's digital games.
+ */
 export const gameGroups: AppGroup[] = [
   {
     id: 'all-in-one',
@@ -843,16 +835,34 @@ export const gameGroups: AppGroup[] = [
     apps: [gameboxApp, bachelorPartyBoxApp],
   },
   {
-    id: 'educational-games',
-    title: 'Educational Games',
+    id: 'age-3',
+    title: 'From age 3',
     category: 'GameApplication',
-    apps: [mathClashApp, memoryClashApp, pensatempoApp, abecedarioApp, desvioFatalApp],
+    apps: [memoryClashApp],
   },
   {
-    id: 'festivity-games',
-    title: 'Festivity Games',
+    id: 'age-4',
+    title: 'From age 4',
     category: 'GameApplication',
     apps: [halloweenMinderApp],
+  },
+  {
+    id: 'age-5',
+    title: 'From age 5',
+    category: 'GameApplication',
+    apps: [abecedarioApp, mathClashApp],
+  },
+  {
+    id: 'age-6',
+    title: 'From age 6',
+    category: 'GameApplication',
+    apps: [desvioFatalApp],
+  },
+  {
+    id: 'age-7',
+    title: 'From age 7',
+    category: 'GameApplication',
+    apps: [pensatempoApp],
   },
 ];
 
