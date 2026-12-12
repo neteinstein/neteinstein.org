@@ -525,10 +525,7 @@ const abecedarioApp: AppListing = {
   imageAlt:
     'Abecedário banner: the app icon, three tiles with the letters A, B and C, the title, the tagline "Learn the alphabet, playing.", the chips Hear & tap and Say it aloud, and two phones showing the menu and a round with the F for Foca card',
   icon: abecedarioIcon,
-  links: [
-    { store: 'web', href: 'https://abecedario.pedrovicente.pt/' },
-    { store: 'github', href: 'https://github.com/neteinstein/Abecedario' },
-  ],
+  links: [{ store: 'web', href: 'https://abecedario.pedrovicente.pt/' }],
   // A launch video made with /brag (latent-spaces/brag) from real gameplay.
   videoFile: [{ src: abecedarioDemoMp4, type: 'video/mp4' }],
 };
@@ -544,10 +541,7 @@ const desvioFatalApp: AppListing = {
     'Desvio Fatal banner: a golden labyrinth app icon with the Minotaur\'s horns, the title, the subtitle "O Labirinto do Minotauro", the tagline "Race to the centre. Don\'t meet the Minotaur.", the chips 2–7 heroes, 3D maze and Quiz powers, and two phones showing a science question and the stone maze in first person',
   icon: desvioFatalIcon,
   platform: 'Web',
-  links: [
-    { store: 'web', href: 'https://desviofatal.pedrovicente.pt/' },
-    { store: 'github', href: 'https://github.com/neteinstein/DesvioFatal' },
-  ],
+  links: [{ store: 'web', href: 'https://desviofatal.pedrovicente.pt/' }],
 };
 
 const halloweenMinderApp: AppListing = {
@@ -737,7 +731,7 @@ const donaApp: AppListing = {
   links: [{ store: 'web', href: 'https://dona.pedrovicente.pt' }],
 };
 
-/** /my-apps's tabs — phone and watch apps, web apps, Mac tools, browser extensions, then AI tools — each split into sections. */
+/** /my-apps's tabs — phone and watch apps, Mac tools, browser extensions, then AI tools — each split into sections. */
 export const appPlatforms: AppPlatform[] = [
   {
     id: 'mobile',
@@ -785,18 +779,6 @@ export const appPlatforms: AppPlatform[] = [
     ],
   },
   {
-    id: 'web',
-    title: 'My Web Apps',
-    groups: [
-      {
-        id: 'web-games',
-        title: 'Games',
-        category: 'GameApplication',
-        apps: [desvioFatalApp],
-      },
-    ],
-  },
-  {
     id: 'macos',
     title: 'My macOS Apps',
     groups: [
@@ -834,7 +816,11 @@ export const appPlatforms: AppPlatform[] = [
   },
 ];
 
-/** The sections of /my-games, which has no tabs: the all-in-one apps (GameBox featured, then Bachelor Party Box), educational, then festivity games. */
+/**
+ * The sections of /my-games, which has no tabs: the all-in-one apps (GameBox featured, then Bachelor
+ * Party Box), then the web games by the age they're for, youngest first and alphabetical within an
+ * age — the same sections as GameBox's digital games.
+ */
 export const gameGroups: AppGroup[] = [
   {
     id: 'all-in-one',
@@ -843,16 +829,34 @@ export const gameGroups: AppGroup[] = [
     apps: [gameboxApp, bachelorPartyBoxApp],
   },
   {
-    id: 'educational-games',
-    title: 'Educational Games',
+    id: 'age-3',
+    title: 'From age 3',
     category: 'GameApplication',
-    apps: [mathClashApp, memoryClashApp, pensatempoApp, abecedarioApp, desvioFatalApp],
+    apps: [memoryClashApp],
   },
   {
-    id: 'festivity-games',
-    title: 'Festivity Games',
+    id: 'age-4',
+    title: 'From age 4',
     category: 'GameApplication',
     apps: [halloweenMinderApp],
+  },
+  {
+    id: 'age-5',
+    title: 'From age 5',
+    category: 'GameApplication',
+    apps: [abecedarioApp, mathClashApp],
+  },
+  {
+    id: 'age-6',
+    title: 'From age 6',
+    category: 'GameApplication',
+    apps: [desvioFatalApp],
+  },
+  {
+    id: 'age-7',
+    title: 'From age 7',
+    category: 'GameApplication',
+    apps: [pensatempoApp],
   },
 ];
 

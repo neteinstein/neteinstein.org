@@ -87,8 +87,11 @@ export const apps: Catalog = {
     ', para dividir as contas. Em português e inglês.',
   'Bachelor Party Box banner: a beer mug app icon with an engagement ring in the foam, the title, the tagline "The send-off, sorted.", the chips In person and Digital, and two phones showing the start screen and the Ring Hunt game':
     'Banner do Bachelor Party Box: um ícone de caneca de cerveja com um anel de noivado na espuma, o título, o slogan "The send-off, sorted.", as etiquetas In person e Digital, e dois telemóveis a mostrar o ecrã inicial e o jogo Ring Hunt',
-  'Educational Games': 'Jogos educativos',
-  'Festivity Games': 'Jogos festivos',
+  'From age 3': 'A partir dos 3 anos',
+  'From age 4': 'A partir dos 4 anos',
+  'From age 5': 'A partir dos 5 anos',
+  'From age 6': 'A partir dos 6 anos',
+  'From age 7': 'A partir dos 7 anos',
   'A maths game for 2 to 4 players at the same time: answer the sums right and paint the board in your colour. Two on a phone, three (on a triangle board) or four on a tablet.':
     'Um jogo de matemática para 2 a 4 jogadores em simultâneo: acerta nas contas e pinta o tabuleiro com a tua cor. Dois num telemóvel, três (num tabuleiro em triângulo) ou quatro num tablet.',
   'A memory game for 2 to 4 players at the same time: repeat the sequences and conquer the board. Two on a phone, three (on a triangle board) or four on a tablet.':
@@ -125,7 +128,6 @@ export const apps: Catalog = {
   'Skills on Steroids': 'Skills com esteroides',
   'Link to this app': 'Ligação para esta app',
   'My Mobile Apps': 'As minhas apps móveis',
-  'My Web Apps': 'As minhas apps web',
   'My macOS Apps': 'As minhas apps para macOS',
   'Watch Faces': 'Mostradores de relógio',
   'Your day at a glance, on your wrist: a battery-friendly Wear OS watch face with battery, steps, stress and heart rate around the bezel, and the weather, your next meetings and your skin temperature in the middle. No internet access, no analytics.':
