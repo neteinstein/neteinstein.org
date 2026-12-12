@@ -826,7 +826,7 @@ export const gameGroups: AppGroup[] = [
     id: 'all-in-one',
     title: 'All-in-One',
     category: 'GameApplication',
-    apps: [gameboxApp, bachelorPartyBoxApp],
+    apps: [gameboxApp],
   },
   {
     id: 'age-3',
@@ -857,6 +857,12 @@ export const gameGroups: AppGroup[] = [
     title: 'From age 7',
     category: 'GameApplication',
     apps: [pensatempoApp],
+  },
+  {
+    id: 'age-18',
+    title: 'From age 18',
+    category: 'GameApplication',
+    apps: [bachelorPartyBoxApp],
   },
 ];
 
