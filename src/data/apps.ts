@@ -525,10 +525,7 @@ const abecedarioApp: AppListing = {
   imageAlt:
     'Abecedário banner: the app icon, three tiles with the letters A, B and C, the title, the tagline "Learn the alphabet, playing.", the chips Hear & tap and Say it aloud, and two phones showing the menu and a round with the F for Foca card',
   icon: abecedarioIcon,
-  links: [
-    { store: 'web', href: 'https://abecedario.pedrovicente.pt/' },
-    { store: 'github', href: 'https://github.com/neteinstein/Abecedario' },
-  ],
+  links: [{ store: 'web', href: 'https://abecedario.pedrovicente.pt/' }],
   // A launch video made with /brag (latent-spaces/brag) from real gameplay.
   videoFile: [{ src: abecedarioDemoMp4, type: 'video/mp4' }],
 };
@@ -544,10 +541,7 @@ const desvioFatalApp: AppListing = {
     'Desvio Fatal banner: a golden labyrinth app icon with the Minotaur\'s horns, the title, the subtitle "O Labirinto do Minotauro", the tagline "Race to the centre. Don\'t meet the Minotaur.", the chips 2–7 heroes, 3D maze and Quiz powers, and two phones showing a science question and the stone maze in first person',
   icon: desvioFatalIcon,
   platform: 'Web',
-  links: [
-    { store: 'web', href: 'https://desviofatal.pedrovicente.pt/' },
-    { store: 'github', href: 'https://github.com/neteinstein/DesvioFatal' },
-  ],
+  links: [{ store: 'web', href: 'https://desviofatal.pedrovicente.pt/' }],
 };
 
 const halloweenMinderApp: AppListing = {
