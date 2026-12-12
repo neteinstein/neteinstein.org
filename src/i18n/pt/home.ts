@@ -111,4 +111,6 @@ export const home: Catalog = {
     'Cursos práticos de IA pensados para a sua profissão, para professores, médicos e todos os outros: sem jargão, com exemplos do dia a dia.',
   'The AI Training home page: the headline "Artificial Intelligence at your service", a See the courses button and course chips for teachers, attorneys and generic AI around a blue sparkle':
     'A página inicial da Formação em IA: o título "Inteligência Artificial ao seu serviço", um botão Ver cursos e etiquetas de cursos para professores, advogados e IA generalista à volta de uma estrela azul',
+  'A 3D, first-person board game in the labyrinth of the Minotaur, for 2 to 7 heroes on one device, with school questions that buy the powers of the gods.':
+    'Um jogo de tabuleiro em 3D e na primeira pessoa no labirinto do Minotauro, para 2 a 7 heróis no mesmo dispositivo, com perguntas da escola que compram os poderes dos deuses.',
 };

@@ -125,7 +125,7 @@ export const apps: Catalog = {
   'Skills on Steroids': 'Skills com esteroides',
   'Link to this app': 'Ligação para esta app',
   'My Mobile Apps': 'As minhas apps móveis',
-  'My Watch Apps': 'As minhas apps para relógio',
+  'My Web Apps': 'As minhas apps web',
   'My macOS Apps': 'As minhas apps para macOS',
   'Watch Faces': 'Mostradores de relógio',
   'Your day at a glance, on your wrist: a battery-friendly Wear OS watch face with battery, steps, stress and heart rate around the bezel, and the weather, your next meetings and your skin temperature in the middle. No internet access, no analytics.':
@@ -176,4 +176,8 @@ export const apps: Catalog = {
     'Uma pequena app da barra de menus que prepara o teu Mac para a noite, no horário que escolheres: o som desliga-se, o ecrã escurece e fica mais quente, liga-se um Focus, fecham-se as apps que te mantêm acordado e um lembrete suave diz que está na hora. Tudo volta de manhã, com regras para os dias de semana, o fim de semana ou o que quiseres.',
   'Wind-down banner: the title "Your Mac, winding down with you." over a night sky, and the menu bar menu showing "Wind down, winding down until 7:00 AM" with the sound going down, the screen dimmed and warmer, Focus on and Slack and Mail quit until the morning':
     'Banner do Wind-down: o título "Your Mac, winding down with you." sobre um céu noturno, e o menu da barra de menus a mostrar "Wind down, winding down until 7:00 AM" com o som a baixar, o ecrã escurecido e mais quente, o Focus ligado e o Slack e o Mail fechados até de manhã',
+  'A virtual board game in 3D and first person, in the labyrinth of the Minotaur: 2 to 7 heroes roll the die and race to the centre on one device, while the Minotaur moves in the dark. Answer school questions on history, science and philosophy, from the 1st to the 12th grade, to earn the powers of the gods. In Portuguese.':
+    'Um jogo de tabuleiro virtual em 3D e na primeira pessoa, no labirinto do Minotauro: 2 a 7 heróis lançam o dado e correm até ao centro no mesmo dispositivo, enquanto o Minotauro se move às escuras. Responde a perguntas da escola de história, ciências e filosofia, do 1.º ao 12.º ano, para ganhar os poderes dos deuses. Em português.',
+  'Desvio Fatal banner: a golden labyrinth app icon with the Minotaur\'s horns, the title, the subtitle "O Labirinto do Minotauro", the tagline "Race to the centre. Don\'t meet the Minotaur.", the chips 2–7 heroes, 3D maze and Quiz powers, and two phones showing a science question and the stone maze in first person':
+    'Banner do Desvio Fatal: o ícone da app, um labirinto dourado com os cornos do Minotauro, o título, o subtítulo "O Labirinto do Minotauro", o slogan "Race to the centre. Don\'t meet the Minotaur.", as etiquetas 2–7 heroes, 3D maze e Quiz powers, e dois telemóveis a mostrar uma pergunta de ciências e o labirinto de pedra na primeira pessoa',
 };

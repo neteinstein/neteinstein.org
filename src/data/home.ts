@@ -14,6 +14,7 @@ import gamebox from '../assets/my-apps/gamebox-feature.webp';
 import bachelorPartyBox from '../assets/my-apps/bachelor-party-box-feature.webp';
 import pensatempo from '../assets/my-apps/pensatempo-feature.webp';
 import abecedario from '../assets/my-apps/abecedario-feature.webp';
+import desvioFatal from '../assets/my-apps/desvio-fatal-feature.webp';
 import privateDnsMacos from '../assets/my-apps/private-dns-macos-feature.webp';
 import perfsentient from '../assets/my-apps/perfsentient-feature.webp';
 import dona from '../assets/my-apps/dona-feature.webp';
@@ -142,6 +143,18 @@ export const glimpses: Glimpse[] = [
  * so adding one pushes the oldest off — delete it here when that happens.
  */
 export const recent: Recent[] = [
+  {
+    kind: 'New game',
+    date: '2026-12',
+    title: 'Desvio Fatal',
+    href: '/my-games#desvio-fatal',
+    description:
+      'A 3D, first-person board game in the labyrinth of the Minotaur, for 2 to 7 heroes on one device, with school questions that buy the powers of the gods.',
+    image: desvioFatal,
+    imageAlt:
+      'Desvio Fatal banner: a golden labyrinth app icon with the Minotaur\'s horns, the title, the subtitle "O Labirinto do Minotauro", the tagline "Race to the centre. Don\'t meet the Minotaur.", the chips 2–7 heroes, 3D maze and Quiz powers, and two phones showing a science question and the stone maze in first person',
+    links: [{ store: 'web', href: 'https://desviofatal.pedrovicente.pt/' }],
+  },
   {
     kind: 'New app',
     date: '2026-12',
