@@ -23,6 +23,7 @@ import achBrito from '../assets/wishlist/ach-brito-lavanda.webp';
 import brennenstuhl from '../assets/wishlist/brennenstuhl-premium-line.webp';
 import danishEndurance from '../assets/wishlist/danish-endurance-socks.webp';
 import diaryOfACeo from '../assets/wishlist/diary-of-a-ceo.webp';
+import jupitearth from '../assets/wishlist/jupitearth-bear-crayons.webp';
 import lexibook from '../assets/wishlist/lexibook-planetarium.webp';
 import monopoly from '../assets/wishlist/monopoly-cheaters.webp';
 import partyAndCo from '../assets/wishlist/party-co-family.webp';
@@ -442,6 +443,22 @@ export const people: WishlistPerson[] = [
             href: 'https://www.amazon.es/-/pt/dp/B0916G7GQ4/?coliid=I2V4Y7FYKZ2UAM&colid=2SKTEPTQZ5HU8&psc=1',
           },
           similarOnWorten('quadro de escrita lcd'),
+        ],
+      },
+      {
+        title: 'Twist-Up Bear Crayons (24)',
+        brand: 'JUPITEARTH',
+        description:
+          'Silky, washable twist-up crayons in a bear bucket, with stickers and a brush.',
+        price: 13,
+        image: jupitearth,
+        imageAlt:
+          'A white bucket of 24 twist-up crayons with a bear on the lid and a rainbow drawing',
+        links: [
+          {
+            label: 'Amazon',
+            href: 'https://www.amazon.es/-/pt/dp/B0CSK7M8H5/?psc=1&th=1',
+          },
         ],
       },
     ],

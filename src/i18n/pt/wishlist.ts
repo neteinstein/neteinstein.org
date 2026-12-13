@@ -121,6 +121,11 @@ export const wishlist: Catalog = {
   'UNO with double-sided cards: one flip and the whole game changes.':
     'UNO com cartas de dupla face: basta virar para o jogo mudar todo.',
   'The purple UNO Flip! card game box': 'A caixa roxa do jogo de cartas UNO Flip!',
+  'Twist-Up Bear Crayons (24)': 'Lápis de cera giratórios Urso (24)',
+  'Silky, washable twist-up crayons in a bear bucket, with stickers and a brush.':
+    'Lápis de cera giratórios, macios e laváveis, num balde de urso, com autocolantes e pincel.',
+  'A white bucket of 24 twist-up crayons with a bear on the lid and a rainbow drawing':
+    'Um balde branco com 24 lápis de cera giratórios, com um urso na tampa e um desenho de arco-íris',
   'LCD Writing Tablet (12")': 'Quadro de escrita LCD (12")',
   'A colourful doodle board that wipes clean at the press of a button.':
     'Um quadro colorido para rabiscar, que se apaga com um só botão.',
