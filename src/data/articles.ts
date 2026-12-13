@@ -51,6 +51,21 @@ export const highlights: ArticleHighlightGroup[] = [
     title: 'Tech highlights',
     years: [
       {
+        year: '2026',
+        articles: [
+          {
+            label: 'My AI Toolkit',
+            href: 'https://neteinstein.medium.com/my-ai-toolkit-096f057025c2',
+            date: '2026-10',
+          },
+          {
+            label: 'AI Insights: Approvals Still Pending – Learning From Our AI Mistakes',
+            href: 'https://mindera.com/blog/ai-insights:-approval-still-pending-learning-by-our-ai-mistakes',
+            date: '2026-10',
+          },
+        ],
+      },
+      {
         year: '2022',
         articles: [
           {
@@ -219,6 +234,11 @@ export const highlights: ArticleHighlightGroup[] = [
         year: '2026',
         articles: [
           {
+            label: 'How to delete a week of recurring Google Calendar events in one go',
+            href: 'https://medium.com/code-procedure-and-rants/how-to-delete-a-week-of-recurring-google-calendar-events-in-one-go-11f0248b3bba',
+            date: '2026-12',
+          },
+          {
             label: 'Game night? I have you covered!',
             href: 'https://neteinstein.medium.com/game-night-i-have-you-covered-4f018b1fd479',
             date: '2026-11',
@@ -227,11 +247,6 @@ export const highlights: ArticleHighlightGroup[] = [
             label: 'Apps I’ve written',
             href: 'https://neteinstein.medium.com/apps-ive-written-b98f74892347',
             date: '2026-11',
-          },
-          {
-            label: 'My AI Toolkit',
-            href: 'https://neteinstein.medium.com/my-ai-toolkit-096f057025c2',
-            date: '2026-10',
           },
           {
             label:

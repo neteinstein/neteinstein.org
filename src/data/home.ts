@@ -144,6 +144,17 @@ export const glimpses: Glimpse[] = [
  */
 export const recent: Recent[] = [
   {
+    kind: 'New article',
+    date: '2026-12',
+    title: 'How to delete a week of recurring Google Calendar events in one go',
+    href: 'https://medium.com/code-procedure-and-rants/how-to-delete-a-week-of-recurring-google-calendar-events-in-one-go-11f0248b3bba',
+    description:
+      'Holiday week, school closed, calendar still full: a small Google Apps Script that clears recurring events between two dates and leaves the series alone.',
+    image: mediumLogo,
+    imageAlt: 'Medium logo',
+    imageFit: 'contain',
+  },
+  {
     kind: 'New game',
     date: '2026-12',
     title: 'Desvio Fatal',
