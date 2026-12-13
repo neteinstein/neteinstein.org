@@ -30,7 +30,7 @@ import allowedNames from '../assets/my-apps/allowed-names-feature.webp';
 import allowedNamesIcon from '../assets/my-apps/allowed-names-icon.webp';
 import privateDns from '../assets/my-apps/private-dns-changer-feature.webp';
 import privateDnsIcon from '../assets/my-apps/private-dns-changer-icon.webp';
-import wifiDoctor from '../assets/my-apps/wifi-doctor-feature.webp';
+import wifiDoctor from '../assets/my-apps/signum-wifi-feature.webp';
 import wifiDoctorIcon from '../assets/my-apps/wifi-doctor-icon.webp';
 import instaMaps from '../assets/my-apps/instamaps-feature.webp';
 import instaMapsIcon from '../assets/my-apps/instamaps-icon.webp';
@@ -72,7 +72,7 @@ import receipt2sheetWebm from '../assets/my-apps/receipt2sheet-launch.webm?url';
 import receipt2sheetPtMp4 from '../assets/my-apps/receipt2sheet-launch-pt.mp4?url';
 import receipt2sheetPtWebm from '../assets/my-apps/receipt2sheet-launch-pt.webm?url';
 import privateDnsDemoMp4 from '../assets/my-apps/private-dns-changer-demo.mp4?url';
-import wifiDoctorDemoMp4 from '../assets/my-apps/wifi-doctor-demo.mp4?url';
+import signumWifiDemoMp4 from '../assets/my-apps/signum-wifi-demo.mp4?url';
 import mathClashDemoMp4 from '../assets/my-apps/math-clash-demo.mp4?url';
 import memoryClashDemoMp4 from '../assets/my-apps/memory-clash-demo.mp4?url';
 import pensatempoDemoMp4 from '../assets/my-apps/pensatempo-demo.mp4?url';
@@ -349,16 +349,16 @@ const privateDnsApp: AppListing = {
 };
 
 const wifiDoctorApp: AppListing = {
-  id: 'wifi-doctor',
+  id: 'signum-wifi',
   title: 'Signum Wi-Fi',
   description: [
     'See which channels every Wi-Fi network around you takes up on 2.4, 5 and 6 GHz, and what to change on your own router to make it faster. It also lists the devices on your network and helps you walk to an access point or a Bluetooth device by following its signal.',
   ],
   image: wifiDoctor,
   imageAlt:
-    'WiFi Doctor banner: the app icon, Wi-Fi arcs over a pulse line, the tagline "See every Wi-Fi channel, and what is on your network", chips for 2.4 · 5 · 6 GHz, Devices and Signal tracker, and a phone showing the dashboard with 13 networks nearby and a live ping',
+    'Signum Wi-Fi banner: the app icon, Wi-Fi arcs over a pulse line, the tagline "See every Wi-Fi channel, and what is on your network", chips for 2.4 · 5 · 6 GHz, Devices and Signal tracker, and a phone showing the dashboard with 13 networks nearby and a live ping',
   icon: wifiDoctorIcon,
-  privacy: '/privacy/wifi-doctor',
+  privacy: '/privacy/signum-wifi',
   platform: 'Android',
   links: [
     {
@@ -367,7 +367,7 @@ const wifiDoctorApp: AppListing = {
     },
   ],
   // The 21-second launch video from the repo's README, made with /brag (latent-spaces/brag) from the app's own screens.
-  videoFile: [{ src: wifiDoctorDemoMp4, type: 'video/mp4' }],
+  videoFile: [{ src: signumWifiDemoMp4, type: 'video/mp4' }],
 };
 
 const invoice2gdriveApp: AppListing = {

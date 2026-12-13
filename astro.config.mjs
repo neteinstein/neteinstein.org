@@ -93,6 +93,10 @@ export default defineConfig({
     // Service"; old store-listing mirrors (chrome-stats.com) still link it.
     '/apps/srs-privacy-policy': to('/privacy/sms-toolbox'),
     '/tools/loopgain': to('/my-apps#loopgain'),
+    // Signum Wi-Fi's privacy policy when the app was still "WiFi Doctor"; the Play
+    // Console and older store-listing copies link it.
+    '/privacy/wifi-doctor': to('/privacy/signum-wifi'),
+    '/pt/privacy/wifi-doctor': to('/pt/privacy/signum-wifi'),
     '/pt/tools/loopgain': to('/pt/my-apps#loopgain'),
   },
 

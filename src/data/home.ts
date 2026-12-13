@@ -40,7 +40,7 @@ import mathClashApp from '../assets/my-apps/math-clash-feature.webp';
 import memoryClash from '../assets/my-apps/memory-clash-feature.webp';
 import halloweenMinder from '../assets/my-apps/halloween-minder-feature.webp';
 import privateDns from '../assets/my-apps/private-dns-changer-feature.webp';
-import wifiDoctor from '../assets/my-apps/wifi-doctor-feature.webp';
+import wifiDoctor from '../assets/my-apps/signum-wifi-feature.webp';
 import gameNightArticle from '../assets/what-i-do/articles/game-night-medium.webp';
 import appsArticle from '../assets/what-i-do/articles/apps-ive-written-medium.webp';
 import mediumLogo from '../assets/what-i-do/articles/medium-logo.webp';
@@ -159,12 +159,12 @@ export const recent: Recent[] = [
     kind: 'New app',
     date: '2026-12',
     title: 'Signum Wi-Fi',
-    href: '/my-apps#wifi-doctor',
+    href: '/my-apps#signum-wifi',
     description:
       'See which channels every Wi-Fi network around you takes up, what is on your network, and walk to a router or a Bluetooth device by its signal.',
     image: wifiDoctor,
     imageAlt:
-      'WiFi Doctor banner: the app icon, Wi-Fi arcs over a pulse line, the tagline "See every Wi-Fi channel, and what is on your network", chips for 2.4 · 5 · 6 GHz, Devices and Signal tracker, and a phone showing the dashboard with 13 networks nearby and a live ping',
+      'Signum Wi-Fi banner: the app icon, Wi-Fi arcs over a pulse line, the tagline "See every Wi-Fi channel, and what is on your network", chips for 2.4 · 5 · 6 GHz, Devices and Signal tracker, and a phone showing the dashboard with 13 networks nearby and a live ping',
     links: [
       {
         store: 'google-play',
