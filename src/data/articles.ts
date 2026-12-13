@@ -51,6 +51,16 @@ export const highlights: ArticleHighlightGroup[] = [
     title: 'Tech highlights',
     years: [
       {
+        year: '2026',
+        articles: [
+          {
+            label: 'My AI Toolkit',
+            href: 'https://neteinstein.medium.com/my-ai-toolkit-096f057025c2',
+            date: '2026-10',
+          },
+        ],
+      },
+      {
         year: '2022',
         articles: [
           {
@@ -232,11 +242,6 @@ export const highlights: ArticleHighlightGroup[] = [
             label: 'Apps I’ve written',
             href: 'https://neteinstein.medium.com/apps-ive-written-b98f74892347',
             date: '2026-11',
-          },
-          {
-            label: 'My AI Toolkit',
-            href: 'https://neteinstein.medium.com/my-ai-toolkit-096f057025c2',
-            date: '2026-10',
           },
           {
             label:
