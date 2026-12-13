@@ -30,7 +30,7 @@ import allowedNames from '../assets/my-apps/allowed-names-feature.webp';
 import allowedNamesIcon from '../assets/my-apps/allowed-names-icon.webp';
 import privateDns from '../assets/my-apps/private-dns-changer-feature.webp';
 import privateDnsIcon from '../assets/my-apps/private-dns-changer-icon.webp';
-import wifiDoctor from '../assets/my-apps/wifi-doctor-feature.webp';
+import wifiDoctor from '../assets/my-apps/signum-wifi-feature.webp';
 import wifiDoctorIcon from '../assets/my-apps/wifi-doctor-icon.webp';
 import instaMaps from '../assets/my-apps/instamaps-feature.webp';
 import instaMapsIcon from '../assets/my-apps/instamaps-icon.webp';
@@ -356,7 +356,7 @@ const wifiDoctorApp: AppListing = {
   ],
   image: wifiDoctor,
   imageAlt:
-    'WiFi Doctor banner: the app icon, Wi-Fi arcs over a pulse line, the tagline "See every Wi-Fi channel, and what is on your network", chips for 2.4 · 5 · 6 GHz, Devices and Signal tracker, and a phone showing the dashboard with 13 networks nearby and a live ping',
+    'Signum Wi-Fi banner: the app icon, Wi-Fi arcs over a pulse line, the tagline "See every Wi-Fi channel, and what is on your network", chips for 2.4 · 5 · 6 GHz, Devices and Signal tracker, and a phone showing the dashboard with 13 networks nearby and a live ping',
   icon: wifiDoctorIcon,
   privacy: '/privacy/wifi-doctor',
   platform: 'Android',
