@@ -72,7 +72,7 @@ import receipt2sheetWebm from '../assets/my-apps/receipt2sheet-launch.webm?url';
 import receipt2sheetPtMp4 from '../assets/my-apps/receipt2sheet-launch-pt.mp4?url';
 import receipt2sheetPtWebm from '../assets/my-apps/receipt2sheet-launch-pt.webm?url';
 import privateDnsDemoMp4 from '../assets/my-apps/private-dns-changer-demo.mp4?url';
-import wifiDoctorDemoMp4 from '../assets/my-apps/wifi-doctor-demo.mp4?url';
+import signumWifiDemoMp4 from '../assets/my-apps/signum-wifi-demo.mp4?url';
 import mathClashDemoMp4 from '../assets/my-apps/math-clash-demo.mp4?url';
 import memoryClashDemoMp4 from '../assets/my-apps/memory-clash-demo.mp4?url';
 import pensatempoDemoMp4 from '../assets/my-apps/pensatempo-demo.mp4?url';
@@ -367,7 +367,7 @@ const wifiDoctorApp: AppListing = {
     },
   ],
   // The 21-second launch video from the repo's README, made with /brag (latent-spaces/brag) from the app's own screens.
-  videoFile: [{ src: wifiDoctorDemoMp4, type: 'video/mp4' }],
+  videoFile: [{ src: signumWifiDemoMp4, type: 'video/mp4' }],
 };
 
 const invoice2gdriveApp: AppListing = {
