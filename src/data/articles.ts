@@ -58,6 +58,11 @@ export const highlights: ArticleHighlightGroup[] = [
             href: 'https://neteinstein.medium.com/my-ai-toolkit-096f057025c2',
             date: '2026-10',
           },
+          {
+            label: 'AI Insights: Approvals Still Pending – Learning From Our AI Mistakes',
+            href: 'https://mindera.com/blog/ai-insights:-approval-still-pending-learning-by-our-ai-mistakes',
+            date: '2026-10',
+          },
         ],
       },
       {
