@@ -349,7 +349,7 @@ const privateDnsApp: AppListing = {
 };
 
 const wifiDoctorApp: AppListing = {
-  id: 'wifi-doctor',
+  id: 'signum-wifi',
   title: 'Signum Wi-Fi',
   description: [
     'See which channels every Wi-Fi network around you takes up on 2.4, 5 and 6 GHz, and what to change on your own router to make it faster. It also lists the devices on your network and helps you walk to an access point or a Bluetooth device by following its signal.',
@@ -358,7 +358,7 @@ const wifiDoctorApp: AppListing = {
   imageAlt:
     'Signum Wi-Fi banner: the app icon, Wi-Fi arcs over a pulse line, the tagline "See every Wi-Fi channel, and what is on your network", chips for 2.4 · 5 · 6 GHz, Devices and Signal tracker, and a phone showing the dashboard with 13 networks nearby and a live ping',
   icon: wifiDoctorIcon,
-  privacy: '/privacy/wifi-doctor',
+  privacy: '/privacy/signum-wifi',
   platform: 'Android',
   links: [
     {

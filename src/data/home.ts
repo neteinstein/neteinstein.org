@@ -159,7 +159,7 @@ export const recent: Recent[] = [
     kind: 'New app',
     date: '2026-12',
     title: 'Signum Wi-Fi',
-    href: '/my-apps#wifi-doctor',
+    href: '/my-apps#signum-wifi',
     description:
       'See which channels every Wi-Fi network around you takes up, what is on your network, and walk to a router or a Bluetooth device by its signal.',
     image: wifiDoctor,
