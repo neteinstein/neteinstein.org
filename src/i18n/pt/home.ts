@@ -100,6 +100,8 @@ export const home: Catalog = {
   'Share a Reel or TikTok, get the product link: it spots what is featured and opens it on the Retailer that sells it.':
     'Partilha um Reel ou TikTok e recebe o link do produto: percebe o que aparece e abre-o no Retalhista que o vende.',
   Talk: 'Palestra',
+  'Holiday week, school closed, calendar still full: a small Google Apps Script that clears recurring events between two dates and leaves the series alone.':
+    'Semana de férias, escola fechada, calendário ainda cheio: um pequeno Google Apps Script que apaga os eventos recorrentes entre duas datas e deixa a série intacta.',
   'Game night, sorted: 365 party games for the room and web games to play together on one screen, in one app.':
     'A noite de jogos resolvida: 365 jogos de grupo para a sala e jogos web para jogarem juntos num só ecrã, numa só app.',
   'Scan a Portuguese invoice: it becomes a row in your Google Sheet and its photo lands in your Drive. Now on Google Play.':

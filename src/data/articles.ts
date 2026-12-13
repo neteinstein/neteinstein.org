@@ -219,6 +219,11 @@ export const highlights: ArticleHighlightGroup[] = [
         year: '2026',
         articles: [
           {
+            label: 'How to delete a week of recurring Google Calendar events in one go',
+            href: 'https://medium.com/code-procedure-and-rants/how-to-delete-a-week-of-recurring-google-calendar-events-in-one-go-11f0248b3bba',
+            date: '2026-12',
+          },
+          {
             label: 'Game night? I have you covered!',
             href: 'https://neteinstein.medium.com/game-night-i-have-you-covered-4f018b1fd479',
             date: '2026-11',
