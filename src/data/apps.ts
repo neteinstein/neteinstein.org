@@ -350,7 +350,7 @@ const privateDnsApp: AppListing = {
 
 const wifiDoctorApp: AppListing = {
   id: 'wifi-doctor',
-  title: 'WiFi Doctor',
+  title: 'Signum Wi-Fi',
   description: [
     'See which channels every Wi-Fi network around you takes up on 2.4, 5 and 6 GHz, and what to change on your own router to make it faster. It also lists the devices on your network and helps you walk to an access point or a Bluetooth device by following its signal.',
   ],
