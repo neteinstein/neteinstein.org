@@ -6,6 +6,10 @@ import type { Locale } from '../../i18n/config';
 /** Where an app can be installed or opened — one store badge each on the original, plus a sideloadable APK for Android apps, GitHub for apps shipped as source, the Chrome Web Store and Firefox Add-ons for extensions and an install guide for macOS apps. */
 export type AppStore = 'google-play' | 'apk' | 'web' | 'github' | 'chrome' | 'firefox' | 'macos';
 
+/** The apps of mine that list games from this site, each fed by a JSON file it fetches (`/<app>/digital-games.json`). */
+export const GAME_SHOWCASES = ['gamebox', 'bachelor-party-box'] as const;
+export type GameShowcase = (typeof GAME_SHOWCASES)[number];
+
 export interface AppStoreLink {
   store: AppStore;
   href: string;
@@ -41,6 +45,15 @@ export interface AppListing {
   links: AppStoreLink[];
   /** Where it runs, for search engines, when the links don't say (a GitHub link could be anything). */
   platform?: string;
+  /**
+   * The apps that list this game in their Digital tab, each with the app's own section to put it in
+   * (`{ gamebox: 'education' }`). Opt-in: a game is in an app's feed (`/<app>/digital-games.json`)
+   * only when this names that app, and it needs a `web` link to be played there. Sections are the
+   * app's, not this page's: GameBox knows `education` and `festive`; an unknown one is ignored.
+   */
+  showIn?: Partial<Record<GameShowcase, string>>;
+  /** How many can play, for the apps that list it ("2–4 players"). Leave `max` out for no upper limit. */
+  players?: { min: number; max?: number };
   /** Release stage shown as a pill over the banner ("Alpha Testing"); omit once it is public. */
   status?: string;
   /** YouTube video id. When set, clicking the banner plays the video in its place. */

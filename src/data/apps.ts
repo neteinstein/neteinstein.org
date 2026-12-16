@@ -480,6 +480,8 @@ const mathClashApp: AppListing = {
   imageAlt:
     'MathClash banner: the app icon, a blue and red square split by a diagonal with a plus and a times sign, next to the title and the tagline "Two players, one screen"',
   icon: mathClashIcon,
+  showIn: { gamebox: 'education' },
+  players: { min: 2, max: 4 },
   links: [{ store: 'web', href: 'https://mathclash.pedrovicente.pt/' }],
   // A launch video made with /brag (latent-spaces/brag) from real gameplay.
   videoFile: [{ src: mathClashDemoMp4, type: 'video/mp4' }],
@@ -495,6 +497,8 @@ const memoryClashApp: AppListing = {
   imageAlt:
     'Memory Clash banner: the app icon next to the title and the tagline "Two players, one board"',
   icon: memoryClashIcon,
+  showIn: { gamebox: 'education' },
+  players: { min: 2, max: 4 },
   links: [{ store: 'web', href: 'https://memoryclash.pedrovicente.pt/' }],
   // A launch video made with /brag (latent-spaces/brag) from real gameplay.
   videoFile: [{ src: memoryClashDemoMp4, type: 'video/mp4' }],
@@ -510,6 +514,8 @@ const pensatempoApp: AppListing = {
   imageAlt:
     'Pensatempo banner: the app icon, a white die with coloured dots, next to the title and the tagline "Quiz board game, 2–10 players"',
   icon: pensatempoIcon,
+  showIn: { gamebox: 'education' },
+  players: { min: 2, max: 10 },
   links: [{ store: 'web', href: 'https://pensatempo.pedrovicente.pt/' }],
   // A launch video made with /brag (latent-spaces/brag) from real gameplay.
   videoFile: [{ src: pensatempoDemoMp4, type: 'video/mp4' }],
@@ -525,6 +531,8 @@ const abecedarioApp: AppListing = {
   imageAlt:
     'Abecedário banner: the app icon, three tiles with the letters A, B and C, the title, the tagline "Learn the alphabet, playing.", the chips Hear & tap and Say it aloud, and two phones showing the menu and a round with the F for Foca card',
   icon: abecedarioIcon,
+  showIn: { gamebox: 'education' },
+  players: { min: 1, max: 2 },
   links: [{ store: 'web', href: 'https://abecedario.pedrovicente.pt/' }],
   // A launch video made with /brag (latent-spaces/brag) from real gameplay.
   videoFile: [{ src: abecedarioDemoMp4, type: 'video/mp4' }],
@@ -541,6 +549,8 @@ const desvioFatalApp: AppListing = {
     'Desvio Fatal banner: a golden labyrinth app icon with the Minotaur\'s horns, the title, the subtitle "O Labirinto do Minotauro", the tagline "Race to the centre. Don\'t meet the Minotaur.", the chips 2–7 heroes, 3D maze and Quiz powers, and two phones showing a science question and the stone maze in first person',
   icon: desvioFatalIcon,
   platform: 'Web',
+  showIn: { gamebox: 'education' },
+  players: { min: 2, max: 7 },
   links: [{ store: 'web', href: 'https://desviofatal.pedrovicente.pt/' }],
 };
 
@@ -555,6 +565,7 @@ const halloweenMinderApp: AppListing = {
   image: halloweenMinder,
   imageAlt: 'Halloween Minder banner: a spooky maze with monsters and the title "Halloween Minder"',
   icon: halloweenMinderIcon,
+  showIn: { gamebox: 'festive' },
   links: [{ store: 'web', href: 'https://mindera.github.io/Halloween-Minder/' }],
   // A launch video made with /brag (latent-spaces/brag) from real gameplay.
   videoFile: [{ src: halloweenMinderDemoMp4, type: 'video/mp4' }],

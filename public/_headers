@@ -8,6 +8,20 @@
 /rss.xml
   X-Robots-Tag: noindex
 
+# The web games GameBox and Bachelor Party Box list. Their web builds (gamebox. and
+# bachelorpartybox.pedrovicente.pt) fetch it from another origin, hence CORS. A short cache, so a
+# new game reaches the apps within minutes. The icons it names are under /_astro/, which the
+# pedrovicente.pt zone already serves with CORS.
+/gamebox/digital-games.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
+  X-Robots-Tag: noindex
+
+/bachelor-party-box/digital-games.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
+  X-Robots-Tag: noindex
+
 # Keep pedrovicente.<account>.workers.dev and the <preview>-pedrovicente
 # preview hostnames out of search results; only www.pedrovicente.pt is
 # canonical.
