@@ -25,3 +25,4 @@ export * from './kids';
 export * from './tesla';
 export * from './donate';
 export * from './wishlist';
+export * from './ai';

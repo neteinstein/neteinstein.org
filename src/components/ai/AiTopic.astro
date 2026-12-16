@@ -1,0 +1,122 @@
+---
+import { Image } from 'astro:assets';
+import ButtonLink from '../ButtonLink.astro';
+import Icon from '../Icon.astro';
+import type { AiTopic } from '../../data/types';
+import { useI18n } from '../../i18n';
+
+/**
+ * One AI topic on /ai: its banner beside what it is and a button to its site.
+ * Alternate topics flip sides on wide screens (`flip`). With a `videoFile` the
+ * banner is a play button that swaps in the `<video>` from its `<template>`
+ * (`src/scripts/video-embed.ts`), muted like the app banners; with JS off it
+ * links to the file.
+ */
+interface Props {
+  topic: AiTopic;
+  flip?: boolean;
+}
+
+const { topic, flip = false } = Astro.props;
+const { t } = useI18n(Astro);
+const sizes = '(min-width: 1024px) 36rem, 100vw';
+const watchUrl = topic.videoFile?.[0]?.src;
+---
+
+<article
+  id={topic.id}
+  class="grid scroll-mt-28 items-center gap-8 lg:grid-cols-2 lg:gap-14"
+  aria-labelledby={`${topic.id}-title`}
+>
+  <div
+    class:list={[
+      'group glow-ring border-line bg-surface-sunken relative overflow-hidden rounded-3xl border shadow-[var(--shadow-md)]',
+      flip && 'lg:order-2',
+    ]}
+    data-reveal
+  >
+    {watchUrl ? (
+      <div class="video-embed relative aspect-video" data-embed-title={topic.title}>
+        <template>
+          <video
+            controls
+            autoplay
+            muted
+            playsinline
+            aria-label={topic.title}
+            class="absolute inset-0 size-full bg-black object-contain"
+          >
+            {topic.videoFile?.map((source) => (
+              <source src={source.src} type={source.type} />
+            ))}
+          </video>
+        </template>
+        <a
+          href={watchUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="video-embed-trigger absolute inset-0 block"
+        >
+          <Image
+            src={topic.image}
+            alt={topic.imageAlt}
+            widths={[480, 720, 960]}
+            sizes={sizes}
+            class="size-full object-cover transition-transform duration-700 ease-[var(--ease-out-expo)] group-hover:scale-[1.04]"
+          />
+          <span
+            class="absolute inset-0 grid place-items-center bg-black/10 transition-colors duration-500 group-hover:bg-black/25"
+            aria-hidden="true"
+          >
+            <span class="grid size-16 place-items-center rounded-full bg-white/95 text-black shadow-2xl transition-transform duration-500 ease-[var(--ease-spring)] group-hover:scale-110">
+              <Icon name="play" class="ml-1 size-7" fill />
+            </span>
+          </span>
+          <span class="sr-only">
+            {t('Play video:')} {topic.title}
+          </span>
+        </a>
+      </div>
+    ) : (
+      <a
+        href={topic.href}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="block aspect-video"
+        tabindex="-1"
+      >
+        <Image
+          src={topic.image}
+          alt={topic.imageAlt}
+          widths={[480, 720, 960]}
+          sizes={sizes}
+          class="size-full object-cover transition-transform duration-700 ease-[var(--ease-out-expo)] group-hover:scale-[1.04]"
+        />
+      </a>
+    )}
+  </div>
+
+  <div data-reveal>
+    <p class="eyebrow">{topic.eyebrow}</p>
+    <h2
+      id={`${topic.id}-title`}
+      class="font-display mt-2 text-3xl font-bold tracking-tight text-balance sm:text-4xl"
+    >
+      {topic.title}
+    </h2>
+    <div class="text-muted mt-5 space-y-4 text-lg leading-relaxed text-pretty">
+      {topic.description.map((paragraph) => (
+        <p>{paragraph}</p>
+      ))}
+    </div>
+    <div class="mt-7">
+      <ButtonLink href={topic.href} trailing="arrow-up-right">
+        {topic.cta}
+      </ButtonLink>
+    </div>
+  </div>
+</article>
+
+<script>
+  import '../../scripts/video-embed';
+</script>

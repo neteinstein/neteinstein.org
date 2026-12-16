@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import ButtonLink from '../components/ButtonLink.astro';
+import AiTopic from '../components/ai/AiTopic.astro';
+import * as ai from '../data/ai';
+import { useI18n } from '../i18n';
+import { getPage } from '../i18n/content';
+
+/**
+ * /ai — every AI topic I'm working on (new, no Google Sites original): the AI
+ * Training courses and the Skills Market, each with a link to its own site.
+ */
+const { locale, localize } = useI18n(Astro);
+const { topics } = localize(ai);
+const page = (await getPage('ai', locale)).data;
+---
+
+<BaseLayout title={page.metaTitle ?? page.title} description={page.description}>
+  <PageHero title={page.title} eyebrow={page.eyebrow} highlight={page.highlight} lead={page.lead}>
+    <Fragment slot="actions">
+      {topics.map((topic, index) => (
+        <ButtonLink
+          href={`#${topic.id}`}
+          variant={index === 0 ? undefined : 'secondary'}
+          trailing="arrow-down"
+        >
+          {topic.title}
+        </ButtonLink>
+      ))}
+    </Fragment>
+  </PageHero>
+
+  <div class="container-page space-y-20 py-10 sm:space-y-28 sm:py-16">
+    {topics.map((topic, index) => (
+      <AiTopic topic={topic} flip={index % 2 === 1} />
+    ))}
+  </div>
+</BaseLayout>

@@ -109,6 +109,8 @@ export const home: Catalog = {
   'Your Mac, winding down with you: sound off, screen dimmed and warm at night, all back in the morning.':
     'O teu Mac a abrandar contigo: som desligado, ecrã escurecido e mais quente à noite, e tudo de volta de manhã.',
   'New site': 'Novo site',
+  'Every open-source AI agent skill in one place, ranked by how often agents actually use them, plus Skill Scout to pick one for you.':
+    'Todas as skills open source de agentes de IA num só sítio, ordenadas pela frequência com que os agentes as usam, e o Skill Scout para escolher uma por ti.',
   'Practical AI courses designed for your profession, for teachers, doctors and everyone else: no jargon, examples from your daily work.':
     'Cursos práticos de IA pensados para a sua profissão, para professores, médicos e todos os outros: sem jargão, com exemplos do dia a dia.',
   'The AI Training home page: the headline "Artificial Intelligence at your service", a See the courses button and course chips for teachers, attorneys and generic AI around a blue sparkle':

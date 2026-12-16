@@ -16,6 +16,7 @@ export const ui: Catalog = {
   Podcasts: 'Podcasts',
   Articles: 'Artigos',
   'Why?': 'Porquê?',
+  AI: 'IA',
   Training: 'Formação',
   'AI Training': 'Formação em IA',
   'Leadership & Teams': 'Liderança & Equipas',

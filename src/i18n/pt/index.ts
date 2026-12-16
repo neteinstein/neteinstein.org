@@ -4,6 +4,7 @@
  * lives in `src/content/pages/pt/*.mdx` instead.
  */
 import type { Catalog } from '..';
+import { ai } from './ai';
 import { apps } from './apps';
 import { articles } from './articles';
 import { donate } from './donate';
@@ -48,4 +49,5 @@ export const pt: Catalog = {
   ...tesla,
   ...donate,
   ...wishlist,
+  ...ai,
 };

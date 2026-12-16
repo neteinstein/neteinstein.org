@@ -70,6 +70,8 @@ export const NAV: NavItem[] = [
       { label: 'Why?', href: '/what-i-do/why' },
     ],
   },
+  // Everything AI I work on: training courses and the Skills Market, on one page.
+  { label: 'AI', href: '/ai' },
   {
     label: 'Training',
     children: [
