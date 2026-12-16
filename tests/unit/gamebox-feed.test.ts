@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type { ImageMetadata } from 'astro';
 import type { AppGroup, AppListing, GameShowcase } from '../../src/data/types';
 import { gameGroups } from '../../src/data/apps';
-import { buildFeed, plainDescription, sectionIn } from '../../src/lib/gamebox-feed';
+import { buildFeed, groupMinAge, plainDescription, sectionIn } from '../../src/lib/gamebox-feed';
 
 const icon = { src: '/icon.webp', width: 512, height: 512, format: 'webp' } as ImageMetadata;
 
@@ -47,6 +47,14 @@ describe('sectionIn', () => {
   });
 });
 
+describe('groupMinAge', () => {
+  it('reads the age sections and gives 0 to the others', () => {
+    expect(groupMinAge('age-3')).toBe(3);
+    expect(groupMinAge('age-18')).toBe(18);
+    expect(groupMinAge('all-in-one')).toBe(0);
+  });
+});
+
 describe('plainDescription', () => {
   it('reduces links to their labels and trims', () => {
     expect(plainDescription(['Made at ', { label: 'Mindera', href: 'https://x' }, '. '])).toBe(
@@ -57,10 +65,15 @@ describe('plainDescription', () => {
 
 describe('buildFeed', () => {
   it('writes every language, the play link, the icon and the player counts', async () => {
-    const en = [group('age-5', [game('alpha', { players: { min: 2, max: 4 } })])];
+    const en = [group('age-5', [game('alpha', { players: { min: 2, max: 4 }, maxAge: 6 })])];
     const pt = [
       group('age-5', [
-        game('alpha', { title: 'Alfa', description: ['Sobre alfa'], players: { min: 2, max: 4 } }),
+        game('alpha', {
+          title: 'Alfa',
+          description: ['Sobre alfa'],
+          players: { min: 2, max: 4 },
+          maxAge: 6,
+        }),
       ]),
     ];
     expect(await buildFeed({ en, pt }, 'en', iconUrl, 'gamebox')).toEqual({
@@ -77,6 +90,8 @@ describe('buildFeed', () => {
               iconUrl: 'https://www.example.com/_astro/alpha.webp',
               minPlayers: 2,
               maxPlayers: 4,
+              minAge: 5,
+              maxAge: 6,
             },
           ],
         },
@@ -93,14 +108,19 @@ describe('buildFeed', () => {
     expect(await ids(groups, 'gamebox')).toEqual(['education: memory, maths', 'festive: spooky']);
   });
 
-  it('writes null for unknown player counts', async () => {
+  it('writes null for unknown player counts and no upper age', async () => {
     const feed = await buildFeed(
       { en: [group('g', [game('free')])], pt: [group('g', [game('free')])] },
       'en',
       iconUrl,
       'gamebox',
     );
-    expect(feed.sections[0]!.games[0]).toMatchObject({ minPlayers: null, maxPlayers: null });
+    expect(feed.sections[0]!.games[0]).toMatchObject({
+      minPlayers: null,
+      maxPlayers: null,
+      minAge: 0,
+      maxAge: null,
+    });
   });
 
   it('keeps each app to its own opted-in games', async () => {
@@ -122,6 +142,17 @@ describe('the real /my-games data', () => {
       'education: memory-clash, abecedario, math-clash, desvio-fatal, pensatempo',
       'festive: halloween-minder',
     ]);
+  });
+
+  it('gives GameBox only sections it knows, and every game an age section', () => {
+    for (const group of gameGroups) {
+      for (const app of group.apps) {
+        const section = sectionIn(app, 'gamebox');
+        if (!section) continue;
+        expect(['education', 'festive']).toContain(section);
+        expect(groupMinAge(group.id), app.id).toBeGreaterThan(0);
+      }
+    }
   });
 
   it('lists only https games', () => {

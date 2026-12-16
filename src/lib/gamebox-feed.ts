@@ -24,6 +24,10 @@ export interface FeedGame {
   iconUrl: string;
   minPlayers: number | null;
   maxPlayers: number | null;
+  /** From the /my-games section it's in (`age-5` → 5); 0 outside the age sections. */
+  minAge: number;
+  /** The listing's `maxAge`; null when it's for every age from `minAge` up. */
+  maxAge: number | null;
 }
 
 export interface FeedSection {
@@ -43,6 +47,12 @@ export function plainDescription(text: RichText): string {
     .map((part) => (typeof part === 'string' ? part : part.label))
     .join('')
     .trim();
+}
+
+/** The youngest age of a /my-games section (`age-5` → 5), or 0 for one that isn't by age. */
+export function groupMinAge(groupId: string): number {
+  const match = /^age-(\d+)$/.exec(groupId);
+  return match ? Number(match[1]) : 0;
 }
 
 /** The section `app` goes in, in `showcase`'s feed; undefined if it isn't listed there. */
@@ -72,12 +82,12 @@ export async function buildFeed(
       const section = sectionIn(app, showcase);
       if (!section) return [];
       const inLocale = (locale: Locale) => groupsByLocale[locale][groupIndex]!.apps[appIndex]!;
-      return [{ app, section, inLocale }];
+      return [{ app, section, inLocale, minAge: groupMinAge(group.id) }];
     }),
   );
 
   const sections = new Map<string, FeedGame[]>();
-  for (const { app, section, inLocale } of listed) {
+  for (const { app, section, inLocale, minAge } of listed) {
     const game: FeedGame = {
       id: app.id,
       title: localized((locale) => inLocale(locale).title),
@@ -86,6 +96,8 @@ export async function buildFeed(
       iconUrl: await iconUrl(app),
       minPlayers: app.players?.min ?? null,
       maxPlayers: app.players?.max ?? null,
+      minAge,
+      maxAge: app.maxAge ?? null,
     };
     sections.set(section, [...(sections.get(section) ?? []), game]);
   }

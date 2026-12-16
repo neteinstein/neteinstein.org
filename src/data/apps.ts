@@ -533,6 +533,7 @@ const abecedarioApp: AppListing = {
   icon: abecedarioIcon,
   showIn: { gamebox: 'education' },
   players: { min: 1, max: 2 },
+  maxAge: 6,
   links: [{ store: 'web', href: 'https://abecedario.pedrovicente.pt/' }],
   // A launch video made with /brag (latent-spaces/brag) from real gameplay.
   videoFile: [{ src: abecedarioDemoMp4, type: 'video/mp4' }],

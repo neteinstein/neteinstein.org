@@ -54,6 +54,11 @@ export interface AppListing {
   showIn?: Partial<Record<GameShowcase, string>>;
   /** How many can play, for the apps that list it ("2–4 players"). Leave `max` out for no upper limit. */
   players?: { min: number; max?: number };
+  /**
+   * The oldest age it's for, for the apps that list it ("5–6 years"), when it isn't for every age from
+   * its /my-games section's (`age-5`) up.
+   */
+  maxAge?: number;
   /** Release stage shown as a pill over the banner ("Alpha Testing"); omit once it is public. */
   status?: string;
   /** YouTube video id. When set, clicking the banner plays the video in its place. */
