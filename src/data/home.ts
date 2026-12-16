@@ -19,6 +19,7 @@ import privateDnsMacos from '../assets/my-apps/private-dns-macos-feature.webp';
 import perfsentient from '../assets/my-apps/perfsentient-feature.webp';
 import dona from '../assets/my-apps/dona-feature.webp';
 import aiTraining from '../assets/home/ai-training.webp';
+import skillsMarket from '../assets/ai/skills-market.webp';
 import dashface from '../assets/my-apps/dashface-feature.webp';
 import goodCompany from '../assets/my-apps/good-company-feature.webp';
 import scamDetector from '../assets/my-apps/scam-detector-feature.webp';
@@ -143,6 +144,17 @@ export const glimpses: Glimpse[] = [
  * so adding one pushes the oldest off — delete it here when that happens.
  */
 export const recent: Recent[] = [
+  {
+    kind: 'New site',
+    date: '2026-12',
+    title: 'Skills Market',
+    href: 'https://skills.pedrovicente.pt',
+    description:
+      'Every open-source AI agent skill in one place, ranked by how often agents actually use them, plus Skill Scout to pick one for you.',
+    image: skillsMarket,
+    imageAlt:
+      'The Skills Market home page: the headline "The AI skills your agent would vote for", the line "Humans browse. Agents vote by using." and a smiling purple robot holding a ballot box',
+  },
   {
     kind: 'New article',
     date: '2026-12',
