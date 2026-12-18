@@ -13,4 +13,6 @@ export const mediaKit: Catalog = {
   Title: 'Cargo',
   Intro: 'Apresentação',
   Contacts: 'Contactos',
+  'If you want to know what he has been doing lately that is public, check':
+    'Se quiseres saber o que ele tem feito ultimamente e é público, vê',
 };

@@ -6,11 +6,12 @@ import Section from '../components/Section.astro';
 import Prose from '../components/Prose.astro';
 import ButtonLink from '../components/ButtonLink.astro';
 import SocialIcon from '../components/SocialIcon.astro';
+import { WHATS_NEW } from '../config/site';
 import * as mediaKit from '../data/media-kit';
 import { useI18n } from '../i18n';
 import { getPage } from '../i18n/content';
 
-const { t, locale, localize } = useI18n(Astro);
+const { t, locale, localize, localHref } = useI18n(Astro);
 const { name, title: jobTitle, photo, contacts } = localize(mediaKit);
 const entry = await getPage('media-kit', locale);
 const { Content } = await render(entry);
@@ -53,6 +54,10 @@ const email = contacts.find((contact) => contact.icon === 'mail')!;
       <p class="eyebrow mt-8">{t('Intro')}</p>
       <Prose class="mt-2">
         <Content />
+        <p>
+          {t('If you want to know what he has been doing lately that is public, check')}{' '}
+          <a href={localHref(WHATS_NEW.href)}>{t('Recently')}</a>.
+        </p>
       </Prose>
     </div>
   </Section>
