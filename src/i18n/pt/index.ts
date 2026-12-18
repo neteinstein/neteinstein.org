@@ -15,6 +15,7 @@ import { hobbies } from './hobbies';
 import { home } from './home';
 import { icebreakers } from './icebreakers';
 import { improver } from './improver';
+import { mediaKit } from './media-kit';
 import { podcasts } from './podcasts';
 import { porto } from './porto';
 import { privacy } from './privacy';
@@ -50,4 +51,5 @@ export const pt: Catalog = {
   ...donate,
   ...wishlist,
   ...ai,
+  ...mediaKit,
 };
