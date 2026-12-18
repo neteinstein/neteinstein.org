@@ -5,6 +5,7 @@ import type { AiTopic } from './types';
 
 import aiTraining from '../assets/home/ai-training.webp';
 import skillsMarket from '../assets/ai/skills-market.webp';
+import espec from '../assets/my-apps/espec-feature.webp';
 // The 30-second tour from the Skills Market home page, made with /brag (latent-spaces/brag).
 import skillsMarketTourMp4 from '../assets/ai/skills-market-tour.mp4?url';
 
@@ -37,5 +38,19 @@ export const topics: AiTopic[] = [
     imageAlt:
       'The Skills Market home page: the headline "The AI skills your agent would vote for", the line "Humans browse. Agents vote by using." and a smiling purple robot holding a ballot box',
     videoFile: [{ src: skillsMarketTourMp4, type: 'video/mp4' }],
+  },
+  {
+    // The "My AI Apps" tab of /my-apps, which opens from its hash.
+    id: 'apps',
+    eyebrow: 'Apps',
+    title: 'AI Apps',
+    description: [
+      'Apps and skills I built for working with AI: Enterprise Spec Driven Development, for teams where each function has a different AI, the AI Podcast Short Editor, which turns an episode into vertical shorts, and the Prompts Collection, routines that automate everyday life.',
+    ],
+    href: '/my-apps#ai',
+    cta: 'See the AI apps',
+    image: espec,
+    imageAlt:
+      'Enterprise Spec Driven Development banner: a four-tile app icon, the name "espec", the tagline "Spec-driven development for teams where each function has a different AI." and cards for Product, The ticket and Engineering',
   },
 ];

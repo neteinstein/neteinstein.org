@@ -15,4 +15,8 @@ export const ai: Catalog = {
   'Browse the skills': 'Ver as skills',
   'The Skills Market home page: the headline "The AI skills your agent would vote for", the line "Humans browse. Agents vote by using." and a smiling purple robot holding a ballot box':
     'A página inicial do Skills Market: o título "The AI skills your agent would vote for", a frase "Humans browse. Agents vote by using." e um robô roxo sorridente com uma urna de voto',
+  'AI Apps': 'Apps de IA',
+  'Apps and skills I built for working with AI: Enterprise Spec Driven Development, for teams where each function has a different AI, the AI Podcast Short Editor, which turns an episode into vertical shorts, and the Prompts Collection, routines that automate everyday life.':
+    'Apps e skills que criei para trabalhar com IA: o Enterprise Spec Driven Development, para equipas em que cada função usa uma IA diferente, o AI Podcast Short Editor, que transforma um episódio em shorts verticais, e a Prompts Collection, rotinas que automatizam o dia a dia.',
+  'See the AI apps': 'Ver as apps de IA',
 };

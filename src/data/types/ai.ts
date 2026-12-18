@@ -11,7 +11,7 @@ export interface AiTopic {
   title: string;
   /** Paragraphs. */
   description: string[];
-  /** Where it lives — usually its own site. */
+  /** Where it lives — usually its own site, or a page here (base-free, like `/my-apps#ai`). */
   href: string;
   /** The button's label. */
   cta: string;
