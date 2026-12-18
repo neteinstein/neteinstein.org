@@ -1,0 +1,82 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import Section from '../components/Section.astro';
+import Prose from '../components/Prose.astro';
+import ButtonLink from '../components/ButtonLink.astro';
+import SocialIcon from '../components/SocialIcon.astro';
+import * as mediaKit from '../data/media-kit';
+import { useI18n } from '../i18n';
+import { getPage } from '../i18n/content';
+
+const { t, locale, localize } = useI18n(Astro);
+const { name, title: jobTitle, photo, contacts } = localize(mediaKit);
+const entry = await getPage('media-kit', locale);
+const { Content } = await render(entry);
+const page = entry.data;
+const email = contacts.find((contact) => contact.icon === 'mail')!;
+---
+
+<BaseLayout title={page.title} description={page.description}>
+  <PageHero
+    title={page.title}
+    eyebrow={page.eyebrow}
+    highlight={page.highlight}
+    lead={page.lead}
+    image={photo.image}
+    imageAlt={photo.alt}
+    imageFit="contain"
+  >
+    <Fragment slot="actions">
+      {/* The original file, uncropped, for event pages and print. */}
+      <a
+        href={photo.image.src}
+        download="pedro-vicente.webp"
+        class="text-on-accent inline-flex items-center justify-center gap-2 rounded-full bg-[image:var(--gradient-brand)] px-7 py-3.5 text-base font-semibold shadow-[var(--shadow-md)] transition-transform duration-300 ease-[var(--ease-spring)] hover:-translate-y-0.5"
+      >
+        {t('Download photo')}
+      </a>
+      <ButtonLink href={email.href} variant="secondary" size="lg" trailing={false}>
+        {t('Email me')}
+      </ButtonLink>
+    </Fragment>
+  </PageHero>
+
+  <Section id="bio" eyebrow={t('Bio')} title={name} width="narrow">
+    <div
+      class="border-line bg-surface-raised rounded-3xl border p-6 shadow-[var(--shadow-sm)] sm:p-10"
+      data-reveal
+    >
+      <p class="eyebrow">{t('Title')}</p>
+      <p class="font-display mt-2 text-xl font-semibold text-pretty sm:text-2xl">{jobTitle}</p>
+      <p class="eyebrow mt-8">{t('Intro')}</p>
+      <Prose class="mt-2">
+        <Content />
+      </Prose>
+    </div>
+  </Section>
+
+  <Section id="contact-me" eyebrow={t('Get in touch')} title={t('Contacts')} width="narrow">
+    <ul class="grid gap-5 sm:grid-cols-2" data-reveal-stagger>
+      {contacts.map((contact) => (
+        <li>
+          <a
+            href={contact.href}
+            target={contact.icon === 'linkedin' ? '_blank' : undefined}
+            rel={contact.icon === 'linkedin' ? 'noopener noreferrer' : undefined}
+            class="group border-line bg-surface-raised hover:border-accent flex items-center gap-4 rounded-3xl border p-6 shadow-[var(--shadow-sm)] transition-all duration-300 ease-[var(--ease-spring)] hover:-translate-y-0.5 hover:shadow-[var(--shadow-md)]"
+          >
+            <span class="bg-accent/10 text-accent flex size-12 shrink-0 items-center justify-center rounded-2xl">
+              <SocialIcon icon={contact.icon} class="size-6" />
+            </span>
+            <span class="min-w-0">
+              <span class="text-muted block text-sm">{contact.label}</span>
+              <span class="font-display block truncate font-semibold">{contact.value}</span>
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </Section>
+</BaseLayout>

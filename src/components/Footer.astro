@@ -1,5 +1,5 @@
 ---
-import { DONATE, NAV, SITE, SOCIALS } from '../config/site';
+import { DONATE, MEDIA_KIT, NAV, SITE, SOCIALS } from '../config/site';
 import { useI18n } from '../i18n';
 import Icon from './Icon.astro';
 import SocialIcon from './SocialIcon.astro';
@@ -105,6 +105,11 @@ const secondary = SOCIALS.filter((social) => !social.footer);
               >
                 <Icon name="heart" class="text-accent-2 size-3.5" />
                 {t(DONATE.label)}
+              </a>
+            </li>
+            <li>
+              <a href={localHref(MEDIA_KIT.href)} class="link-underline text-fg">
+                {t(MEDIA_KIT.label)}
               </a>
             </li>
             {secondary.map((social) => (

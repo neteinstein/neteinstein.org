@@ -116,6 +116,12 @@ export const NAV: NavItem[] = [
 export const DONATE: NavLeaf = { label: 'Donate', href: '/donate' };
 
 /**
+ * Photo, title, bio and contacts for event organisers and press. Like the
+ * donate page it is linked from the footer only, and `navPages()` lists it.
+ */
+export const MEDIA_KIT: NavLeaf = { label: 'Media kit', href: '/media-kit' };
+
+/**
  * Everything new on the site, newest first: the full list behind the home
  * page's "Recently" section, whose title links here. Also the first entry of
  * the "What I do" menu, as "Recently", so `navPages()` lists it from `NAV`.
@@ -190,14 +196,14 @@ export const SOCIALS: SocialLink[] = [
   },
 ];
 
-/** Every leaf page in the nav, in menu order, then the footer's donate page, the privacy policies and the child safety standards. Used by the sitemap and 404 page. */
+/** Every leaf page in the nav, in menu order, then the footer's donate page and media kit, the privacy policies and the child safety standards. Used by the sitemap and 404 page. */
 export function navPages(): NavLeaf[] {
   return NAV.flatMap((item) => [
     ...(item.href ? [{ label: item.label, href: item.href }] : []),
     ...(item.children ?? []),
   ])
     .filter((page) => page.href.startsWith('/'))
-    .concat(DONATE, PRIVACY, PRIVACY_POLICIES, CHILD_SAFETY_STANDARDS);
+    .concat(DONATE, MEDIA_KIT, PRIVACY, PRIVACY_POLICIES, CHILD_SAFETY_STANDARDS);
 }
 
 /**
