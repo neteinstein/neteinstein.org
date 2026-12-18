@@ -3,6 +3,7 @@ import { Image } from 'astro:assets';
 import ButtonLink from '../ButtonLink.astro';
 import Icon from '../Icon.astro';
 import type { AiTopic } from '../../data/types';
+import { isExternal } from '../../lib/url';
 import { useI18n } from '../../i18n';
 
 /**
@@ -18,7 +19,9 @@ interface Props {
 }
 
 const { topic, flip = false } = Astro.props;
-const { t } = useI18n(Astro);
+const { t, localHref } = useI18n(Astro);
+// Most topics live on their own site; one (the AI apps) is a page of this one.
+const external = isExternal(topic.href);
 const sizes = '(min-width: 1024px) 36rem, 100vw';
 const watchUrl = topic.videoFile?.[0]?.src;
 ---
@@ -79,9 +82,9 @@ const watchUrl = topic.videoFile?.[0]?.src;
       </div>
     ) : (
       <a
-        href={topic.href}
-        target="_blank"
-        rel="noopener noreferrer"
+        href={localHref(topic.href)}
+        target={external ? '_blank' : undefined}
+        rel={external ? 'noopener noreferrer' : undefined}
         class="block aspect-video"
         tabindex="-1"
       >
@@ -110,9 +113,7 @@ const watchUrl = topic.videoFile?.[0]?.src;
       ))}
     </div>
     <div class="mt-7">
-      <ButtonLink href={topic.href} trailing="arrow-up-right">
-        {topic.cta}
-      </ButtonLink>
+      <ButtonLink href={topic.href}>{topic.cta}</ButtonLink>
     </div>
   </div>
 </article>
