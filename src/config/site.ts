@@ -31,7 +31,7 @@ export interface SocialLink {
   href: string;
   /** Key into the icon map in `src/components/SocialIcon.astro`. */
   icon: 'github' | 'linkedin' | 'x' | 'medium' | 'slideshare' | 'stackoverflow' | 'mail';
-  /** Shown in the footer's one-line "@neteinstein - LinkedIn - Twitter - GitHub" row. */
+  /** Shown in the footer's one-line "@neteinstein - LinkedIn - X - GitHub" row. */
   footer?: boolean;
 }
 
@@ -185,7 +185,7 @@ export const SOCIALS: SocialLink[] = [
     icon: 'linkedin',
     footer: true,
   },
-  { label: 'Twitter', href: 'https://www.twitter.com/neteinstein', icon: 'x', footer: true },
+  { label: 'X', href: 'https://www.x.com/neteinstein', icon: 'x', footer: true },
   { label: 'GitHub', href: 'https://github.com/neteinstein', icon: 'github', footer: true },
   { label: 'Medium', href: 'https://medium.com/@neteinstein', icon: 'medium' },
   { label: 'SlideShare', href: 'https://www.slideshare.net/neteinstein', icon: 'slideshare' },

@@ -9,7 +9,7 @@ import portrait from '../assets/home/portrait.webp';
 
 export const name = SITE.author;
 
-export const title = 'Mobile Services Lead & Improver at Mindera';
+export const title = 'AI First Craftsman & Coach, Mobile Services Lead at Mindera';
 
 export const photo: PressPhoto = {
   image: portrait,
