@@ -106,6 +106,8 @@ export const home: Catalog = {
     'A noite de jogos resolvida: 365 jogos de grupo para a sala e jogos web para jogarem juntos num só ecrã, numa só app.',
   'Scan a Portuguese invoice: it becomes a row in your Google Sheet and its photo lands in your Drive. Now on Google Play.':
     'Lê uma fatura portuguesa: passa a ser uma linha na tua Google Sheet e a fotografia vai para o teu Drive. Agora no Google Play.',
+  'Your family tree on one page: fork it and fill it in by hand or with an AI agent that searches the archives and cites every source.':
+    'A tua árvore genealógica numa só página: faz fork e preenche-a à mão ou com um agente de IA que pesquisa nos arquivos e cita cada fonte.',
   'Your Mac, winding down with you: sound off, screen dimmed and warm at night, all back in the morning.':
     'O teu Mac a abrandar contigo: som desligado, ecrã escurecido e mais quente à noite, e tudo de volta de manhã.',
   'New site': 'Novo site',
