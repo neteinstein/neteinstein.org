@@ -96,6 +96,9 @@ import dashface from '../assets/my-apps/dashface-feature.webp';
 import dashfaceIcon from '../assets/my-apps/dashface-icon.webp';
 import perfsentientDemoMp4 from '../assets/my-apps/perfsentient-demo.mp4?url';
 import dashfaceDemoMp4 from '../assets/my-apps/dashface-demo.mp4?url';
+import familyTreeFramework from '../assets/my-apps/family-tree-framework-feature.webp';
+import familyTreeFrameworkIcon from '../assets/my-apps/family-tree-framework-icon.webp';
+import familyTreeFrameworkDemoMp4 from '../assets/my-apps/family-tree-framework-demo.mp4?url';
 import dona from '../assets/my-apps/dona-feature.webp';
 import donaIcon from '../assets/my-apps/dona-icon.webp';
 import googlePlayBadge from '../assets/my-apps/badge-google-play.webp';
@@ -704,6 +707,25 @@ const especApp: AppListing = {
   videoFile: [{ src: especWorkflowMp4, type: 'video/mp4' }],
 };
 
+const familyTreeFrameworkApp: AppListing = {
+  id: 'family-tree-framework',
+  title: 'FamilyTreeFramework',
+  description: [
+    'An interactive family tree on a single page: fork it and fill it in with your own family, by hand or with an AI agent (Claude Code, Codex, Copilot…) that searches the archives (FamilySearch, district archives), reads old records and adds people one by one, each with its sources. Profiles, "View as", a timeline, maps of where they were born, birthdays, fun facts, and export to GEDCOM or PDF. Publish it openly on GitHub Pages, or behind a login on a Cloudflare Worker. Under the Sustainable Use License (fair-code).',
+  ],
+  image: familyTreeFramework,
+  imageAlt:
+    'FamilyTreeFramework banner: the title over a dark green background, the tagline "Faz fork e preenche com a tua família.", the chips Aberta · GitHub Pages, Com login · Cloudflare and Com IA · AGENTS.md, and the link github.com/neteinstein/FamilyTreeFramework',
+  icon: familyTreeFrameworkIcon,
+  platform: 'Web',
+  links: [
+    { store: 'web', href: 'https://neteinstein.github.io/FamilyTreeFramework/' },
+    { store: 'github', href: 'https://github.com/neteinstein/FamilyTreeFramework' },
+  ],
+  // The 22-second demo from the repo's README, made with /brag (latent-spaces/brag), as published there.
+  videoFile: [{ src: familyTreeFrameworkDemoMp4, type: 'video/mp4' }],
+};
+
 const dashfaceApp: AppListing = {
   id: 'dashface',
   title: 'Dashface',
@@ -822,7 +844,7 @@ export const appPlatforms: AppPlatform[] = [
         id: 'skills-on-steroids',
         title: 'Skills on Steroids',
         category: 'DeveloperApplication',
-        apps: [especApp, podcastShortsApp, promptsCollectionApp],
+        apps: [especApp, podcastShortsApp, promptsCollectionApp, familyTreeFrameworkApp],
       },
     ],
   },

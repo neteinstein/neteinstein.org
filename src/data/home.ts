@@ -18,6 +18,7 @@ import desvioFatal from '../assets/my-apps/desvio-fatal-feature.webp';
 import privateDnsMacos from '../assets/my-apps/private-dns-macos-feature.webp';
 import perfsentient from '../assets/my-apps/perfsentient-feature.webp';
 import dona from '../assets/my-apps/dona-feature.webp';
+import familyTreeFramework from '../assets/my-apps/family-tree-framework-feature.webp';
 import aiTraining from '../assets/home/ai-training.webp';
 import skillsMarket from '../assets/ai/skills-market.webp';
 import dashface from '../assets/my-apps/dashface-feature.webp';
@@ -144,6 +145,18 @@ export const glimpses: Glimpse[] = [
  * so adding one pushes the oldest off — delete it here when that happens.
  */
 export const recent: Recent[] = [
+  {
+    kind: 'New app',
+    date: '2026-12',
+    title: 'FamilyTreeFramework',
+    href: '/my-apps#family-tree-framework',
+    description:
+      'Your family tree on one page: fork it and fill it in by hand or with an AI agent that searches the archives and cites every source.',
+    image: familyTreeFramework,
+    imageAlt:
+      'FamilyTreeFramework banner: the title over a dark green background, the tagline "Faz fork e preenche com a tua família.", the chips Aberta · GitHub Pages, Com login · Cloudflare and Com IA · AGENTS.md, and the link github.com/neteinstein/FamilyTreeFramework',
+    links: [{ store: 'web', href: 'https://neteinstein.github.io/FamilyTreeFramework/' }],
+  },
   {
     kind: 'New site',
     date: '2026-12',
