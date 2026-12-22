@@ -45,7 +45,7 @@ export const topics: AiTopic[] = [
     eyebrow: 'Apps',
     title: 'AI Apps',
     description: [
-      'Apps and skills I built for working with AI: Enterprise Spec Driven Development, for teams where each function has a different AI, the AI Podcast Short Editor, which turns an episode into vertical shorts, and the Prompts Collection, routines that automate everyday life.',
+      'Apps and skills I built for working with AI: Enterprise Spec Driven Development, for teams where each function has a different AI, the AI Podcast Short Editor, which turns an episode into vertical shorts, the Prompts Collection, routines that automate everyday life, and FamilyTreeFramework, a family tree to fork and fill in with an AI agent that searches the archives.',
     ],
     href: '/my-apps#ai',
     cta: 'See the AI apps',
