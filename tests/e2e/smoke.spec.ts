@@ -172,14 +172,14 @@ test('a wishlist gift can be claimed and undone, with the API mocked', async ({ 
   await expect(taken.locator('button')).toHaveCount(2);
   await expect(taken.locator('button:visible')).toHaveCount(0);
 
-  const box = page.locator('[data-gift-claim="pedro/finetrack-g-4-pack"]');
+  const box = page.locator('[data-gift-claim="pedro/long-distance-running-socks-3-pack"]');
   await box.locator('[data-claim-action="claim"]').click();
   await expect(box.locator('[data-claim-when="mine"]')).toBeVisible();
-  expect(claims.get('pedro/finetrack-g-4-pack')).toBe(true);
+  expect(claims.get('pedro/long-distance-running-socks-3-pack')).toBe(true);
 
   await box.locator('[data-claim-action="release"]').click();
   await expect(box.locator('[data-claim-action="claim"]')).toBeVisible();
-  expect(claims.has('pedro/finetrack-g-4-pack')).toBe(false);
+  expect(claims.has('pedro/long-distance-running-socks-3-pack')).toBe(false);
 });
 
 test('wishlist cards hide "I\'ll give this" when there is no API', async ({ page }) => {

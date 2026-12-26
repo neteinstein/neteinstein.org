@@ -25,7 +25,6 @@ export const wishlist: Catalog = {
 
   // Shop links
   'Similar on Worten': 'Semelhantes na Worten',
-  'UGREEN store': 'Loja UGREEN',
   'Worten (1 unit)': 'Worten (1 unidade)',
   'Globaldata (1 unit)': 'Globaldata (1 unidade)',
   'Worten (Portuguese edition)': 'Worten (edição portuguesa)',
@@ -33,11 +32,6 @@ export const wishlist: Catalog = {
   'El Corte Inglés (Portuguese edition)': 'El Corte Inglés (edição portuguesa)',
 
   // Pedro
-  'FineTrack G (4-pack)': 'FineTrack G (pack de 4)',
-  'Rechargeable Bluetooth trackers for Google Find Hub, for Android.':
-    'Localizadores Bluetooth recarregáveis para o Google Find Hub, para Android.',
-  'Four dark grey UGREEN tracker tags, each with a key ring':
-    'Quatro localizadores UGREEN cinzento-escuro, cada um com uma argola',
   'Long Distance Running Socks (3-pack)': 'Meias de corrida de longa distância (pack de 3)',
   'Padded, anti-blister running socks, made in Portugal.':
     'Meias de corrida almofadadas e anti-bolhas, feitas em Portugal.',
@@ -76,9 +70,6 @@ export const wishlist: Catalog = {
     'Óculos de sol polarizados unissexo, com armação preta e lentes azul-gelo.',
 
   // Maria
-  'Meyer Lemon Seeds (35)': 'Sementes de limoeiro Meyer (35)',
-  'Seeds for a dwarf lemon tree, indoors or outdoors.':
-    'Sementes de um limoeiro anão, para dentro ou fora de casa.',
   'Keeps coffee at the temperature you choose, for up to an hour and a half.':
     'Mantém o café à temperatura que escolheres, até hora e meia.',
   'A black smart mug sitting on its charging coaster':

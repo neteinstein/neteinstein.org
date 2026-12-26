@@ -34,7 +34,7 @@ export function slugify(text: string): string {
     .replace(/-+$/, '');
 }
 
-/** The key a gift is claimed under: `pedro/finetrack-g-4-pack`. */
+/** The key a gift is claimed under: `pedro/long-distance-running-socks-3-pack`. */
 export function giftKey(personId: string, englishTitle: string): string {
   return `${slugify(personId)}/${slugify(englishTitle)}`;
 }
