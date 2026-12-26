@@ -30,7 +30,6 @@ import partyAndCo from '../assets/wishlist/party-co-family.webp';
 import prixton from '../assets/wishlist/prixton-tempo.webp';
 import subbuteo from '../assets/wishlist/subbuteo-champions-league.webp';
 import tapo from '../assets/wishlist/tapo-t300.webp';
-import ugreen from '../assets/wishlist/ugreen-finetrack-g.webp';
 import unoFlip from '../assets/wishlist/uno-flip.webp';
 import wahu from '../assets/wishlist/wahu-phlat-ball.webp';
 
@@ -46,24 +45,6 @@ export const people: WishlistPerson[] = [
     name: 'Pedro',
     face: pedroFace,
     gifts: [
-      {
-        title: 'FineTrack G (4-pack)',
-        brand: 'UGREEN',
-        description: 'Rechargeable Bluetooth trackers for Google Find Hub, for Android.',
-        price: 27,
-        image: ugreen,
-        imageAlt: 'Four dark grey UGREEN tracker tags, each with a key ring',
-        links: [
-          {
-            label: 'Amazon',
-            href: 'https://www.amazon.es/-/pt/gp/aw/d/B0FG7MXDH6/ref=ox_sc_saved_title_1?smid=AXZ3JQ1GVFPIF&psc=1',
-          },
-          {
-            label: 'UGREEN store',
-            href: 'https://eu.ugreen.com/en-pt/collections/ugreen-smart-finder-series',
-          },
-        ],
-      },
       {
         title: 'Long Distance Running Socks (3-pack)',
         brand: 'Danish Endurance',
@@ -223,18 +204,6 @@ export const people: WishlistPerson[] = [
     name: 'Maria',
     face: mariaFace,
     gifts: [
-      {
-        title: 'Meyer Lemon Seeds (35)',
-        description: 'Seeds for a dwarf lemon tree, indoors or outdoors.',
-        price: 15,
-        emoji: '🍋',
-        links: [
-          {
-            label: 'Amazon',
-            href: 'https://www.amazon.es/-/pt/dp/B0DGV32LKS/?coliid=INF3OO2WO969M&colid=H5D9NRV5G52H&psc=0&ref_=list_c_wl_gv_dp_ii',
-          },
-        ],
-      },
       {
         title: 'Smart Mug Tempo',
         brand: 'Prixton',
