@@ -33,8 +33,8 @@ export const icebreakers: Catalog = {
   'Ready-made games to play together online, for when a team has a little longer.':
     'Jogos prontos a jogar em conjunto online, para quando a equipa tem um pouco mais de tempo.',
   'Group Games': 'Jogos de Grupo',
-  '365 more group games, for parties, camps and team building.':
-    'Mais 365 jogos de grupo, para festas, acampamentos e team building.',
+  '385 more group games, for parties, camps and team building.':
+    'Mais 385 jogos de grupo, para festas, acampamentos e team building.',
 
   // Shared card values
   'Remote or in person': 'Remoto ou presencial',

@@ -74,7 +74,7 @@ export const apps: Catalog = {
   'All-in-One': 'Tudo numa só app',
   'Game night, sorted: every game on this site in one app. ':
     'A noite de jogos resolvida: todos os jogos deste site numa só app. ',
-  '365 party games': '365 jogos de grupo',
+  '385 party games': '385 jogos de grupo',
   ' for the room you are in, to search and filter by place, age, group size or materials, plus the web games below to play together on one screen. Works offline, in English and Portuguese.':
     ' para o espaço onde estás, para pesquisar e filtrar por local, idade, tamanho do grupo ou materiais, e os jogos web abaixo para jogarem juntos num só ecrã. Funciona offline, em português e inglês.',
   'GameBox banner: a gift-box app icon with a balloon and a play button, the title, the tagline "Game night, sorted.", the chips In person and Digital, and two phones showing the home screen and the digital games':

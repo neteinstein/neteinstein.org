@@ -102,8 +102,8 @@ export const home: Catalog = {
   Talk: 'Palestra',
   'Holiday week, school closed, calendar still full: a small Google Apps Script that clears recurring events between two dates and leaves the series alone.':
     'Semana de férias, escola fechada, calendário ainda cheio: um pequeno Google Apps Script que apaga os eventos recorrentes entre duas datas e deixa a série intacta.',
-  'Game night, sorted: 365 party games for the room and web games to play together on one screen, in one app.':
-    'A noite de jogos resolvida: 365 jogos de grupo para a sala e jogos web para jogarem juntos num só ecrã, numa só app.',
+  'Game night, sorted: 385 party games for the room and web games to play together on one screen, in one app.':
+    'A noite de jogos resolvida: 385 jogos de grupo para a sala e jogos web para jogarem juntos num só ecrã, numa só app.',
   'Scan a Portuguese invoice: it becomes a row in your Google Sheet and its photo lands in your Drive. Now on Google Play.':
     'Lê uma fatura portuguesa: passa a ser uma linha na tua Google Sheet e a fotografia vai para o teu Drive. Agora no Google Play.',
   'Your family tree on one page: fork it and fill it in by hand or with an AI agent that searches the archives and cites every source.':

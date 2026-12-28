@@ -10,7 +10,7 @@
  * doc's "More Web Games" tab close each chapter; their drawings are drawn in
  * code (`scripts/game-art/`, `npm run draw:games`), and so are the drawings of
  * the 79 well-known classics after them (musical chairs, capture the flag,
- * mafia, lost at sea…), which take the guide to 365 games, one a day.
+ * mafia, lost at sea…), which take the guide to 385 games.
  * The doc is in Portuguese: the English here is its translation, and the
  * original wording is the `src/i18n/pt/games.ts` catalogue. Page title, lead
  * and the "how to use" prose live in `src/content/pages/games.mdx`.
@@ -390,6 +390,26 @@ import blindSquare from '../assets/games/blind-square.webp';
 import groupJuggle from '../assets/games/group-juggle.webp';
 import paperBridge from '../assets/games/paper-bridge.webp';
 import tibitar from '../assets/games/tibitar.webp';
+import raceTo100 from '../assets/games/race-to-100.webp';
+import turnAroundWithoutSpilling from '../assets/games/turn-around-without-spilling.webp';
+import standUpCupChallenge from '../assets/games/stand-up-cup-challenge.webp';
+import flashbackFaceoff from '../assets/games/flashback-faceoff.webp';
+import humanChristmasTree from '../assets/games/human-christmas-tree.webp';
+import cupKnockdown from '../assets/games/cup-knockdown.webp';
+import giftWrapChallenge from '../assets/games/gift-wrap-challenge.webp';
+import christmasTouchdown from '../assets/games/christmas-touchdown.webp';
+import bowBlaster from '../assets/games/bow-blaster.webp';
+import dontDropYourCup from '../assets/games/dont-drop-your-cup.webp';
+import blowTheFishToThePan from '../assets/games/blow-the-fish-to-the-pan.webp';
+import cardInTheFlour from '../assets/games/card-in-the-flour.webp';
+import mouthfulOfFlour from '../assets/games/mouthful-of-flour.webp';
+import bottleOnAStraw from '../assets/games/bottle-on-a-straw.webp';
+import keepThePaperUp from '../assets/games/keep-the-paper-up.webp';
+import inOutOrBelt from '../assets/games/in-out-or-belt.webp';
+import partnerAcrobaticsLevels from '../assets/games/partner-acrobatics-levels.webp';
+import stompTheCan from '../assets/games/stomp-the-can.webp';
+import shoeAsFarAsPossible from '../assets/games/shoe-as-far-as-possible.webp';
+import dontLetThePoleFall from '../assets/games/dont-let-the-pole-fall.webp';
 
 /** The guide's chapters. Game numbers run on across categories, in page order. */
 export const gameCategories: GameCategory[] = [
@@ -4054,6 +4074,346 @@ export const gameCategories: GameCategory[] = [
         ],
         sources: [],
       },
+      {
+        id: 'race-to-100',
+        number: 130,
+        title: 'Race to 100',
+        originalName: "The best game we've EVER played (EN)",
+        players: '4 to 10 players',
+        age: '7+',
+        duration: '10 to 20 min',
+        setting: 'Indoors (around a table)',
+        where: ['indoor'],
+        image: raceTo100,
+        goal: 'Be the first to write every number from 1 to 100 on your sheet — while only ever holding the pen for a few seconds at a time.',
+        materials: ['1 sheet of paper per player', '1 pen (only one, for everyone)', '2 dice'],
+        setup: [
+          'Everyone sits around the table with their own sheet in front of them.',
+          'Put the pen in the middle, and give the two dice to one player.',
+        ],
+        rules: [
+          'Players take turns rolling the two dice, going round the table, as fast as they can.',
+          'Whoever rolls a double grabs the pen and starts writing 1, 2, 3… on their own sheet.',
+          'The others keep rolling the dice the whole time — they do not wait.',
+          'As soon as somebody else rolls a double, the pen passes to them and the writer has to stop, mid-number if need be.',
+          'Next time you get the pen you carry on from where you left off, never from the start.',
+          'The first player to reach 100 wins.',
+        ],
+        tips: [
+          'Shorter game: race to 50, which takes about ten minutes.',
+          'Crueller version: whoever rolls the double has to run round the table to fetch the pen from the writer, who keeps writing until they arrive.',
+          "With snake eyes (two ones), everybody passes their sheet to the player on their right and carries on with somebody else's numbers.",
+          'Teens and grandparents play this one just as hard as the little ones — it needs no skill at all.',
+        ],
+        sources: [
+          { label: '@life_with_lynds', href: 'https://www.instagram.com/reel/Dhb1pittHjD/' },
+        ],
+      },
+      {
+        id: 'turn-around-without-spilling',
+        number: 131,
+        title: 'Turn Around Without Spilling',
+        originalName: "The turn around challenge without spilling what's in your cup (EN)",
+        players: '2 or more players at a time',
+        age: '10+',
+        duration: '1 to 2 min per round',
+        setting: 'Indoors (floor, with room to roll)',
+        where: ['indoor'],
+        image: turnAroundWithoutSpilling,
+        goal: 'Sit down on the floor, turn all the way round and get back up, without spilling a drop.',
+        materials: [
+          '1 cup per player, filled with water (or whatever they are drinking)',
+          'A rug or a blanket, so nobody hurts themselves',
+        ],
+        setup: [
+          'Clear the middle of the room and put the rug down.',
+          'Players sit on the floor, legs out in front, each holding a full cup.',
+        ],
+        rules: [
+          'On the signal, each player has to turn 360° where they sit — rolling over their shoulder, over their legs, however they manage it.',
+          'The cup stays in one hand the whole time, and may never be put down.',
+          'The free hand may push against the floor.',
+          'Spilling does not put you out — but at the end the fullest cup wins.',
+          'If two cups are equally full, the faster player wins.',
+        ],
+        tips: [
+          'Fill the cups right to the brim and nobody gets through it clean.',
+          'In pairs: partners link arms and turn together.',
+          'Outdoors in summer, play it with cups of water and let people get soaked.',
+          'Older players can do it kneeling instead of sitting, which is much kinder on the back.',
+        ],
+        sources: [{ label: '@touchby_angel', href: 'https://www.instagram.com/reel/DhEuS3JRCp6/' }],
+      },
+      {
+        id: 'stand-up-cup-challenge',
+        number: 132,
+        title: 'Stand-Up Cup Challenge',
+        originalName: 'Stand up cup challenge (EN)',
+        players: '2 to 6 players at a time',
+        age: '6+',
+        duration: '1 min per round',
+        setting: 'Indoors',
+        where: ['indoor'],
+        image: standUpCupChallenge,
+        goal: 'Go from lying on the floor to standing on your feet with a cup balanced on your face.',
+        materials: ['1 plastic cup per player'],
+        setup: [
+          'Players lie on their backs on the floor, side by side.',
+          "Place an upside-down cup on each player's forehead or chin.",
+        ],
+        rules: [
+          'On the signal, players have to get to their feet.',
+          'Hands may push off the floor, but may never touch the cup.',
+          'If the cup falls, lie down again and start over.',
+          'The first player standing with the cup still on their face wins.',
+        ],
+        tips: [
+          'Harder: put a little water in the cup.',
+          'Much harder: hands behind your back the whole time.',
+          'Relay: once standing, lie down again and pass the cup to the next team-mate without using hands.',
+        ],
+        sources: [{ label: '@ourfamilysoup', href: 'https://www.instagram.com/reel/Dg7V2k9hRD0/' }],
+      },
+      {
+        id: 'flashback-faceoff',
+        number: 133,
+        title: 'Flashback Faceoff',
+        originalName: 'Flashback Faceoff (EN)',
+        players: '6 to 20 players, in 2 teams',
+        age: '8+',
+        duration: '10 to 15 min',
+        setting: 'Indoors (a long table)',
+        where: ['indoor'],
+        image: flashbackFaceoff,
+        goal: 'Put every family photo back in the year it was taken, faster than the other team.',
+        materials: [
+          'A roll of kraft paper to cover the table (or a long sheet of paper)',
+          'A thick marker',
+          '2 printed sets of the same 10 to 15 family photos, from different years',
+        ],
+        setup: [
+          'Cover the table with the paper and draw a row of boxes down each side, one per year (2015, 2016, 2017…).',
+          "Shuffle each team's photos and put them face down at the end of their row.",
+          'Each team lines up along its own side of the table.',
+        ],
+        rules: [
+          'On the signal, both teams turn their photos over and place each one in the box for the year they think it was taken.',
+          'The whole team may talk, argue and move photos around as much as it likes.',
+          'When a team thinks it is done, it shouts "done!" and everyone takes their hands off the table.',
+          'Check the answers one year at a time: 1 point per photo in the right box.',
+          'The team with the most points wins; the faster team wins a tie.',
+        ],
+        tips: [
+          'Mix in photos of the grandparents when they were young — nobody gets those right.',
+          'Easier for younger children: use seasons or ages ("when I was 5") instead of years.',
+          'Keep the paper afterwards — it ends up being a hand-made family timeline.',
+          'Make the teams mixed in age, so each one has somebody who remembers the old photos.',
+        ],
+        sources: [
+          { label: '@livingwithlady', href: 'https://www.instagram.com/reel/DgUGtTduWMk/' },
+        ],
+      },
+      {
+        id: 'human-christmas-tree',
+        number: 134,
+        title: 'Human Christmas Tree',
+        originalName: 'Human Christmas Tree (EN)',
+        players: '6 to 15 players, in teams of 3',
+        age: '6+',
+        duration: '2 to 3 min per round',
+        setting: 'Indoors',
+        where: ['indoor'],
+        image: humanChristmasTree,
+        note: 'Rules reconstructed from the video.',
+        goal: 'Build the tallest tower of cups you can — on top of a team-mate.',
+        materials: [
+          'A big stack of plastic cups (30 or more per team)',
+          'A stool or a low table for the stack',
+        ],
+        setup: [
+          'Put all the cups in the middle of the room, on the stool.',
+          'Each team picks one player to be the tree. They stand still, arms out.',
+        ],
+        rules: [
+          'On the signal, the other team-mates run to the stack, take cups and balance them on their tree.',
+          'Cups go on the head, the shoulders, the arms, the hands — anywhere they will stay.',
+          'Only one cup may be carried at a time.',
+          'The tree may not hold a cup in place, and may not move their feet.',
+          'After two minutes, count the cups still on each tree. Most cups wins.',
+        ],
+        tips: [
+          'Cups that fall go back on the stack, not back on the tree.',
+          'Harder: the tree holds a cup of water in each hand.',
+          'Finish with a photo of all the trees side by side, before they collapse.',
+        ],
+        sources: [
+          { label: '@totorolab.miami', href: 'https://www.instagram.com/reel/Dgf0QQVJg-W/' },
+        ],
+      },
+      {
+        id: 'cup-knockdown',
+        number: 135,
+        title: 'Cup Knockdown',
+        originalName: 'Cup Knockdown (EN)',
+        players: '4 to 12 players',
+        age: '6+',
+        duration: '2 to 4 min per round',
+        setting: 'Indoors (a big room)',
+        where: ['indoor'],
+        image: cupKnockdown,
+        note: 'Rules reconstructed from the video.',
+        goal: 'Knock down every cup in the room with a foam noodle — before the other team does.',
+        materials: [
+          '1 foam pool noodle per player (or a rolled-up newspaper)',
+          '30 to 50 plastic cups',
+        ],
+        setup: [
+          'Stand the cups up all over the floor, spread out across the room.',
+          'Split the group into two teams and give each player a noodle.',
+          'Each team gets a colour of cup to defend, if you have two colours.',
+        ],
+        rules: [
+          "On the signal, players run around knocking over the other team's cups with the noodle.",
+          'Your own cups may be stood back up — but only with the noodle, never with your hands.',
+          'Nobody may touch another player, only the cups.',
+          'After two minutes, stop: the team with more of its cups still standing wins.',
+        ],
+        tips: [
+          'With one colour only: everybody knocks down, and whoever knocks the most wins.',
+          'Turn the lights down and put a torch in the corner — it plays much better.',
+          'Younger children play without teams, simply clearing the room as fast as they can.',
+        ],
+        sources: [
+          { label: '@totorolab.miami', href: 'https://www.instagram.com/reel/Dgf0QQVJg-W/' },
+        ],
+      },
+      {
+        id: 'gift-wrap-challenge',
+        number: 136,
+        title: 'Gift Wrap Challenge',
+        originalName: 'Gift Wrap Challenge (EN)',
+        players: '2 to 6 players at a time',
+        age: '6+',
+        duration: '2 min per round',
+        setting: 'Indoors',
+        where: ['indoor'],
+        image: giftWrapChallenge,
+        note: 'Rules reconstructed from the video.',
+        goal: 'Unroll a whole roll of wrapping paper down the floor using only your feet, sitting on a chair.',
+        materials: ['1 roll of wrapping paper per player', '1 chair per player'],
+        setup: [
+          'Line the chairs up at one end of the room, facing a clear stretch of floor.',
+          "Put a closed roll of wrapping paper at each player's feet.",
+        ],
+        rules: [
+          'Players sit on the chair and keep their hands on the seat the whole time.',
+          'On the signal, they use only their feet to unroll the paper away from them, down the floor.',
+          'If the paper tears, carry on from where it broke.',
+          'The first to unroll the whole roll, with the empty tube on the floor, wins.',
+        ],
+        tips: [
+          'Gentler on the paper: first to reach a line taped across the floor wins.',
+          'In pairs: one unrolls with their feet while the other wraps a box behind them.',
+          'Keep the unrolled paper — it still wraps presents perfectly well.',
+        ],
+        sources: [
+          { label: '@totorolab.miami', href: 'https://www.instagram.com/reel/Dgf0QQVJg-W/' },
+        ],
+      },
+      {
+        id: 'christmas-touchdown',
+        number: 137,
+        title: 'Christmas Touchdown',
+        originalName: 'Christmas Touchdown (EN)',
+        players: '4 to 12 players, in pairs',
+        age: '8+',
+        duration: '1 min per pair',
+        setting: 'Indoors (smooth floor)',
+        where: ['indoor'],
+        image: christmasTouchdown,
+        goal: 'Be pushed along the floor like a wheelbarrow and knock the cup over the line.',
+        materials: ['1 plastic cup', 'Masking tape for the line'],
+        setup: [
+          'Tape a line across the floor and stand the cup about two metres in front of it.',
+          'Each pair starts behind the line: one player on their hands, the other holding their ankles.',
+        ],
+        rules: [
+          'On the signal, the standing player pushes their partner forward by the ankles, wheelbarrow style.',
+          'The player on their hands has to knock the cup past the far line — with their head, their shoulder or a hand.',
+          'If the pair collapses, they go back behind the start line and set off again.',
+          'Time each pair. The fastest wins.',
+        ],
+        tips: [
+          'Five cups in a row, all of which have to go over, makes it a proper race.',
+          'Socks on a wooden floor turn it into a slide — fun, and a reason to clear the furniture first.',
+          'Swap roles between rounds so both players get pushed.',
+        ],
+        sources: [{ label: '@kidsguidenyc', href: 'https://www.instagram.com/reel/DeHo6GCAEIx/' }],
+      },
+      {
+        id: 'bow-blaster',
+        number: 138,
+        title: 'Bow Blaster',
+        originalName: 'Bow Blaster (EN)',
+        players: '4 to 10 players',
+        age: '6+',
+        duration: '2 min per round',
+        setting: 'Indoors',
+        where: ['indoor'],
+        image: bowBlaster,
+        goal: 'Knock every stick-on bow off the other players, using only a tea towel.',
+        materials: ['5 stick-on present bows per player', '1 tea towel or small cloth per player'],
+        setup: [
+          'Each player sticks five bows on their own clothes — back, shoulders, sleeves, anywhere.',
+          'Everyone takes a tea towel and spreads out across the room.',
+        ],
+        rules: [
+          'On the signal, players swing their towel at each other to flick the bows off.',
+          'Only the towel may touch another player — never a hand.',
+          'A bow on the floor stays on the floor. You may not stick it back on.',
+          'Lose all five bows and you are out.',
+          'The last player with a bow still on them wins.',
+        ],
+        tips: [
+          'Teams: red bows against green bows, and count what is left at the end.',
+          'Stick the bows where they are hard to defend — the middle of the back is the cruel one.',
+          'Sticky notes work just as well as bows the rest of the year.',
+        ],
+        sources: [{ label: '@kidsguidenyc', href: 'https://www.instagram.com/reel/DeHo6GCAEIx/' }],
+      },
+      {
+        id: 'dont-drop-your-cup',
+        number: 139,
+        title: "Don't Drop Your Cup",
+        originalName: "Don't drop your cup (EN)",
+        players: '4 to 10 players',
+        age: '8+',
+        duration: '3 to 5 min per round',
+        setting: 'Indoors (a room with space)',
+        where: ['indoor'],
+        image: dontDropYourCup,
+        goal: "Knock the cup off everybody else's head while keeping your own where it is.",
+        materials: ['1 plastic cup per player'],
+        setup: [
+          'Clear the middle of the room, out of reach of lamps and anything breakable.',
+          'Each player balances a cup upside down on their head.',
+        ],
+        rules: [
+          "On the signal, everybody tries to knock the other players' cups off.",
+          'You may use your hands, but only on the cup — never push, pull or hold another player.',
+          'You may never touch your own cup, not even to straighten it.',
+          'If your cup falls, you are out and leave the floor.',
+          'The last player still wearing a cup wins.',
+        ],
+        tips: [
+          'Harder: hands behind your back, so you can only use your body and your head.',
+          'Teams: you may only knock off the cups of the other colour.',
+          'Put a little water in each cup and the room empties out much faster.',
+        ],
+        sources: [
+          { label: '@thewilliamsfam', href: 'https://www.instagram.com/reel/De2LHN2C65t/' },
+        ],
+      },
     ],
   },
   {
@@ -4065,7 +4425,7 @@ export const gameCategories: GameCategory[] = [
     games: [
       {
         id: 'no-hands-cookie',
-        number: 130,
+        number: 140,
         title: 'No-Hands Cookie',
         originalName: 'No Hands Cookie Challenge (EN)',
         players: 'Pairs or 3 to 6 players',
@@ -4097,7 +4457,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'cookie-from-forehead-to-mouth',
-        number: 131,
+        number: 141,
         title: 'Face the Cookie',
         originalName: 'Brincadeira 3 (PT-BR)',
         players: 'Everyone at once',
@@ -4124,7 +4484,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'shake-off-the-sticky-notes',
-        number: 132,
+        number: 142,
         title: 'Shake It Off',
         originalName: 'Quien se quite todos los papelitos primero, gana (ES)',
         players: '4 to 20 players',
@@ -4155,7 +4515,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'touch-the-bottle-with-one-eye',
-        number: 133,
+        number: 143,
         title: 'Touch the Bottle with One Eye',
         originalName: 'New funny game unlocked (EN)',
         players: '1 player at a time',
@@ -4186,7 +4546,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'catch-the-balloon',
-        number: 134,
+        number: 144,
         title: 'Catch the Balloon',
         originalName: 'Catch the balloon (EN)',
         players: '2 to 10 players',
@@ -4213,7 +4573,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'nose-dive',
-        number: 135,
+        number: 145,
         title: 'Nose Dive',
         players: '1 to 4 players at a time',
         age: '6+',
@@ -4241,7 +4601,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'balloon-waddle',
-        number: 136,
+        number: 146,
         title: 'Balloon Waddle',
         players: '2 to 8 players at once, or teams in a relay',
         age: '4+',
@@ -4265,7 +4625,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'find-the-worm',
-        number: 137,
+        number: 147,
         title: 'Find the Worm',
         players: '2 to 6 players at once',
         age: '5+',
@@ -4299,7 +4659,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'bubble-battle',
-        number: 138,
+        number: 148,
         title: 'Bubble Battle',
         players: '2 to 6 players at once',
         age: '4+',
@@ -4328,7 +4688,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'suck-it-up',
-        number: 139,
+        number: 149,
         title: 'Suck It Up',
         players: '2 to 4 players at once',
         age: '6+',
@@ -4358,7 +4718,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'flying-feather',
-        number: 140,
+        number: 150,
         title: 'Flying Feather',
         players: '2 to 4 players at once',
         age: '4+',
@@ -4389,7 +4749,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'elephant-march',
-        number: 141,
+        number: 151,
         title: 'Elephant March',
         players: '1 to 3 players at once',
         age: '6+',
@@ -4421,7 +4781,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'pencil-flip',
-        number: 142,
+        number: 152,
         title: 'Pencil Flip',
         players: '1 to 4 players at once',
         age: '7+',
@@ -4442,7 +4802,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'build-a-unicorn',
-        number: 143,
+        number: 153,
         title: 'Build a Unicorn',
         players: 'Pairs (2 to 4 pairs at once)',
         age: '6+',
@@ -4466,7 +4826,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'candy-stack',
-        number: 144,
+        number: 154,
         title: 'Candy Stack',
         players: '2 to 4 players at once',
         age: '6+',
@@ -4494,7 +4854,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'wanna-spoon',
-        number: 145,
+        number: 155,
         title: 'Wanna Spoon?',
         players: '2 to 4 players at once',
         age: '6+',
@@ -4520,7 +4880,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'party-hat-stack',
-        number: 146,
+        number: 156,
         title: 'Party Hat Stack',
         players: '2 to 4 players at once',
         age: '5+',
@@ -4544,7 +4904,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'sweet-potato-roll',
-        number: 147,
+        number: 157,
         title: 'Sweet Potato Roll',
         players: '2 to 4 players at once',
         age: '5+',
@@ -4572,7 +4932,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'cotton-ball-race',
-        number: 148,
+        number: 158,
         title: 'Cotton Ball Race',
         players: '2 to 4 players at once',
         age: '5+',
@@ -4602,7 +4962,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'spin-doctor',
-        number: 149,
+        number: 159,
         title: 'Spin Doctor',
         players: 'Pairs',
         age: '7+',
@@ -4627,7 +4987,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'hangover',
-        number: 150,
+        number: 160,
         title: 'Hangover',
         players: '1 player at a time',
         age: '8+',
@@ -4653,7 +5013,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'go-the-distance',
-        number: 151,
+        number: 161,
         title: 'Go the Distance',
         players: '1 player at a time',
         age: '8+',
@@ -4685,7 +5045,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'caddy-stack',
-        number: 152,
+        number: 162,
         title: 'Caddy Stack',
         players: '1 to 4 players at once',
         age: '8+',
@@ -4709,7 +5069,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'bobble-head',
-        number: 153,
+        number: 163,
         title: 'Bobble Head',
         players: '1 to 4 players at once',
         age: '6+',
@@ -4737,7 +5097,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'cantagious',
-        number: 154,
+        number: 164,
         title: 'Cantagious',
         players: '1 player at a time',
         age: '8+',
@@ -4764,7 +5124,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'fist-or-palm',
-        number: 155,
+        number: 165,
         title: 'Fist or Palm',
         players: '2 to 6 players, in turn',
         age: '6+',
@@ -4793,7 +5153,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'santas-balloon-lift',
-        number: 156,
+        number: 166,
         title: "Santa's Balloon Lift",
         players: '2 to 6 players at once',
         age: '6+',
@@ -4822,7 +5182,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'blow-the-cup',
-        number: 157,
+        number: 167,
         title: 'Blow the Cup',
         players: '1 to 4 players at once',
         age: '5+',
@@ -4853,7 +5213,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'blow-the-ball',
-        number: 158,
+        number: 168,
         title: 'Blow the Ball',
         players: '1 to 4 players at once',
         age: '5+',
@@ -4877,7 +5237,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'marshmallow-toss',
-        number: 159,
+        number: 169,
         title: 'Marshmallow Toss',
         players: 'Pairs',
         age: '5+',
@@ -4909,7 +5269,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'donut-on-a-string',
-        number: 160,
+        number: 170,
         title: 'Donut on a String',
         players: '2 to 6 players at once',
         age: '5+',
@@ -4940,7 +5300,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'spoon-balance',
-        number: 161,
+        number: 171,
         title: 'Spoon Balance',
         players: 'Everyone at once',
         age: '6+',
@@ -4964,7 +5324,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'book-on-head',
-        number: 162,
+        number: 172,
         title: 'Book on Head',
         players: '2 to 6 players at once, or teams in a relay',
         age: '5+',
@@ -4988,7 +5348,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'egg-and-spoon-race',
-        number: 163,
+        number: 173,
         title: 'Egg and Spoon Race',
         players: '2 to 8 players at once',
         age: '4+',
@@ -5016,7 +5376,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'cup-pyramid-walk',
-        number: 164,
+        number: 174,
         title: 'Cup Pyramid Walk',
         players: '1 to 4 players',
         age: '6+',
@@ -5044,7 +5404,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'spaghetti-pick-up',
-        number: 165,
+        number: 175,
         title: 'Spaghetti Pick-Up',
         players: '1 to 4 players at once',
         age: '7+',
@@ -5074,7 +5434,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'dizzy-line',
-        number: 166,
+        number: 176,
         title: 'Dizzy Line',
         players: '1 player at a time',
         age: '6+',
@@ -5098,7 +5458,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'pass-the-orange',
-        number: 167,
+        number: 177,
         title: 'Pass the Orange',
         players: 'Teams of 5 to 10',
         age: '8+',
@@ -5123,7 +5483,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'cereal-box-challenge',
-        number: 168,
+        number: 178,
         title: 'Cereal Box Challenge',
         players: '3 to 15 players, one at a time',
         age: '8+',
@@ -5148,7 +5508,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'toothpick-mint-relay',
-        number: 169,
+        number: 179,
         title: 'Toothpick Mint Relay',
         players: 'Teams of 5 to 10',
         age: '8+',
@@ -5176,7 +5536,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'ice-cube-race',
-        number: 170,
+        number: 180,
         title: 'Ice Cube Race',
         players: '2 to 10 players at once',
         age: '6+',
@@ -5200,7 +5560,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'thumb-wrestling',
-        number: 171,
+        number: 181,
         title: 'Thumb Wrestling Tournament',
         players: 'Pairs (as a tournament for groups)',
         age: '5+',
@@ -5227,7 +5587,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'hot-hands',
-        number: 172,
+        number: 182,
         title: 'Hot Hands',
         players: 'Pairs',
         age: '7+',
@@ -5255,7 +5615,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'sock-wrestling',
-        number: 173,
+        number: 183,
         title: 'Sock Wrestling',
         players: 'Pairs, or 4 to 10 players at once',
         age: '5+',
@@ -5280,7 +5640,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'broom-balance',
-        number: 174,
+        number: 184,
         title: 'Broom Balance',
         players: '2 to 10 players at once',
         age: '7+',
@@ -5305,7 +5665,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'keepy-uppy',
-        number: 175,
+        number: 185,
         title: 'Keepy-Uppy',
         players: '1 to 10 players at once',
         age: '6+',
@@ -5330,7 +5690,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'elbow-coin-catch',
-        number: 176,
+        number: 186,
         title: 'Elbow Coin Catch',
         players: '1 to 6 players at once',
         age: '8+',
@@ -5357,7 +5717,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'paper-football',
-        number: 177,
+        number: 187,
         title: 'Paper Football',
         players: 'Pairs (as a tournament for groups)',
         age: '7+',
@@ -5381,6 +5741,175 @@ export const gameCategories: GameCategory[] = [
         ],
         sources: [],
       },
+      {
+        id: 'blow-the-fish-to-the-pan',
+        number: 188,
+        title: 'Blow the Fish to the Pan',
+        originalName: 'Filipino Christmas party game (EN)',
+        players: '2 to 6 players at a time',
+        age: '6+',
+        duration: '2 to 3 min per round',
+        setting: 'Indoors (smooth floor)',
+        where: ['indoor'],
+        image: blowTheFishToThePan,
+        goal: 'Blow a paper fish across the floor and into the frying pan — no hands.',
+        materials: [
+          '1 paper fish per player, cut from a sheet of paper (about 15 cm)',
+          '1 frying pan per player',
+          '1 plate per player, as the starting mark',
+        ],
+        setup: [
+          'Put the pans on the floor in a line, about three metres from the start.',
+          "Place each player's plate at the start, with their paper fish on it.",
+          'Players get down on all fours behind their plate.',
+        ],
+        rules: [
+          'On the signal, players blow their fish along the floor towards the pan.',
+          'Hands may be on the floor, but may never touch the fish or the pan.',
+          'The fish has to end up completely inside the pan.',
+          'Blow it past the pan and you have to blow it back.',
+          'The first fish in the pan wins.',
+        ],
+        tips: [
+          'Cut the fish with a wide tail — it slides much better.',
+          'Relay: four fish per team, one player at a time.',
+          'A tiled or wooden floor works. On carpet the fish will not move.',
+          'This is a classic of Filipino Christmas parties, where it is played with the whole family on the floor at once.',
+        ],
+        sources: [
+          { label: '@aldrindelcarmen_', href: 'https://www.instagram.com/reel/DhLU5ntTcWM/' },
+        ],
+      },
+      {
+        id: 'card-in-the-flour',
+        number: 189,
+        title: 'Card in the Flour',
+        originalName: 'Easy party game (EN)',
+        players: '4 to 10 players',
+        age: '8+',
+        duration: '5 to 10 min',
+        setting: 'Indoors (kitchen — it makes a mess)',
+        where: ['indoor'],
+        image: cardInTheFlour,
+        goal: 'Cut flour away from under the card without being the one who makes it fall.',
+        materials: ['1 bag of flour', '1 deep baking tray', '1 playing card', '1 blunt knife'],
+        setup: [
+          'Tip the flour into the tray and pat it into a firm mound.',
+          'Stand the playing card upright in the top of the mound.',
+          'Players stand around the tray.',
+        ],
+        rules: [
+          'Players take turns slicing a piece of flour away with the knife and lifting it out of the tray.',
+          'You may cut wherever you like, as long as the card stays standing.',
+          'The player whose cut makes the card fall has to pick it up out of the flour with their mouth — hands behind their back.',
+          'Pat the flour back into a mound, stand the card up again and carry on.',
+        ],
+        tips: [
+          'Have a towel ready, and play it somewhere you can sweep.',
+          'Take a photo the moment they lift their face — that is the whole point of the game.',
+          'With small children, use a biscuit instead of a card and let them eat it.',
+          'Anyone wearing glasses should take them off first.',
+        ],
+        sources: [{ label: '@beccabrightly', href: 'https://www.instagram.com/reel/DdsQe3Tp5zE/' }],
+      },
+      {
+        id: 'mouthful-of-flour',
+        number: 190,
+        title: 'Mouthful of Flour',
+        originalName: 'Un ağzında gülmeme oyunu (TR)',
+        players: '3 to 8 players',
+        age: '10+',
+        duration: '3 to 5 min per round',
+        setting: 'Indoors (somewhere you can sweep) or outdoors',
+        where: ['indoor', 'outdoor'],
+        image: mouthfulOfFlour,
+        goal: 'Keep a mouthful of flour in without laughing, while everybody tries to make you laugh.',
+        materials: ['1 bag of flour', '1 spoon'],
+        setup: [
+          'Players stand in a line, facing the group.',
+          'Give each of them a heaped spoonful of flour, held in the mouth without swallowing.',
+        ],
+        rules: [
+          'The rest of the group has a minute to make the players laugh — faces, jokes, dancing, anything but touching them.',
+          'Whoever laughs sprays the flour and is out.',
+          'Swallowing the flour or spitting it out on purpose also puts you out.',
+          'The last player with their mouth still full wins.',
+        ],
+        tips: [
+          "Put the players facing each other — they are each other's worst enemy.",
+          'Icing sugar tastes far better than flour and works just as well.',
+          'Water in the mouth is the mild version, for younger players.',
+          'Play it outdoors or on a floor you can sweep — the flour goes everywhere.',
+        ],
+        sources: [{ label: '@hndekc35', href: 'https://www.instagram.com/reel/DbSab8ti3Ui/' }],
+      },
+      {
+        id: 'bottle-on-a-straw',
+        number: 191,
+        title: 'Bottle on a Straw',
+        originalName: 'Juego de la pajita y la botella (ES)',
+        players: '2 to 10 players, one at a time',
+        age: '8+',
+        duration: '1 min per player',
+        setting: 'Indoors (a table)',
+        where: ['indoor'],
+        image: bottleOnAStraw,
+        goal: 'Lift an empty bottle off the table with a straw held in your mouth.',
+        materials: ['1 empty plastic bottle', '1 straw per player', '1 table'],
+        setup: [
+          'Stand the empty bottle upright, near the edge of the table.',
+          'Bend the top of each straw into a small hook.',
+        ],
+        rules: [
+          'The player holds the straw in their mouth, hands behind their back.',
+          'They have to hook the straw under the ring of the bottle neck and lift the bottle clear of the table.',
+          'The bottle has to stay up for three seconds to count.',
+          'Dropping the bottle or touching it with anything but the straw ends the attempt.',
+          'Everyone gets three attempts; whoever does it fastest wins.',
+        ],
+        tips: [
+          'A fizzy-drink bottle has the best ring under the cap.',
+          'Harder: put a little water in the bottle.',
+          'Relay: pass the bottle from straw to straw without hands.',
+        ],
+        sources: [
+          { label: '@mgames_experience', href: 'https://www.instagram.com/reel/Ddy_r4_KgFM/' },
+        ],
+      },
+      {
+        id: 'keep-the-paper-up',
+        number: 192,
+        title: 'Keep the Paper Up',
+        originalName: 'Who can keep the paper up the longest? (EN)',
+        players: '2 to 10 players, one at a time',
+        age: '6+',
+        duration: '1 min per player',
+        setting: 'Indoors (a smooth wall)',
+        where: ['indoor'],
+        image: keepThePaperUp,
+        goal: 'Hold a sheet of paper against the wall with nothing but your breath, for as long as you can.',
+        materials: ['1 sheet of A4 paper per player', 'A stopwatch (a phone will do)'],
+        setup: [
+          'Pick a smooth, clean stretch of wall.',
+          'One player holds the stopwatch and calls the time.',
+        ],
+        rules: [
+          'The player holds the sheet flat against the wall with one hand.',
+          'They start blowing at the paper, then take their hand away — the clock starts there.',
+          'Only breath may hold the paper up. No hands, no body, no leaning on it.',
+          'The clock stops the moment the paper leaves the wall.',
+          'The longest time wins.',
+        ],
+        tips: [
+          'Most people manage two or three seconds. Anything over five is remarkable.',
+          'Harder: a bigger sheet, or a sheet of newspaper.',
+          'In pairs: two players, one sheet, blowing together.',
+          'Crouching slightly works better than standing straight — the angle of the breath is what matters.',
+        ],
+        sources: [
+          { label: '@toocooltobecruel', href: 'https://www.instagram.com/reel/DfPbG63odtW/' },
+        ],
+      },
     ],
   },
   {
@@ -5393,7 +5922,7 @@ export const gameCategories: GameCategory[] = [
     games: [
       {
         id: 'guess-by-the-noises-duo-edition',
-        number: 178,
+        number: 193,
         title: 'Guess by the Noises (Duo Edition)',
         originalName: 'THE funniest game in history – duo edition (EN)',
         players: '6 to 20 players (2 guess)',
@@ -5426,7 +5955,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'dolphin-training',
-        number: 179,
+        number: 194,
         title: 'Dolphin Training',
         originalName: 'Dolphin training game (EN)',
         players: '8 to 40 players',
@@ -5456,7 +5985,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'find-your-herd',
-        number: 180,
+        number: 195,
         title: 'Find Your Herd',
         originalName: 'Find Your Herd – Filipino parlor game (EN)',
         players: '12 to 60 players',
@@ -5492,7 +6021,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'crossed-hands-on-the-table',
-        number: 181,
+        number: 196,
         title: 'Crossed Hands on the Table',
         originalName: 'Chi ricorda questo gioco? (IT)',
         players: '5 to 12 players',
@@ -5524,7 +6053,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'minefield',
-        number: 182,
+        number: 197,
         title: 'Minefield',
         players: 'Teams of 2 (several pairs at once)',
         age: '8+',
@@ -5557,7 +6086,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'charades',
-        number: 183,
+        number: 198,
         title: 'Charades',
         players: '2 teams of 3 or more',
         age: '6+',
@@ -5587,7 +6116,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'suitcase-packing',
-        number: 184,
+        number: 199,
         title: 'I Packed My Suitcase',
         players: '5 to 20 players in a circle',
         age: '6+',
@@ -5612,7 +6141,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'mr-president',
-        number: 185,
+        number: 200,
         title: 'Mr. President',
         players: '1 player at a time, or everyone in writing',
         age: '10+',
@@ -5638,7 +6167,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'name-dropper',
-        number: 186,
+        number: 201,
         title: 'Name Dropper',
         players: '1 player at a time, or everyone in writing',
         age: '10+',
@@ -5662,7 +6191,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'state-of-affairs',
-        number: 187,
+        number: 202,
         title: 'State of Affairs',
         players: 'Everyone at once, in writing',
         age: '10+',
@@ -5688,7 +6217,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'name-that-tune',
-        number: 188,
+        number: 203,
         title: 'Name That Tune',
         players: 'Large groups, individually or in teams',
         age: '8+',
@@ -5712,7 +6241,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'toothpick-words',
-        number: 189,
+        number: 204,
         title: 'Toothpick Words',
         players: '2 to 6 players at once',
         age: '8+',
@@ -5733,7 +6262,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'rhyming-hats',
-        number: 190,
+        number: 205,
         title: 'Rhyming Hats',
         players: '2 to 4 players or teams',
         age: '6+',
@@ -5764,7 +6293,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'word-shout',
-        number: 191,
+        number: 206,
         title: 'Word Shout',
         players: '1 player at a time',
         age: '7+',
@@ -5788,7 +6317,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'unscramble-race',
-        number: 192,
+        number: 207,
         title: 'Unscramble Race',
         players: 'Everyone at once, in writing',
         age: '8+',
@@ -5812,7 +6341,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'pattern-palooza',
-        number: 193,
+        number: 208,
         title: 'Pattern Palooza',
         players: '2 to 4 players at once',
         age: '5+',
@@ -5841,7 +6370,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'name-game',
-        number: 194,
+        number: 209,
         title: 'Name Game',
         players: 'Pairs',
         age: '8+',
@@ -5865,7 +6394,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'blind-food-guessing',
-        number: 195,
+        number: 210,
         title: 'Blind Food Guessing',
         players: '1 player at a time',
         age: '6+',
@@ -5897,7 +6426,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'blind-portraits',
-        number: 196,
+        number: 211,
         title: 'Blind Portraits',
         players: 'Pairs (as many as there are)',
         age: '6+',
@@ -5921,7 +6450,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'topic-songs',
-        number: 197,
+        number: 212,
         title: 'Topic Songs',
         players: 'Everyone at once, in writing',
         age: '10+',
@@ -5945,7 +6474,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'guess-who',
-        number: 198,
+        number: 213,
         title: 'Guess Who',
         players: '2 players at a time, plus a reader',
         age: '8+',
@@ -5969,7 +6498,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'finish-the-line',
-        number: 199,
+        number: 214,
         title: 'Finish the Line',
         players: 'Individually or in teams',
         age: '10+',
@@ -5996,7 +6525,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'chain-reaction',
-        number: 200,
+        number: 215,
         title: 'Chain Reaction',
         players: '1 player at a time, or everyone in writing',
         age: '10+',
@@ -6020,7 +6549,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'marshmallow-mouth',
-        number: 201,
+        number: 216,
         title: 'Marshmallow Mouth',
         players: '2 or more teams of 3 to 6',
         age: '10+',
@@ -6044,7 +6573,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'anagrams',
-        number: 202,
+        number: 217,
         title: 'Anagrams',
         players: 'Everyone at once, in writing',
         age: '10+',
@@ -6068,7 +6597,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'good-sports',
-        number: 203,
+        number: 218,
         title: 'Good Sports',
         players: 'Everyone at once, in writing',
         age: '10+',
@@ -6092,7 +6621,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'battle-of-the-bands',
-        number: 204,
+        number: 219,
         title: 'Battle of the Bands',
         players: 'Everyone at once, in writing',
         age: '10+',
@@ -6116,7 +6645,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'backward-abcs',
-        number: 205,
+        number: 220,
         title: 'Backward ABCs',
         players: '1 player at a time',
         age: '8+',
@@ -6137,7 +6666,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'wordsmith',
-        number: 206,
+        number: 221,
         title: 'Wordsmith',
         players: '2 to 6 players or teams',
         age: '8+',
@@ -6165,7 +6694,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'cup-shuffle',
-        number: 207,
+        number: 222,
         title: 'Cup Shuffle',
         players: '1 shuffler and 1 or more guessers',
         age: '4+',
@@ -6188,7 +6717,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'secret-santa',
-        number: 208,
+        number: 223,
         title: 'Secret Santa',
         players: '5 to 20 players',
         age: '8+',
@@ -6222,7 +6751,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'christmas-trivia',
-        number: 209,
+        number: 224,
         title: 'Christmas Trivia',
         players: '2 to 5 teams of 2 to 6',
         age: '8+',
@@ -6255,7 +6784,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'two-truths-and-a-lie',
-        number: 210,
+        number: 225,
         title: 'Two Truths and a Lie',
         players: '4 to 20 players',
         age: '8+',
@@ -6281,7 +6810,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'wink-murder',
-        number: 211,
+        number: 226,
         title: 'Wink Murder',
         players: '6 to 25 players',
         age: '8+',
@@ -6310,7 +6839,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'guess-whose-workspace',
-        number: 212,
+        number: 227,
         title: 'Guess Whose Workspace',
         players: '5 to 30 players',
         age: '10+',
@@ -6341,7 +6870,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'group-storytelling',
-        number: 213,
+        number: 228,
         title: 'Group Storytelling',
         players: '4 to 20 players',
         age: '6+',
@@ -6369,7 +6898,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'heads-up-seven-up',
-        number: 214,
+        number: 229,
         title: 'Heads Up Seven Up',
         players: '14 to 35 players',
         age: '6+',
@@ -6395,7 +6924,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'country-ambassadors',
-        number: 215,
+        number: 230,
         title: 'Country Ambassadors',
         players: '4 to 20 players',
         age: '10+',
@@ -6421,7 +6950,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'work-haiku',
-        number: 216,
+        number: 231,
         title: 'Work Haiku',
         players: '3 to 30 players',
         age: '10+',
@@ -6446,7 +6975,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'vocabulary-chain',
-        number: 217,
+        number: 232,
         title: 'Vocabulary Chain',
         players: '3 to 20 players',
         age: '7+',
@@ -6472,7 +7001,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'baby-photo-guessing',
-        number: 218,
+        number: 233,
         title: 'Baby Photo Guessing',
         players: '4 to 30 players',
         age: '8+',
@@ -6499,7 +7028,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'alphabet-cereal-words',
-        number: 219,
+        number: 234,
         title: 'Alphabet Cereal Words',
         players: '1 to 6 players at once',
         age: '7+',
@@ -6523,7 +7052,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'broken-telephone',
-        number: 220,
+        number: 235,
         title: 'Broken Telephone',
         players: '6 to 30 players',
         age: '5+',
@@ -6548,7 +7077,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'draw-and-pass',
-        number: 221,
+        number: 236,
         title: 'Draw and Pass',
         players: '5 to 12 players',
         age: '8+',
@@ -6578,7 +7107,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'who-am-i',
-        number: 222,
+        number: 237,
         title: 'Who Am I?',
         players: '4 to 20 players',
         age: '8+',
@@ -6605,7 +7134,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'twenty-questions',
-        number: 223,
+        number: 238,
         title: '20 Questions',
         players: '2 to 15 players',
         age: '6+',
@@ -6631,7 +7160,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'would-you-rather',
-        number: 224,
+        number: 239,
         title: 'Would You Rather',
         players: '3 to 40 players',
         age: '6+',
@@ -6656,7 +7185,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'fishbowl',
-        number: 225,
+        number: 240,
         title: 'Fishbowl',
         players: '2 teams of 3 to 10',
         age: '10+',
@@ -6685,7 +7214,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'forbidden-words',
-        number: 226,
+        number: 241,
         title: 'Forbidden Words',
         players: '2 teams of 2 to 8',
         age: '10+',
@@ -6713,7 +7242,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'mafia',
-        number: 227,
+        number: 242,
         title: 'Mafia',
         players: '7 to 20 players, plus a narrator',
         age: '10+',
@@ -6743,7 +7272,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'the-imposter',
-        number: 228,
+        number: 243,
         title: 'The Imposter',
         players: '4 to 12 players',
         age: '10+',
@@ -6771,7 +7300,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'kims-game',
-        number: 229,
+        number: 244,
         title: "Kim's Game",
         players: '2 to 30 players',
         age: '5+',
@@ -6799,7 +7328,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'mystery-bag',
-        number: 230,
+        number: 245,
         title: 'Mystery Bag',
         players: '2 to 20 players',
         age: '4+',
@@ -6826,7 +7355,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'guess-the-smell',
-        number: 231,
+        number: 246,
         title: 'Guess the Smell',
         players: '2 to 20 players',
         age: '5+',
@@ -6855,7 +7384,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'whats-changed',
-        number: 232,
+        number: 247,
         title: "What's Changed?",
         players: 'Pairs, or a whole group around one player',
         age: '5+',
@@ -6882,7 +7411,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'stop-categories',
-        number: 233,
+        number: 248,
         title: 'Stop! (Categories)',
         players: '2 to 12 players',
         age: '8+',
@@ -6910,7 +7439,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'whos-the-leader',
-        number: 234,
+        number: 249,
         title: "Who's the Leader?",
         players: '8 to 30 players',
         age: '6+',
@@ -6948,7 +7477,7 @@ export const gameCategories: GameCategory[] = [
     games: [
       {
         id: 'dont-touch-the-bin',
-        number: 235,
+        number: 250,
         title: "Don't Touch the Bin",
         originalName: "Don't Touch the Can (EN)",
         players: '3 to 6 players per round',
@@ -6981,7 +7510,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'ball-up-high-in-pairs',
-        number: 236,
+        number: 251,
         title: 'Ball Up High in Pairs',
         originalName: 'The most ruthless game to play in pairs (EN)',
         players: '10 to 40 players, in pairs',
@@ -7012,7 +7541,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'musical-statues',
-        number: 237,
+        number: 252,
         title: 'Musical Statues',
         players: '5 to 40 players',
         age: '3+',
@@ -7037,7 +7566,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'simon-says',
-        number: 238,
+        number: 253,
         title: 'Simon Says',
         players: '5 to 40 players',
         age: '4+',
@@ -7062,7 +7591,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'red-light-green-light',
-        number: 239,
+        number: 254,
         title: 'Red Light, Green Light',
         players: '5 to 30 players',
         age: '4+',
@@ -7090,7 +7619,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'whats-the-time-mr-wolf',
-        number: 240,
+        number: 255,
         title: "What's the Time, Mr Wolf?",
         players: '5 to 30 players',
         age: '4+',
@@ -7118,7 +7647,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'duck-duck-goose',
-        number: 241,
+        number: 256,
         title: 'Duck, Duck, Goose',
         players: '8 to 30 players',
         age: '3+',
@@ -7143,7 +7672,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'sack-race',
-        number: 242,
+        number: 257,
         title: 'Sack Race',
         players: '2 to 8 players at once',
         age: '4+',
@@ -7173,7 +7702,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'three-legged-race',
-        number: 243,
+        number: 258,
         title: 'Three-Legged Race',
         players: 'Pairs, 2 to 8 pairs at once',
         age: '6+',
@@ -7199,7 +7728,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'wheelbarrow-race',
-        number: 244,
+        number: 259,
         title: 'Wheelbarrow Race',
         players: 'Pairs, 2 to 8 pairs at once',
         age: '6+',
@@ -7225,7 +7754,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'tug-of-war',
-        number: 245,
+        number: 260,
         title: 'Tug of War',
         players: '2 teams of 4 to 15',
         age: '6+',
@@ -7252,7 +7781,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'limbo',
-        number: 246,
+        number: 261,
         title: 'Limbo',
         players: '4 to 30 players',
         age: '5+',
@@ -7281,7 +7810,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'egg-toss',
-        number: 247,
+        number: 262,
         title: 'Egg Toss',
         players: 'Pairs, 2 to 15 pairs at once',
         age: '6+',
@@ -7306,7 +7835,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'balloon-stomp',
-        number: 248,
+        number: 263,
         title: 'Balloon Stomp',
         players: '6 to 30 players',
         age: '5+',
@@ -7334,7 +7863,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'stuck-in-the-mud',
-        number: 249,
+        number: 264,
         title: 'Stuck in the Mud',
         players: '8 to 30 players',
         age: '5+',
@@ -7358,7 +7887,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'obstacle-course',
-        number: 250,
+        number: 265,
         title: 'Obstacle Course',
         players: '2 to 30 players, one or two at a time',
         age: '4+',
@@ -7388,7 +7917,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'sardines',
-        number: 251,
+        number: 266,
         title: 'Sardines',
         players: '6 to 20 players',
         age: '5+',
@@ -7411,6 +7940,177 @@ export const gameCategories: GameCategory[] = [
         ],
         sources: [],
       },
+      {
+        id: 'in-out-or-belt',
+        number: 267,
+        title: 'In, Out or Forfeit',
+        originalName: 'In, out or belt (EN)',
+        players: '4 to 10 players',
+        age: '10+',
+        duration: '3 to 5 min per round',
+        setting: 'Indoors or outdoors',
+        where: ['indoor', 'outdoor'],
+        image: inOutOrBelt,
+        goal: 'Jump the right way every time the caller shouts — in or out of the circle.',
+        materials: ['20 to 30 plastic cups (or a rope, or chalk)'],
+        setup: [
+          'Lay the cups out in a big circle on the floor, wide enough for everyone to stand inside.',
+          'Players stand just outside the circle. One player is the caller.',
+        ],
+        rules: [
+          'The caller shouts "in!" or "out!" and players jump to that side of the circle.',
+          'The calls get faster, and the caller may repeat the same one twice to catch people out.',
+          'Jump the wrong way, knock a cup over, or move when the call has not changed, and you take a forfeit.',
+          'Agree the forfeit before you start — a dare, a dance, a question to answer.',
+          'After three forfeits a player becomes the new caller.',
+        ],
+        tips: [
+          'Add "on!" (feet on the line of cups) as a third call once people get good.',
+          'Chalk on the ground or a rope works just as well as cups, and nothing falls over.',
+          'Keep the forfeits light and agreed by everybody — the game is the calling, not the punishment.',
+        ],
+        sources: [
+          { label: '@picklesquad320', href: 'https://www.instagram.com/reel/DhBzaWlMkMY/' },
+        ],
+      },
+      {
+        id: 'partner-acrobatics-levels',
+        number: 268,
+        title: 'Partner Acrobatics Levels',
+        originalName: 'Best challenges for friends (EN)',
+        players: '2 players at a time (as many pairs as you like)',
+        age: '12+',
+        duration: '5 to 10 min per pair',
+        setting: 'Indoors (a rug or a mat)',
+        where: ['indoor'],
+        image: partnerAcrobaticsLevels,
+        goal: 'Get through six paired balance moves, each harder than the last.',
+        materials: ['A rug, a mat or a soft carpet'],
+        setup: [
+          'Clear the furniture and put the mat down.',
+          'Pairs of roughly the same size work best.',
+        ],
+        rules: [
+          'Level 1 — stand back to back, link arms and sit down together, then stand up again.',
+          'Level 2 — same thing, but go all the way down to a squat and hold it for five seconds.',
+          "Level 3 — face each other, hold hands and lean back until both are at arm's length, then pull each other up.",
+          'Level 4 — side by side, lean your heads and shoulders together and walk your feet out until you hold each other up.',
+          "Level 5 — one partner sits on the other's back while they walk three steps.",
+          "Level 6 — one partner lies across the other's back, held horizontal, for five seconds.",
+          'Fail a level and the pair is out. The pair that gets furthest wins.',
+        ],
+        tips: [
+          'Have a third person spotting from level 4 on.',
+          'Agree beforehand that anybody may stop at any level — nothing here is worth a hurt back.',
+          'Film it: half the fun is watching it back.',
+          'Skip this one after a big meal, which at Christmas means skipping it entirely.',
+        ],
+        sources: [
+          { label: '@awkwardnetworker', href: 'https://www.instagram.com/reel/DhZSYQ3A1AK/' },
+        ],
+      },
+      {
+        id: 'stomp-the-can',
+        number: 269,
+        title: 'Stomp the Can',
+        originalName: 'Stomp the can — sibling showdown (EN)',
+        players: '2 players at a time',
+        age: '8+',
+        duration: '1 to 3 min per round',
+        setting: 'Outdoors (grass) or a big room',
+        where: ['indoor', 'outdoor'],
+        image: stompTheCan,
+        goal: 'Find the can on the floor and crush it underfoot — blindfolded.',
+        materials: ['1 empty drinks can per round', '2 blindfolds'],
+        setup: [
+          'Mark out a playing area about four metres across and clear everything out of it.',
+          'Blindfold both players and turn each of them round twice.',
+          'Stand the can in the middle while they are being turned.',
+        ],
+        rules: [
+          'On the signal, both players hunt for the can with their feet.',
+          'The group may shout "hotter" and "colder" — or say nothing at all, which is funnier.',
+          'The first to flatten the can wins.',
+          'If both find it at once, stand a fresh can up and go again.',
+        ],
+        tips: [
+          'Shoes on, always.',
+          'Anyone who leaves the marked area is turned round and put back in the middle.',
+          'Tournament: the whole family in pairs, winner stays on.',
+          'Indoors, use a plastic cup instead of a can — it is quieter and nobody rolls an ankle.',
+        ],
+        sources: [
+          { label: '@midlifemammafife', href: 'https://www.instagram.com/reel/DfxX6jtvPpq/' },
+          { label: '@stacyleanne_anderson', href: 'https://www.instagram.com/reel/De3WRxhuOeI/' },
+        ],
+      },
+      {
+        id: 'shoe-as-far-as-possible',
+        number: 270,
+        title: 'Shoe as Far as You Can',
+        originalName: 'Coloca o ténis o mais longe possível sem tocar (PT)',
+        players: '4 to 12 players',
+        age: '10+',
+        duration: '1 min per player',
+        setting: 'Outdoors (sand or grass)',
+        where: ['outdoor'],
+        image: shoeAsFarAsPossible,
+        goal: 'Reach out from the line and set a shoe down as far away as you can — then get back without falling.',
+        materials: ['1 shoe', 'A rope or a stick for the line'],
+        setup: [
+          'Lay the rope on the ground as the line. Sand is kinder than grass for landing on.',
+          'Players queue up behind the line, shoes off.',
+        ],
+        rules: [
+          'Nothing but your hands and feet may touch the ground beyond the line.',
+          'Stretch out — on your hands, in a lunge, however you like — and place the shoe standing on the ground.',
+          'Then get back behind the line without any other part of you touching down.',
+          'Fall, knock the shoe over or fail to get back, and the attempt does not count.',
+          'The shoe furthest from the line wins.',
+        ],
+        tips: [
+          'Mark each attempt with a stick so everybody can see the record to beat.',
+          "In pairs: one holds the other's ankles, which adds about half a metre.",
+          'On the beach it is the perfect late-afternoon game, with the whole group watching.',
+        ],
+        sources: [{ label: '@navigocross', href: 'https://www.instagram.com/reel/DfVRf6XI9oj/' }],
+      },
+      {
+        id: 'dont-let-the-pole-fall',
+        number: 271,
+        title: "Don't Let the Pole Fall",
+        originalName: 'Não deixe o cabo cair (PT)',
+        players: '2 players at a time',
+        age: '10+',
+        duration: '2 to 3 min per pair',
+        setting: 'Indoors (a mat)',
+        where: ['indoor'],
+        image: dontLetThePoleFall,
+        goal: 'Hold a broom handle upright between you while you both do press-ups.',
+        materials: ['1 broom handle or a long stick', '2 exercise mats'],
+        setup: [
+          'Put the two mats down facing each other, about two metres apart.',
+          'Both players get into a plank, facing each other, with the pole standing upright between them.',
+        ],
+        rules: [
+          'Each player keeps one hand on the pole and the other on the floor.',
+          'Both lower into a press-up together and come back up together.',
+          'The pole has to stay standing the whole time — you may let go to swap hands, but it may not fall.',
+          'Count the press-ups. The pole falling ends the round.',
+          'The pair with the most press-ups wins.',
+        ],
+        tips: [
+          'Easier: do it on your knees.',
+          'Harder: swap the hand on the pole on every single press-up.',
+          'Smooth floor plus a rubber-tipped pole is the hardest combination of all.',
+        ],
+        sources: [
+          {
+            label: '@atividades_para_brincar',
+            href: 'https://www.instagram.com/reel/Dexath3zu4B/',
+          },
+        ],
+      },
     ],
   },
   {
@@ -7423,7 +8123,7 @@ export const gameCategories: GameCategory[] = [
     games: [
       {
         id: 'balloon-caterpillar',
-        number: 252,
+        number: 272,
         title: 'Balloon Caterpillar',
         originalName: 'Caterpillar relay (EN)',
         players: 'Teams of 6 to 12',
@@ -7452,7 +8152,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'giant-group-maze',
-        number: 253,
+        number: 273,
         title: 'Giant Group Maze',
         originalName: 'Giant group maze (EN)',
         players: '8 to 16 per team',
@@ -7486,7 +8186,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'ladder-in-the-air',
-        number: 254,
+        number: 274,
         title: 'Ladder in the Air',
         originalName: 'Ladder in the air challenge (EN)',
         players: 'Teams of 6 to 10',
@@ -7515,7 +8215,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'emoji-movie-challenge',
-        number: 255,
+        number: 275,
         title: 'Emoji Movie Challenge',
         originalName: 'Emoji-movie challenge (EN)',
         players: 'Teams of 3 to 10',
@@ -7544,7 +8244,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'birthday-line-up-without-talking',
-        number: 256,
+        number: 276,
         title: 'Birthday Line-Up Without Talking',
         originalName: 'Birthday order lineup, no talking (EN)',
         players: '10 to 40 per team',
@@ -7571,7 +8271,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'musical-plates',
-        number: 257,
+        number: 277,
         title: 'Musical Plates',
         originalName: 'Musical paper plates (EN)',
         players: '10 to 100 players',
@@ -7598,7 +8298,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'nukeem-throwing-volleyball',
-        number: 258,
+        number: 278,
         title: "Nuke'em (Throwing Volleyball)",
         originalName: "Nuke'em (EN)",
         players: '2 teams of 6 to 15',
@@ -7625,7 +8325,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'string-cup-pyramid',
-        number: 259,
+        number: 279,
         title: 'String Cup Pyramid',
         originalName: 'Group pyramid going up (EN)',
         players: 'Teams of 4 to 8',
@@ -7658,7 +8358,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'outward-pyramid-reach-the-bottles',
-        number: 260,
+        number: 280,
         title: 'Outward Pyramid (Reach the Bottles)',
         originalName: 'Group pyramid going out (EN)',
         players: 'Teams of 5 to 12',
@@ -7688,7 +8388,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'flip-the-sheet',
-        number: 261,
+        number: 281,
         title: 'Flip the Sheet',
         originalName: 'Flip the sheet (and popcorn) (EN)',
         players: 'Teams of 8 to 15',
@@ -7714,7 +8414,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'four-corners',
-        number: 262,
+        number: 282,
         title: 'Four Corners',
         originalName: '4 corners (EN)',
         players: '10 to 100 players',
@@ -7743,7 +8443,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'group-dances',
-        number: 263,
+        number: 283,
         title: 'Group Dances',
         originalName: 'Learn group dances (EN)',
         players: '20 to 300 players',
@@ -7772,7 +8472,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'human-knot',
-        number: 264,
+        number: 284,
         title: 'Human Knot',
         players: 'Groups of 8 to 12',
         age: '8+',
@@ -7798,7 +8498,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'pass-it',
-        number: 265,
+        number: 285,
         title: 'Pass It!',
         players: '2 teams of 8 to 20',
         age: '6+',
@@ -7823,7 +8523,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'marshmallow-windstorm',
-        number: 266,
+        number: 286,
         title: 'Marshmallow Windstorm',
         players: '2 teams of 2 to 6',
         age: '6+',
@@ -7850,7 +8550,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'human-ring-toss',
-        number: 267,
+        number: 287,
         title: 'Human Ring Toss',
         players: 'Pairs (2 to 6 pairs at once)',
         age: '5+',
@@ -7878,7 +8578,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'candy-toss',
-        number: 268,
+        number: 288,
         title: 'Candy Toss',
         players: 'Pairs (2 to 10 pairs at once)',
         age: '5+',
@@ -7906,7 +8606,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'balloon-race',
-        number: 269,
+        number: 289,
         title: 'Balloon Race',
         players: 'Pairs (2 to 6 pairs at once)',
         age: '6+',
@@ -7934,7 +8634,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'tissue-teamwork',
-        number: 270,
+        number: 290,
         title: 'Tissue Teamwork',
         players: '2 or more teams of 4 to 10',
         age: '6+',
@@ -7955,7 +8655,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 't-shirt-party',
-        number: 271,
+        number: 291,
         title: 'T-Shirt Party',
         players: '2 or more teams of 3 to 6',
         age: '6+',
@@ -7979,7 +8679,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'jump-rope-line',
-        number: 272,
+        number: 292,
         title: 'Jump Rope Line',
         players: '2 or more teams of 4 to 8',
         age: '6+',
@@ -8000,7 +8700,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'balloon-in-the-air',
-        number: 273,
+        number: 293,
         title: 'Balloon in the Air!',
         players: '5 to 30 players',
         age: '4+',
@@ -8025,7 +8725,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'switch-places',
-        number: 274,
+        number: 294,
         title: 'Switch Places',
         players: '8 to 40 players',
         age: '5+',
@@ -8052,7 +8752,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'this-or-that',
-        number: 275,
+        number: 295,
         title: 'This or That',
         players: '4 to 30 players',
         age: '6+',
@@ -8081,7 +8781,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'scavenger-hunt',
-        number: 276,
+        number: 296,
         title: 'Scavenger Hunt',
         players: 'Teams of 3 to 6',
         age: '8+',
@@ -8113,7 +8813,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'abc-game',
-        number: 277,
+        number: 297,
         title: 'ABC Game',
         players: '2 or more teams of 2 to 4',
         age: '7+',
@@ -8138,7 +8838,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'sound-effects',
-        number: 278,
+        number: 298,
         title: 'Sound Effects',
         players: '6 to 25 players',
         age: '5+',
@@ -8164,7 +8864,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'frisbee-target',
-        number: 279,
+        number: 299,
         title: 'Frisbee Target',
         players: '1 player at a time, or teams',
         age: '6+',
@@ -8188,7 +8888,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'cup-pass-relay',
-        number: 280,
+        number: 300,
         title: 'Cup Pass Relay',
         players: '2 teams of 4 or more',
         age: '6+',
@@ -8212,7 +8912,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'balloon-pass',
-        number: 281,
+        number: 301,
         title: 'Balloon Pass',
         players: '2 teams of 4 or more',
         age: '6+',
@@ -8236,7 +8936,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'hula-hoop-chain',
-        number: 282,
+        number: 302,
         title: 'Hula Hoop Chain',
         players: '2 teams of 6 or more',
         age: '5+',
@@ -8262,7 +8962,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'water-transfer',
-        number: 283,
+        number: 303,
         title: 'Water Transfer',
         players: '2 teams or 2 to 4 players',
         age: '5+',
@@ -8292,7 +8992,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'spoon-relay',
-        number: 284,
+        number: 304,
         title: 'Spoon Relay',
         players: '2 teams of 3 or more',
         age: '4+',
@@ -8321,7 +9021,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'capture-the-flag',
-        number: 285,
+        number: 305,
         title: 'Capture the Flag',
         players: '2 teams of 6 to 30',
         age: '8+',
@@ -8354,7 +9054,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'sharks-and-minnows',
-        number: 286,
+        number: 306,
         title: 'Sharks and Minnows',
         players: '10 to 50 players',
         age: '6+',
@@ -8382,7 +9082,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'steal-the-bacon',
-        number: 287,
+        number: 307,
         title: 'Steal the Bacon',
         players: '2 teams of 5 to 20',
         age: '6+',
@@ -8410,7 +9110,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'kick-the-can',
-        number: 288,
+        number: 308,
         title: 'Kick the Can',
         players: '6 to 30 players',
         age: '7+',
@@ -8434,7 +9134,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'rock-paper-scissors-tournament',
-        number: 289,
+        number: 309,
         title: 'Rock-Paper-Scissors Tournament',
         players: '10 to 200 players',
         age: '5+',
@@ -8459,7 +9159,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'giants-wizards-and-elves',
-        number: 290,
+        number: 310,
         title: 'Giants, Wizards and Elves',
         players: '2 teams of 6 to 40',
         age: '6+',
@@ -8488,7 +9188,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'ninja',
-        number: 291,
+        number: 311,
         title: 'Ninja',
         players: '5 to 20 players',
         age: '8+',
@@ -8515,7 +9215,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'zip-zap-zop',
-        number: 292,
+        number: 312,
         title: 'Zip Zap Zop',
         players: '6 to 30 players',
         age: '7+',
@@ -8540,7 +9240,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'captains-coming',
-        number: 293,
+        number: 313,
         title: "Captain's Coming",
         players: '10 to 60 players',
         age: '6+',
@@ -8566,7 +9266,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'human-bingo',
-        number: 294,
+        number: 314,
         title: 'Human Bingo',
         players: '10 to 100 players',
         age: '8+',
@@ -8594,7 +9294,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'flashlight-tag',
-        number: 295,
+        number: 315,
         title: 'Flashlight Tag',
         players: '6 to 30 players',
         age: '8+',
@@ -8632,7 +9332,7 @@ export const gameCategories: GameCategory[] = [
     games: [
       {
         id: 'ring-hunt',
-        number: 296,
+        number: 316,
         title: 'Ring Hunt',
         originalName: 'Despedida de solteiros (PT)',
         players: 'The couple (or 2 teams)',
@@ -8659,7 +9359,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'groom-scratch-cards',
-        number: 297,
+        number: 317,
         title: 'Groom Scratch Cards',
         originalName: 'Despedida de solteiros (PT)',
         players: 'All the guests',
@@ -8689,7 +9389,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'guess-the-brides-dress',
-        number: 298,
+        number: 318,
         title: "Guess the Bride's Dress",
         originalName: 'Despedida de solteiros (PT)',
         players: 'All the guests',
@@ -8710,7 +9410,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'whose-body-part-is-this',
-        number: 299,
+        number: 319,
         title: 'Whose Body Part Is This?',
         originalName: 'Despedida de solteiros (PT)',
         players: 'The couple + audience',
@@ -8737,7 +9437,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'how-well-do-you-know-your-partner',
-        number: 300,
+        number: 320,
         title: 'How Well Do You Know Your Partner?',
         players: 'The groom + 2 friends at a time',
         age: 'Adults',
@@ -8859,7 +9559,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'dare-jar',
-        number: 301,
+        number: 321,
         title: 'Dare Jar',
         players: 'The groom (or the bride) and the whole group',
         age: 'Adults',
@@ -8885,7 +9585,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'photo-scavenger-hunt',
-        number: 302,
+        number: 322,
         title: 'Photo Scavenger Hunt',
         players: '2 or more teams of 3 to 6',
         age: 'Adults (or 12+ with an adapted list)',
@@ -8913,7 +9613,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'grooms-bell',
-        number: 303,
+        number: 323,
         title: "The Groom's Bell",
         players: 'The groom (or the bride) and the whole group',
         age: 'Adults',
@@ -8938,7 +9638,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'kings',
-        number: 304,
+        number: 324,
         title: 'Kings',
         players: '4 to 10 players',
         age: 'Adults',
@@ -8972,7 +9672,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'feed-your-friend',
-        number: 305,
+        number: 325,
         title: 'Feed Your Friend',
         players: 'Pairs (2 to 6 pairs at once)',
         age: '8+',
@@ -9004,7 +9704,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'drink-if',
-        number: 306,
+        number: 326,
         title: 'Drink If',
         players: '4 to 15 players',
         age: '18+',
@@ -9035,7 +9735,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'underwear-gift',
-        number: 307,
+        number: 327,
         title: 'Underwear Gift',
         players: 'The bride (or groom) and 5 to 20 guests',
         age: '18+',
@@ -9067,7 +9767,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'adult-pictionary',
-        number: 308,
+        number: 328,
         title: 'Adult Pictionary',
         players: '2 teams of 3 to 8',
         age: '18+',
@@ -9098,7 +9798,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'lingerie-shower-bingo',
-        number: 309,
+        number: 329,
         title: 'Lingerie Shower Bingo',
         players: '5 to 30 guests',
         age: '18+',
@@ -9130,7 +9830,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'bachelorette-roulette',
-        number: 310,
+        number: 330,
         title: 'Bachelorette Roulette',
         players: '4 to 12 players',
         age: '18+',
@@ -9161,7 +9861,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'shot-roulette',
-        number: 311,
+        number: 331,
         title: 'Shot Roulette',
         players: '2 to 16 players',
         age: '18+',
@@ -9194,7 +9894,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'bachelorette-jeopardy',
-        number: 312,
+        number: 332,
         title: 'Bachelorette Jeopardy',
         players: '2 to 4 teams of 3 to 5',
         age: '16+',
@@ -9228,7 +9928,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'pin-the-kiss',
-        number: 313,
+        number: 333,
         title: 'Pin the Kiss',
         players: '4 to 20 players',
         age: '16+',
@@ -9262,7 +9962,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'prosecco-pong',
-        number: 314,
+        number: 334,
         title: 'Prosecco Pong',
         players: '2 teams of 1 to 3',
         age: '18+',
@@ -9296,7 +9996,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'whats-in-your-phone',
-        number: 315,
+        number: 335,
         title: "What's in Your Phone?",
         players: '4 to 30 players',
         age: '16+',
@@ -9327,7 +10027,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'balloon-game',
-        number: 316,
+        number: 336,
         title: 'Balloon Game',
         players: 'The bride (or groom) and the group',
         age: '18+',
@@ -9355,7 +10055,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'gift-game',
-        number: 317,
+        number: 337,
         title: 'Gift Game',
         players: 'The bride (or groom) and 4 to 20 guests',
         age: '12+',
@@ -9383,7 +10083,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'housewife-test',
-        number: 318,
+        number: 338,
         title: 'Housewife Test',
         players: 'The bride (or groom) and the group',
         age: '16+',
@@ -9411,7 +10111,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'bachelorette-treasure-hunt',
-        number: 319,
+        number: 339,
         title: 'Bachelorette Treasure Hunt',
         players: 'The bride (or groom) and the group',
         age: '18+',
@@ -9442,7 +10142,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'who-is-coming',
-        number: 320,
+        number: 340,
         title: 'Who Is Coming?',
         players: 'The bride (or groom) and the group',
         age: '12+',
@@ -9470,7 +10170,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'i-love-you',
-        number: 321,
+        number: 341,
         title: '"I Love You"',
         players: 'The bride (or groom) and the group',
         age: '16+',
@@ -9495,7 +10195,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'packing-list',
-        number: 322,
+        number: 342,
         title: 'Packing List',
         players: 'The bride (or groom) and the group',
         age: '12+',
@@ -9522,7 +10222,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'naming-game',
-        number: 323,
+        number: 343,
         title: 'Naming Game',
         players: 'The bride (or groom) and 4 to 20 guests',
         age: '12+',
@@ -9550,7 +10250,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'travel-conference',
-        number: 324,
+        number: 344,
         title: 'Travel Conference',
         players: 'The bride (or groom) and the group',
         age: '16+',
@@ -9577,7 +10277,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'blind-wine-tasting',
-        number: 325,
+        number: 345,
         title: 'Blind Wine Tasting',
         players: '4 to 15 players',
         age: '18+',
@@ -9611,7 +10311,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'drink-bracelets',
-        number: 326,
+        number: 346,
         title: 'Drink Bracelets',
         players: 'The bride (or groom) and 4 to 20 guests',
         age: '18+',
@@ -9636,7 +10336,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'memory-book',
-        number: 327,
+        number: 347,
         title: 'Memory Book',
         players: 'All the guests',
         age: '8+',
@@ -9663,7 +10363,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'toilet-paper-wedding-dress',
-        number: 328,
+        number: 348,
         title: 'Toilet Paper Wedding Dress',
         players: 'Teams of 3 to 5',
         age: '12+',
@@ -9687,7 +10387,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'the-shoe-game',
-        number: 329,
+        number: 349,
         title: 'The Shoe Game',
         players: 'The couple (or the bride and her best friend), plus the audience',
         age: '12+',
@@ -9713,7 +10413,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'most-likely-to',
-        number: 330,
+        number: 350,
         title: 'Most Likely To',
         players: '5 to 20 players',
         age: '16+',
@@ -9737,7 +10437,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'dont-say-wedding',
-        number: 331,
+        number: 351,
         title: 'Don\'t Say "Wedding"',
         players: '5 to 30 players',
         age: '12+',
@@ -9763,7 +10463,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'lip-sync-battle',
-        number: 332,
+        number: 352,
         title: 'Lip Sync Battle',
         players: '4 to 20 players, solo or in pairs',
         age: '12+',
@@ -9794,7 +10494,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'cocktail-competition',
-        number: 333,
+        number: 353,
         title: 'Cocktail Competition',
         players: 'Teams of 2 or 3',
         age: '18+',
@@ -9821,7 +10521,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'who-said-it',
-        number: 334,
+        number: 354,
         title: 'Who Said It?',
         players: 'The group, plus a host',
         age: '12+',
@@ -9859,7 +10559,7 @@ export const gameCategories: GameCategory[] = [
     games: [
       {
         id: 'egg-drop-challenge',
-        number: 335,
+        number: 355,
         title: 'Egg Drop Challenge',
         players: 'Teams of 3 to 5',
         age: '8+',
@@ -9883,7 +10583,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'ball-point-game',
-        number: 336,
+        number: 356,
         title: 'Ball Point Game',
         players: 'Teams of 5 or more',
         age: '8+',
@@ -9907,7 +10607,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'energy-wave',
-        number: 337,
+        number: 357,
         title: 'Energy Wave (Movement + Rhythm)',
         players: 'Any number',
         age: '6+',
@@ -9930,7 +10630,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'coin-maze',
-        number: 338,
+        number: 358,
         title: 'The Coin Maze (Coordination and Teamwork)',
         players: 'Teams of 4',
         age: '8+',
@@ -9950,7 +10650,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'helium-stick',
-        number: 339,
+        number: 359,
         title: 'Helium Stick',
         players: 'Teams of 6 to 12',
         age: '8+',
@@ -9979,7 +10679,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'marshmallow-challenge',
-        number: 340,
+        number: 360,
         title: 'Marshmallow Challenge',
         players: 'Teams of 3 to 5',
         age: '8+',
@@ -10010,7 +10710,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'interview-time',
-        number: 341,
+        number: 361,
         title: 'Interview Time',
         players: 'Pairs (groups of any size)',
         age: '10+',
@@ -10034,7 +10734,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'back-to-back-stand',
-        number: 342,
+        number: 362,
         title: 'Back-to-Back Stand',
         players: 'Pairs (2 to 10 pairs at once)',
         age: '6+',
@@ -10058,7 +10758,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'count-to-20',
-        number: 343,
+        number: 363,
         title: 'Count to 20',
         players: '6 to 20 players',
         age: '8+',
@@ -10084,7 +10784,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'trust-fall',
-        number: 344,
+        number: 364,
         title: 'Trust Fall',
         players: 'Groups of 3 to 8',
         age: '12+',
@@ -10112,7 +10812,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'rapid-icebreakers',
-        number: 345,
+        number: 365,
         title: 'Rapid Icebreakers',
         players: '5 to 30 players',
         age: '8+',
@@ -10140,7 +10840,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'virtual-group-map',
-        number: 346,
+        number: 366,
         title: 'Virtual Group Map',
         players: '5 to 50 players',
         age: '10+',
@@ -10170,7 +10870,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'show-and-tell',
-        number: 347,
+        number: 367,
         title: 'Show and Tell',
         players: '4 to 20 players',
         age: '5+',
@@ -10195,7 +10895,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'what-would-you-do',
-        number: 348,
+        number: 368,
         title: 'What Would You Do?',
         players: 'Teams of 3 to 6',
         age: '12+',
@@ -10223,7 +10923,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'virtual-bingo',
-        number: 349,
+        number: 369,
         title: 'Virtual Bingo',
         players: '5 to 50 players',
         age: '8+',
@@ -10251,7 +10951,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'speed-networking',
-        number: 350,
+        number: 370,
         title: 'Speed Networking',
         players: '8 to 60 players (an even number)',
         age: '14+',
@@ -10278,7 +10978,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'virtual-talent-show',
-        number: 351,
+        number: 371,
         title: 'Virtual Talent Show',
         players: '5 to 40 participants',
         age: '6+',
@@ -10306,7 +11006,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'late-for-work',
-        number: 352,
+        number: 372,
         title: 'Late for Work',
         players: '6 to 30 players',
         age: '10+',
@@ -10332,7 +11032,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'my-superhero-story',
-        number: 353,
+        number: 373,
         title: 'My Superhero Story',
         players: '4 to 20 players',
         age: '12+',
@@ -10357,7 +11057,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'business-pitch',
-        number: 354,
+        number: 374,
         title: 'Business Pitch',
         players: 'Teams of 3 or 4, plus a jury of 1 to 3',
         age: '12+',
@@ -10385,7 +11085,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'lost-at-sea',
-        number: 355,
+        number: 375,
         title: 'Lost at Sea',
         players: 'Teams of 4 to 6',
         age: '12+',
@@ -10417,7 +11117,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'spiders-web',
-        number: 356,
+        number: 376,
         title: "Spider's Web",
         players: 'Teams of 6 to 12',
         age: '10+',
@@ -10444,7 +11144,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'toxic-waste',
-        number: 357,
+        number: 377,
         title: 'Toxic Waste',
         players: 'Teams of 6 to 10',
         age: '10+',
@@ -10478,7 +11178,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'pipeline',
-        number: 358,
+        number: 378,
         title: 'Pipeline',
         players: 'Teams of 5 to 15',
         age: '8+',
@@ -10507,7 +11207,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'lava-river',
-        number: 359,
+        number: 379,
         title: 'Lava River',
         players: 'Teams of 5 to 12',
         age: '7+',
@@ -10535,7 +11235,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'all-aboard',
-        number: 360,
+        number: 380,
         title: 'All Aboard',
         players: 'Teams of 6 to 15',
         age: '8+',
@@ -10560,7 +11260,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'back-to-back-drawing',
-        number: 361,
+        number: 381,
         title: 'Back-to-Back Drawing',
         players: 'Pairs',
         age: '7+',
@@ -10587,7 +11287,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'blind-square',
-        number: 362,
+        number: 382,
         title: 'Blind Square',
         players: 'Teams of 6 to 15',
         age: '10+',
@@ -10611,7 +11311,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'group-juggle',
-        number: 363,
+        number: 383,
         title: 'Group Juggle',
         players: '8 to 20 players',
         age: '8+',
@@ -10638,7 +11338,7 @@ export const gameCategories: GameCategory[] = [
       },
       {
         id: 'paper-bridge',
-        number: 364,
+        number: 384,
         title: 'Paper Bridge',
         players: 'Teams of 3 to 5',
         age: '10+',
@@ -10678,7 +11378,7 @@ export const gameCategories: GameCategory[] = [
     games: [
       {
         id: 'tibitar',
-        number: 365,
+        number: 385,
         title: 'Tibitar',
         originalName: 'Eu tibito, tu tibitas, ele tibita...',
         players: '3 or more',
