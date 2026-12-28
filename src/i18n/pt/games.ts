@@ -6672,4 +6672,532 @@ export const games: Catalog = {
   'Limit it to 20 questions to make it harder.': 'Limitar a 20 perguntas para ficar mais difícil.',
   'Younger players can use only simple, everyday actions.':
     'Com os mais novos, usar só ações simples do dia a dia.',
+  // Games added from the December 2026 Instagram collection.
+  'Race to 100': 'Corrida até 100',
+  'Be the first to write every number from 1 to 100 on your sheet — while only ever holding the pen for a few seconds at a time.':
+    'Ser o primeiro a escrever todos os números de 1 a 100 na tua folha — tendo a caneta na mão só uns segundos de cada vez.',
+  '1 sheet of paper per player': '1 folha de papel por jogador',
+  '1 pen (only one, for everyone)': '1 caneta (só uma, para todos)',
+  'Everyone sits around the table with their own sheet in front of them.':
+    'Todos se sentam à volta da mesa com a sua folha à frente.',
+  'Put the pen in the middle, and give the two dice to one player.':
+    'Põe a caneta no meio e dá os dois dados a um jogador.',
+  'Players take turns rolling the two dice, going round the table, as fast as they can.':
+    'Os jogadores lançam os dois dados à vez, à volta da mesa, o mais depressa que conseguirem.',
+  'Whoever rolls a double grabs the pen and starts writing 1, 2, 3… on their own sheet.':
+    'Quem tirar uma dupla agarra a caneta e começa a escrever 1, 2, 3… na sua folha.',
+  'The others keep rolling the dice the whole time — they do not wait.':
+    'Os outros continuam a lançar os dados sem parar — não esperam.',
+  'As soon as somebody else rolls a double, the pen passes to them and the writer has to stop, mid-number if need be.':
+    'Assim que outra pessoa tirar uma dupla, a caneta passa para ela e quem estava a escrever tem de parar, mesmo a meio de um número.',
+  'Next time you get the pen you carry on from where you left off, never from the start.':
+    'Da próxima vez que apanhares a caneta, continuas de onde ficaste, nunca do princípio.',
+  'The first player to reach 100 wins.': 'Ganha o primeiro jogador a chegar a 100.',
+  'Shorter game: race to 50, which takes about ten minutes.':
+    'Jogo mais curto: corrida até 50, que demora uns dez minutos.',
+  'Crueller version: whoever rolls the double has to run round the table to fetch the pen from the writer, who keeps writing until they arrive.':
+    'Versão mais cruel: quem tira a dupla tem de dar a volta à mesa para ir buscar a caneta a quem está a escrever, que continua a escrever até ele chegar.',
+  "With snake eyes (two ones), everybody passes their sheet to the player on their right and carries on with somebody else's numbers.":
+    'Com um duplo um, toda a gente passa a folha ao jogador à sua direita e continua com os números de outra pessoa.',
+  'Teens and grandparents play this one just as hard as the little ones — it needs no skill at all.':
+    'Adolescentes e avós jogam este tão a sério como os mais pequenos — não exige jeito nenhum.',
+  'Turn Around Without Spilling': 'Dar a Volta sem Entornar',
+  '2 or more players at a time': '2 ou mais jogadores de cada vez',
+  'Indoors (floor, with room to roll)': 'Interior (chão, com espaço para rolar)',
+  'Sit down on the floor, turn all the way round and get back up, without spilling a drop.':
+    'Sentar no chão, dar uma volta completa e voltar a levantar, sem entornar uma gota.',
+  '1 cup per player, filled with water (or whatever they are drinking)':
+    '1 copo por jogador, cheio de água (ou do que estiverem a beber)',
+  'A rug or a blanket, so nobody hurts themselves':
+    'Um tapete ou uma manta, para ninguém se magoar',
+  'Clear the middle of the room and put the rug down.':
+    'Abrir espaço no meio da sala e pôr o tapete.',
+  'Players sit on the floor, legs out in front, each holding a full cup.':
+    'Os jogadores sentam-se no chão, de pernas esticadas à frente, cada um com um copo cheio.',
+  'On the signal, each player has to turn 360° where they sit — rolling over their shoulder, over their legs, however they manage it.':
+    'Ao sinal, cada jogador tem de dar 360° no lugar — rolando por cima do ombro, por cima das pernas, como conseguir.',
+  'The cup stays in one hand the whole time, and may never be put down.':
+    'O copo fica numa mão o tempo todo e nunca pode ser pousado.',
+  'The free hand may push against the floor.': 'A mão livre pode apoiar-se no chão.',
+  'Spilling does not put you out — but at the end the fullest cup wins.':
+    'Entornar não elimina ninguém — mas no fim ganha o copo mais cheio.',
+  'If two cups are equally full, the faster player wins.':
+    'Se dois copos ficarem igualmente cheios, ganha o jogador mais rápido.',
+  'Fill the cups right to the brim and nobody gets through it clean.':
+    'Enche os copos até cima e ninguém passa sem entornar.',
+  'In pairs: partners link arms and turn together.':
+    'A pares: os parceiros dão o braço e viram ao mesmo tempo.',
+  'Outdoors in summer, play it with cups of water and let people get soaked.':
+    'No verão, ao ar livre, joga-se com copos de água e deixa-se toda a gente encharcar.',
+  'Older players can do it kneeling instead of sitting, which is much kinder on the back.':
+    'Os jogadores mais velhos podem fazê-lo de joelhos em vez de sentados, o que é bem melhor para as costas.',
+  'Stand-Up Cup Challenge': 'Levantar com o Copo',
+  '2 to 6 players at a time': '2 a 6 jogadores de cada vez',
+  'Go from lying on the floor to standing on your feet with a cup balanced on your face.':
+    'Passar de deitado no chão a de pé, com um copo em equilíbrio na cara.',
+  'Players lie on their backs on the floor, side by side.':
+    'Os jogadores deitam-se de costas no chão, lado a lado.',
+  "Place an upside-down cup on each player's forehead or chin.":
+    'Coloca um copo virado ao contrário na testa ou no queixo de cada jogador.',
+  'On the signal, players have to get to their feet.':
+    'Ao sinal, os jogadores têm de se pôr de pé.',
+  'Hands may push off the floor, but may never touch the cup.':
+    'As mãos podem apoiar-se no chão, mas nunca podem tocar no copo.',
+  'If the cup falls, lie down again and start over.':
+    'Se o copo cair, deita-te outra vez e recomeça.',
+  'The first player standing with the cup still on their face wins.':
+    'Ganha o primeiro jogador que ficar de pé com o copo ainda na cara.',
+  'Harder: put a little water in the cup.': 'Mais difícil: põe um pouco de água no copo.',
+  'Much harder: hands behind your back the whole time.':
+    'Muito mais difícil: mãos atrás das costas o tempo todo.',
+  'Relay: once standing, lie down again and pass the cup to the next team-mate without using hands.':
+    'Estafeta: depois de de pé, deita-te outra vez e passa o copo ao colega seguinte sem usar as mãos.',
+  'Flashback Faceoff': 'Duelo de Recordações',
+  '6 to 20 players, in 2 teams': '6 a 20 jogadores, em 2 equipas',
+  'Indoors (a long table)': 'Interior (uma mesa comprida)',
+  'Put every family photo back in the year it was taken, faster than the other team.':
+    'Pôr cada fotografia de família no ano em que foi tirada, mais depressa do que a outra equipa.',
+  'A roll of kraft paper to cover the table (or a long sheet of paper)':
+    'Um rolo de papel kraft para cobrir a mesa (ou uma folha comprida de papel)',
+  'A thick marker': 'Um marcador grosso',
+  '2 printed sets of the same 10 to 15 family photos, from different years':
+    '2 conjuntos impressos das mesmas 10 a 15 fotografias de família, de anos diferentes',
+  'Cover the table with the paper and draw a row of boxes down each side, one per year (2015, 2016, 2017…).':
+    'Cobre a mesa com o papel e desenha uma fila de quadrados de cada lado, um por ano (2015, 2016, 2017…).',
+  "Shuffle each team's photos and put them face down at the end of their row.":
+    'Baralha as fotografias de cada equipa e põe-nas viradas para baixo no fim da sua fila.',
+  'Each team lines up along its own side of the table.':
+    'Cada equipa alinha-se do seu lado da mesa.',
+  'On the signal, both teams turn their photos over and place each one in the box for the year they think it was taken.':
+    'Ao sinal, as duas equipas viram as fotografias e colocam cada uma no quadrado do ano em que acham que foi tirada.',
+  'The whole team may talk, argue and move photos around as much as it likes.':
+    'A equipa toda pode falar, discutir e trocar as fotografias à vontade.',
+  'When a team thinks it is done, it shouts "done!" and everyone takes their hands off the table.':
+    'Quando uma equipa acha que acabou, grita «feito!» e todos tiram as mãos da mesa.',
+  'Check the answers one year at a time: 1 point per photo in the right box.':
+    'Confere as respostas ano a ano: 1 ponto por cada fotografia no quadrado certo.',
+  'The team with the most points wins; the faster team wins a tie.':
+    'Ganha a equipa com mais pontos; em caso de empate, ganha a mais rápida.',
+  'Mix in photos of the grandparents when they were young — nobody gets those right.':
+    'Mistura fotografias dos avós em novos — ninguém acerta nessas.',
+  'Easier for younger children: use seasons or ages ("when I was 5") instead of years.':
+    'Mais fácil para os mais novos: usa estações ou idades («quando eu tinha 5 anos») em vez de anos.',
+  'Keep the paper afterwards — it ends up being a hand-made family timeline.':
+    'Guarda o papel no fim — acaba por ser uma linha do tempo da família, feita à mão.',
+  'Make the teams mixed in age, so each one has somebody who remembers the old photos.':
+    'Faz equipas com idades misturadas, para que cada uma tenha alguém que se lembre das fotografias antigas.',
+  'Human Christmas Tree': 'Árvore de Natal Humana',
+  '6 to 15 players, in teams of 3': '6 a 15 jogadores, em equipas de 3',
+  '2 to 3 min per round': '2 a 3 min por ronda',
+  'Build the tallest tower of cups you can — on top of a team-mate.':
+    'Construir a torre de copos mais alta que conseguirem — em cima de um colega de equipa.',
+  'Rules reconstructed from the video.': 'Regras reconstruídas a partir do vídeo.',
+  'A big stack of plastic cups (30 or more per team)':
+    'Uma pilha grande de copos de plástico (30 ou mais por equipa)',
+  'A stool or a low table for the stack': 'Um banco ou uma mesa baixa para a pilha',
+  'Put all the cups in the middle of the room, on the stool.':
+    'Põe todos os copos no meio da sala, em cima do banco.',
+  'Each team picks one player to be the tree. They stand still, arms out.':
+    'Cada equipa escolhe um jogador para ser a árvore. Fica quieto, de braços abertos.',
+  'On the signal, the other team-mates run to the stack, take cups and balance them on their tree.':
+    'Ao sinal, os outros colegas correm até à pilha, tiram copos e equilibram-nos na sua árvore.',
+  'Cups go on the head, the shoulders, the arms, the hands — anywhere they will stay.':
+    'Os copos vão para a cabeça, os ombros, os braços, as mãos — para onde se aguentarem.',
+  'Only one cup may be carried at a time.': 'Só se pode transportar um copo de cada vez.',
+  'The tree may not hold a cup in place, and may not move their feet.':
+    'A árvore não pode segurar nenhum copo nem mexer os pés.',
+  'After two minutes, count the cups still on each tree. Most cups wins.':
+    'Ao fim de dois minutos, conta os copos que ficaram em cada árvore. Ganha quem tiver mais.',
+  'Cups that fall go back on the stack, not back on the tree.':
+    'Os copos que caem voltam para a pilha, não para a árvore.',
+  'Harder: the tree holds a cup of water in each hand.':
+    'Mais difícil: a árvore segura um copo de água em cada mão.',
+  'Finish with a photo of all the trees side by side, before they collapse.':
+    'Acaba com uma fotografia de todas as árvores lado a lado, antes de desabarem.',
+  'Cup Knockdown': 'Derrubar os Copos',
+  '2 to 4 min per round': '2 a 4 min por ronda',
+  'Indoors (a big room)': 'Interior (uma sala grande)',
+  'Knock down every cup in the room with a foam noodle — before the other team does.':
+    'Derrubar todos os copos da sala com uma esparguete de espuma — antes da outra equipa.',
+  '1 foam pool noodle per player (or a rolled-up newspaper)':
+    '1 esparguete de piscina por jogador (ou um jornal enrolado)',
+  '30 to 50 plastic cups': '30 a 50 copos de plástico',
+  'Stand the cups up all over the floor, spread out across the room.':
+    'Põe os copos de pé por todo o chão, espalhados pela sala.',
+  'Split the group into two teams and give each player a noodle.':
+    'Divide o grupo em duas equipas e dá uma esparguete a cada jogador.',
+  'Each team gets a colour of cup to defend, if you have two colours.':
+    'Cada equipa fica com uma cor de copo para defender, se tiveres duas cores.',
+  "On the signal, players run around knocking over the other team's cups with the noodle.":
+    'Ao sinal, os jogadores correm pela sala a derrubar os copos da outra equipa com a esparguete.',
+  'Your own cups may be stood back up — but only with the noodle, never with your hands.':
+    'Podes voltar a pôr os teus copos de pé — mas só com a esparguete, nunca com as mãos.',
+  'Nobody may touch another player, only the cups.':
+    'Ninguém pode tocar noutro jogador, só nos copos.',
+  'After two minutes, stop: the team with more of its cups still standing wins.':
+    'Ao fim de dois minutos, pára: ganha a equipa com mais copos seus ainda de pé.',
+  'With one colour only: everybody knocks down, and whoever knocks the most wins.':
+    'Só com uma cor: toda a gente derruba, e ganha quem derrubar mais.',
+  'Turn the lights down and put a torch in the corner — it plays much better.':
+    'Baixa as luzes e põe uma lanterna a um canto — fica muito melhor.',
+  'Younger children play without teams, simply clearing the room as fast as they can.':
+    'Os mais novos jogam sem equipas, simplesmente a limpar a sala o mais depressa que conseguirem.',
+  'Gift Wrap Challenge': 'Desafio do Papel de Embrulho',
+  '2 min per round': '2 min por ronda',
+  'Unroll a whole roll of wrapping paper down the floor using only your feet, sitting on a chair.':
+    'Desenrolar um rolo inteiro de papel de embrulho pelo chão só com os pés, sentado numa cadeira.',
+  'Line the chairs up at one end of the room, facing a clear stretch of floor.':
+    'Alinha as cadeiras a uma ponta da sala, viradas para um troço de chão livre.',
+  "Put a closed roll of wrapping paper at each player's feet.":
+    'Põe um rolo de papel de embrulho fechado aos pés de cada jogador.',
+  'Players sit on the chair and keep their hands on the seat the whole time.':
+    'Os jogadores sentam-se na cadeira e mantêm as mãos no assento o tempo todo.',
+  'On the signal, they use only their feet to unroll the paper away from them, down the floor.':
+    'Ao sinal, usam só os pés para desenrolar o papel para longe, pelo chão.',
+  'If the paper tears, carry on from where it broke.':
+    'Se o papel rasgar, continua de onde partiu.',
+  'The first to unroll the whole roll, with the empty tube on the floor, wins.':
+    'Ganha o primeiro a desenrolar o rolo todo, com o tubo vazio no chão.',
+  'Gentler on the paper: first to reach a line taped across the floor wins.':
+    'Mais suave para o papel: ganha o primeiro a chegar a uma linha marcada com fita no chão.',
+  'In pairs: one unrolls with their feet while the other wraps a box behind them.':
+    'A pares: um desenrola com os pés enquanto o outro embrulha uma caixa atrás.',
+  'Keep the unrolled paper — it still wraps presents perfectly well.':
+    'Guarda o papel desenrolado — continua a servir muito bem para embrulhar presentes.',
+  'Christmas Touchdown': 'Touchdown de Natal',
+  '4 to 12 players, in pairs': '4 a 12 jogadores, a pares',
+  'Be pushed along the floor like a wheelbarrow and knock the cup over the line.':
+    'Ser empurrado pelo chão como um carrinho de mão e empurrar o copo para lá da linha.',
+  'Masking tape for the line': 'Fita de pintor para a linha',
+  'Tape a line across the floor and stand the cup about two metres in front of it.':
+    'Marca uma linha no chão com fita e põe o copo a uns dois metros à frente dela.',
+  'Each pair starts behind the line: one player on their hands, the other holding their ankles.':
+    'Cada par começa atrás da linha: um jogador sobre as mãos, o outro a segurar-lhe os tornozelos.',
+  'On the signal, the standing player pushes their partner forward by the ankles, wheelbarrow style.':
+    'Ao sinal, o jogador de pé empurra o parceiro pelos tornozelos, estilo carrinho de mão.',
+  'The player on their hands has to knock the cup past the far line — with their head, their shoulder or a hand.':
+    'O jogador que vai sobre as mãos tem de empurrar o copo para lá da linha do fundo — com a cabeça, o ombro ou uma mão.',
+  'If the pair collapses, they go back behind the start line and set off again.':
+    'Se o par se desfizer, volta para trás da linha de partida e recomeça.',
+  'Time each pair. The fastest wins.': 'Cronometra cada par. Ganha o mais rápido.',
+  'Five cups in a row, all of which have to go over, makes it a proper race.':
+    'Cinco copos em fila, todos para passar, transforma-o numa corrida a sério.',
+  'Socks on a wooden floor turn it into a slide — fun, and a reason to clear the furniture first.':
+    'Meias num chão de madeira transformam-no num escorrega — divertido, e uma razão para tirar os móveis primeiro.',
+  'Swap roles between rounds so both players get pushed.':
+    'Troquem de papéis entre rondas, para os dois serem empurrados.',
+  'Bow Blaster': 'Caça aos Laços',
+  'Knock every stick-on bow off the other players, using only a tea towel.':
+    'Fazer cair todos os laços autocolantes dos outros jogadores, usando só um pano de cozinha.',
+  '5 stick-on present bows per player': '5 laços autocolantes de presente por jogador',
+  '1 tea towel or small cloth per player': '1 pano de cozinha ou pano pequeno por jogador',
+  'Each player sticks five bows on their own clothes — back, shoulders, sleeves, anywhere.':
+    'Cada jogador cola cinco laços na própria roupa — costas, ombros, mangas, onde quiser.',
+  'Everyone takes a tea towel and spreads out across the room.':
+    'Cada um pega num pano e espalham-se pela sala.',
+  'On the signal, players swing their towel at each other to flick the bows off.':
+    'Ao sinal, os jogadores agitam o pano uns contra os outros para fazer saltar os laços.',
+  'Only the towel may touch another player — never a hand.':
+    'Só o pano pode tocar noutro jogador — nunca a mão.',
+  'A bow on the floor stays on the floor. You may not stick it back on.':
+    'Um laço que cai no chão fica no chão. Não se pode voltar a colar.',
+  'Lose all five bows and you are out.': 'Quem perder os cinco laços está fora.',
+  'The last player with a bow still on them wins.':
+    'Ganha o último jogador que ainda tiver um laço.',
+  'Teams: red bows against green bows, and count what is left at the end.':
+    'Equipas: laços vermelhos contra laços verdes, e conta-se o que sobra no fim.',
+  'Stick the bows where they are hard to defend — the middle of the back is the cruel one.':
+    'Cola os laços onde são difíceis de defender — o meio das costas é o mais cruel.',
+  'Sticky notes work just as well as bows the rest of the year.':
+    'Post-its funcionam tão bem como laços no resto do ano.',
+  "Don't Drop Your Cup": 'Não Deixes Cair o Copo',
+  'Indoors (a room with space)': 'Interior (uma sala com espaço)',
+  "Knock the cup off everybody else's head while keeping your own where it is.":
+    'Fazer cair o copo da cabeça de todos os outros, mantendo o teu no lugar.',
+  'Clear the middle of the room, out of reach of lamps and anything breakable.':
+    'Abre espaço no meio da sala, longe de candeeiros e de tudo o que parta.',
+  'Each player balances a cup upside down on their head.':
+    'Cada jogador equilibra um copo virado ao contrário na cabeça.',
+  "On the signal, everybody tries to knock the other players' cups off.":
+    'Ao sinal, toda a gente tenta fazer cair os copos dos outros jogadores.',
+  'You may use your hands, but only on the cup — never push, pull or hold another player.':
+    'Podes usar as mãos, mas só no copo — nunca empurrar, puxar ou agarrar outro jogador.',
+  'You may never touch your own cup, not even to straighten it.':
+    'Nunca podes tocar no teu próprio copo, nem para o endireitar.',
+  'If your cup falls, you are out and leave the floor.':
+    'Se o teu copo cair, estás fora e sais do meio.',
+  'The last player still wearing a cup wins.':
+    'Ganha o último jogador que ainda tiver o copo na cabeça.',
+  'Harder: hands behind your back, so you can only use your body and your head.':
+    'Mais difícil: mãos atrás das costas, só podes usar o corpo e a cabeça.',
+  'Teams: you may only knock off the cups of the other colour.':
+    'Equipas: só podes derrubar os copos da outra cor.',
+  'Put a little water in each cup and the room empties out much faster.':
+    'Põe um pouco de água em cada copo e a sala esvazia-se muito mais depressa.',
+  'Blow the Fish to the Pan': 'Sopra o Peixe para a Frigideira',
+  'Blow a paper fish across the floor and into the frying pan — no hands.':
+    'Soprar um peixe de papel pelo chão até dentro da frigideira — sem mãos.',
+  '1 paper fish per player, cut from a sheet of paper (about 15 cm)':
+    '1 peixe de papel por jogador, recortado de uma folha (uns 15 cm)',
+  '1 frying pan per player': '1 frigideira por jogador',
+  '1 plate per player, as the starting mark': '1 prato por jogador, como marca de partida',
+  'Put the pans on the floor in a line, about three metres from the start.':
+    'Põe as frigideiras no chão em fila, a uns três metros da partida.',
+  "Place each player's plate at the start, with their paper fish on it.":
+    'Põe o prato de cada jogador na partida, com o seu peixe de papel em cima.',
+  'Players get down on all fours behind their plate.':
+    'Os jogadores põem-se de gatas atrás do prato.',
+  'On the signal, players blow their fish along the floor towards the pan.':
+    'Ao sinal, os jogadores sopram o peixe pelo chão em direção à frigideira.',
+  'Hands may be on the floor, but may never touch the fish or the pan.':
+    'As mãos podem estar no chão, mas nunca podem tocar no peixe nem na frigideira.',
+  'The fish has to end up completely inside the pan.':
+    'O peixe tem de ficar completamente dentro da frigideira.',
+  'Blow it past the pan and you have to blow it back.':
+    'Se o soprares para lá da frigideira, tens de o soprar de volta.',
+  'The first fish in the pan wins.': 'Ganha o primeiro peixe a entrar na frigideira.',
+  'Cut the fish with a wide tail — it slides much better.':
+    'Recorta o peixe com a cauda larga — desliza muito melhor.',
+  'Relay: four fish per team, one player at a time.':
+    'Estafeta: quatro peixes por equipa, um jogador de cada vez.',
+  'A tiled or wooden floor works. On carpet the fish will not move.':
+    'Funciona em chão de mosaico ou madeira. Em alcatifa o peixe não anda.',
+  'This is a classic of Filipino Christmas parties, where it is played with the whole family on the floor at once.':
+    'É um clássico das festas de Natal filipinas, onde se joga com a família toda no chão ao mesmo tempo.',
+  'Card in the Flour': 'A Carta na Farinha',
+  'Indoors (kitchen — it makes a mess)': 'Interior (cozinha — suja tudo)',
+  'Cut flour away from under the card without being the one who makes it fall.':
+    'Cortar farinha por baixo da carta sem ser quem a deixa cair.',
+  '1 bag of flour': '1 pacote de farinha',
+  '1 deep baking tray': '1 tabuleiro fundo',
+  '1 playing card': '1 carta de jogar',
+  '1 blunt knife': '1 faca sem corte',
+  'Tip the flour into the tray and pat it into a firm mound.':
+    'Despeja a farinha no tabuleiro e aperta-a num monte firme.',
+  'Stand the playing card upright in the top of the mound.':
+    'Espeta a carta de pé no topo do monte.',
+  'Players stand around the tray.': 'Os jogadores ficam à volta do tabuleiro.',
+  'Players take turns slicing a piece of flour away with the knife and lifting it out of the tray.':
+    'Os jogadores cortam à vez um pedaço de farinha com a faca e tiram-no do tabuleiro.',
+  'You may cut wherever you like, as long as the card stays standing.':
+    'Podes cortar onde quiseres, desde que a carta fique de pé.',
+  'The player whose cut makes the card fall has to pick it up out of the flour with their mouth — hands behind their back.':
+    'O jogador cujo corte fizer cair a carta tem de a apanhar da farinha com a boca — mãos atrás das costas.',
+  'Pat the flour back into a mound, stand the card up again and carry on.':
+    'Volta a juntar a farinha num monte, põe a carta de pé outra vez e continua.',
+  'Have a towel ready, and play it somewhere you can sweep.':
+    'Tem uma toalha à mão, e joga num sítio que se possa varrer.',
+  'Take a photo the moment they lift their face — that is the whole point of the game.':
+    'Tira uma fotografia no momento em que levantam a cara — é mesmo para isso que se joga.',
+  'With small children, use a biscuit instead of a card and let them eat it.':
+    'Com crianças pequenas, usa uma bolacha em vez de uma carta e deixa-os comê-la.',
+  'Anyone wearing glasses should take them off first.': 'Quem usa óculos deve tirá-los primeiro.',
+  'Mouthful of Flour': 'Boca Cheia de Farinha',
+  '3 to 8 players': '3 a 8 jogadores',
+  'Indoors (somewhere you can sweep) or outdoors':
+    'Interior (num sítio que se possa varrer) ou exterior',
+  'Keep a mouthful of flour in without laughing, while everybody tries to make you laugh.':
+    'Aguentar a boca cheia de farinha sem rir, enquanto todos tentam fazer-te rir.',
+  '1 spoon': '1 colher',
+  'Players stand in a line, facing the group.':
+    'Os jogadores põem-se em fila, virados para o grupo.',
+  'Give each of them a heaped spoonful of flour, held in the mouth without swallowing.':
+    'Dá a cada um uma colher cheia de farinha, para segurar na boca sem engolir.',
+  'The rest of the group has a minute to make the players laugh — faces, jokes, dancing, anything but touching them.':
+    'O resto do grupo tem um minuto para os fazer rir — caretas, piadas, dançar, tudo menos tocar-lhes.',
+  'Whoever laughs sprays the flour and is out.': 'Quem se rir cospe a farinha e está fora.',
+  'Swallowing the flour or spitting it out on purpose also puts you out.':
+    'Engolir a farinha ou cuspi-la de propósito também elimina.',
+  'The last player with their mouth still full wins.':
+    'Ganha o último jogador que ainda tiver a boca cheia.',
+  "Put the players facing each other — they are each other's worst enemy.":
+    'Põe os jogadores virados uns para os outros — são o pior inimigo um do outro.',
+  'Icing sugar tastes far better than flour and works just as well.':
+    'Açúcar em pó sabe muito melhor do que farinha e funciona igual.',
+  'Water in the mouth is the mild version, for younger players.':
+    'Água na boca é a versão suave, para os mais novos.',
+  'Play it outdoors or on a floor you can sweep — the flour goes everywhere.':
+    'Joga ao ar livre ou num chão que se possa varrer — a farinha vai para todo o lado.',
+  'Bottle on a Straw': 'A Garrafa na Palhinha',
+  '2 to 10 players, one at a time': '2 a 10 jogadores, um de cada vez',
+  'Indoors (a table)': 'Interior (uma mesa)',
+  'Lift an empty bottle off the table with a straw held in your mouth.':
+    'Levantar uma garrafa vazia da mesa com uma palhinha presa na boca.',
+  '1 empty plastic bottle': '1 garrafa de plástico vazia',
+  'Stand the empty bottle upright, near the edge of the table.':
+    'Põe a garrafa vazia de pé, perto da borda da mesa.',
+  'Bend the top of each straw into a small hook.':
+    'Dobra a ponta de cada palhinha num pequeno gancho.',
+  'The player holds the straw in their mouth, hands behind their back.':
+    'O jogador segura a palhinha na boca, mãos atrás das costas.',
+  'They have to hook the straw under the ring of the bottle neck and lift the bottle clear of the table.':
+    'Tem de enganchar a palhinha por baixo do anel do gargalo e levantar a garrafa da mesa.',
+  'The bottle has to stay up for three seconds to count.':
+    'A garrafa tem de ficar no ar durante três segundos para contar.',
+  'Dropping the bottle or touching it with anything but the straw ends the attempt.':
+    'Deixar cair a garrafa ou tocar-lhe com algo que não a palhinha acaba a tentativa.',
+  'Everyone gets three attempts; whoever does it fastest wins.':
+    'Cada um tem três tentativas; ganha quem o fizer mais depressa.',
+  'A fizzy-drink bottle has the best ring under the cap.':
+    'Uma garrafa de refrigerante tem o melhor anel por baixo da cápsula.',
+  'Harder: put a little water in the bottle.': 'Mais difícil: põe um pouco de água na garrafa.',
+  'Relay: pass the bottle from straw to straw without hands.':
+    'Estafeta: passa a garrafa de palhinha em palhinha sem mãos.',
+  'Keep the Paper Up': 'Segura o Papel na Parede',
+  'Indoors (a smooth wall)': 'Interior (uma parede lisa)',
+  'Hold a sheet of paper against the wall with nothing but your breath, for as long as you can.':
+    'Manter uma folha de papel contra a parede só com o sopro, o máximo de tempo que conseguires.',
+  '1 sheet of A4 paper per player': '1 folha A4 por jogador',
+  'A stopwatch (a phone will do)': 'Um cronómetro (o telemóvel serve)',
+  'Pick a smooth, clean stretch of wall.': 'Escolhe um troço de parede liso e limpo.',
+  'One player holds the stopwatch and calls the time.':
+    'Um jogador fica com o cronómetro e anuncia o tempo.',
+  'The player holds the sheet flat against the wall with one hand.':
+    'O jogador segura a folha encostada à parede com uma mão.',
+  'They start blowing at the paper, then take their hand away — the clock starts there.':
+    'Começa a soprar contra o papel e depois tira a mão — o cronómetro arranca aí.',
+  'Only breath may hold the paper up. No hands, no body, no leaning on it.':
+    'Só o sopro pode segurar o papel. Sem mãos, sem corpo, sem encostar.',
+  'The clock stops the moment the paper leaves the wall.':
+    'O cronómetro pára no momento em que o papel sai da parede.',
+  'The longest time wins.': 'Ganha o tempo mais longo.',
+  'Most people manage two or three seconds. Anything over five is remarkable.':
+    'A maioria aguenta dois ou três segundos. Acima de cinco é notável.',
+  'Harder: a bigger sheet, or a sheet of newspaper.':
+    'Mais difícil: uma folha maior, ou uma folha de jornal.',
+  'In pairs: two players, one sheet, blowing together.':
+    'A pares: dois jogadores, uma folha, a soprar ao mesmo tempo.',
+  'Crouching slightly works better than standing straight — the angle of the breath is what matters.':
+    'Agachar um pouco funciona melhor do que estar direito — o que importa é o ângulo do sopro.',
+  'In, Out or Forfeit': 'Dentro, Fora ou Prenda',
+  'Jump the right way every time the caller shouts — in or out of the circle.':
+    'Saltar para o lado certo sempre que quem chama grita — para dentro ou para fora do círculo.',
+  '20 to 30 plastic cups (or a rope, or chalk)': '20 a 30 copos de plástico (ou uma corda, ou giz)',
+  'Lay the cups out in a big circle on the floor, wide enough for everyone to stand inside.':
+    'Põe os copos em círculo grande no chão, largo o suficiente para todos caberem dentro.',
+  'Players stand just outside the circle. One player is the caller.':
+    'Os jogadores ficam mesmo fora do círculo. Um jogador é quem chama.',
+  'The caller shouts "in!" or "out!" and players jump to that side of the circle.':
+    'Quem chama grita «dentro!» ou «fora!» e os jogadores saltam para esse lado do círculo.',
+  'The calls get faster, and the caller may repeat the same one twice to catch people out.':
+    'As chamadas vão ficando mais rápidas, e quem chama pode repetir a mesma duas vezes para apanhar as pessoas.',
+  'Jump the wrong way, knock a cup over, or move when the call has not changed, and you take a forfeit.':
+    'Saltar para o lado errado, derrubar um copo ou mexer-se quando a chamada não mudou dá direito a uma prenda.',
+  'Agree the forfeit before you start — a dare, a dance, a question to answer.':
+    'Combinem a prenda antes de começar — um desafio, uma dança, uma pergunta para responder.',
+  'After three forfeits a player becomes the new caller.':
+    'Ao fim de três prendas, o jogador passa a ser quem chama.',
+  'Add "on!" (feet on the line of cups) as a third call once people get good.':
+    'Acrescenta «em cima!» (pés na linha dos copos) como terceira chamada quando já estiverem bons.',
+  'Chalk on the ground or a rope works just as well as cups, and nothing falls over.':
+    'Giz no chão ou uma corda funciona tão bem como copos, e não cai nada.',
+  'Keep the forfeits light and agreed by everybody — the game is the calling, not the punishment.':
+    'Mantém as prendas leves e combinadas por todos — o jogo está na chamada, não no castigo.',
+  'Partner Acrobatics Levels': 'Acrobacias a Pares, por Níveis',
+  '2 players at a time (as many pairs as you like)':
+    '2 jogadores de cada vez (os pares que quiserem)',
+  '5 to 10 min per pair': '5 a 10 min por par',
+  'Indoors (a rug or a mat)': 'Interior (um tapete ou colchão)',
+  'Get through six paired balance moves, each harder than the last.':
+    'Passar por seis figuras de equilíbrio a pares, cada uma mais difícil do que a anterior.',
+  'A rug, a mat or a soft carpet': 'Um tapete, um colchão ou uma alcatifa macia',
+  'Clear the furniture and put the mat down.': 'Afasta os móveis e põe o colchão.',
+  'Pairs of roughly the same size work best.': 'Pares de tamanho parecido funcionam melhor.',
+  'Level 1 — stand back to back, link arms and sit down together, then stand up again.':
+    'Nível 1 — de costas um para o outro, dar o braço e sentar ao mesmo tempo, depois voltar a levantar.',
+  'Level 2 — same thing, but go all the way down to a squat and hold it for five seconds.':
+    'Nível 2 — o mesmo, mas descer até de cócoras e aguentar cinco segundos.',
+  "Level 3 — face each other, hold hands and lean back until both are at arm's length, then pull each other up.":
+    'Nível 3 — de frente um para o outro, dar as mãos e inclinar para trás até ficarem de braços esticados, depois puxarem-se um ao outro.',
+  'Level 4 — side by side, lean your heads and shoulders together and walk your feet out until you hold each other up.':
+    'Nível 4 — lado a lado, encostar cabeças e ombros e afastar os pés até se aguentarem um ao outro.',
+  "Level 5 — one partner sits on the other's back while they walk three steps.":
+    'Nível 5 — um parceiro senta-se nas costas do outro enquanto este dá três passos.',
+  "Level 6 — one partner lies across the other's back, held horizontal, for five seconds.":
+    'Nível 6 — um parceiro deita-se sobre as costas do outro, na horizontal, durante cinco segundos.',
+  'Fail a level and the pair is out. The pair that gets furthest wins.':
+    'Falhar um nível elimina o par. Ganha o par que for mais longe.',
+  'Have a third person spotting from level 4 on.':
+    'A partir do nível 4, tem uma terceira pessoa a amparar.',
+  'Agree beforehand that anybody may stop at any level — nothing here is worth a hurt back.':
+    'Combinem antes que qualquer um pode parar em qualquer nível — nada disto vale umas costas magoadas.',
+  'Film it: half the fun is watching it back.': 'Filma: metade da graça é ver depois.',
+  'Skip this one after a big meal, which at Christmas means skipping it entirely.':
+    'Deixa este para antes da refeição — no Natal, isso quer dizer deixá-lo de parte.',
+  'Stomp the Can': 'Esmaga a Lata',
+  'Outdoors (grass) or a big room': 'Exterior (relva) ou uma sala grande',
+  'Find the can on the floor and crush it underfoot — blindfolded.':
+    'Encontrar a lata no chão e esmagá-la com o pé — de olhos vendados.',
+  '1 empty drinks can per round': '1 lata de bebida vazia por ronda',
+  '2 blindfolds': '2 vendas',
+  'Mark out a playing area about four metres across and clear everything out of it.':
+    'Marca uma área de jogo com uns quatro metros e tira tudo de dentro.',
+  'Blindfold both players and turn each of them round twice.':
+    'Venda os dois jogadores e dá duas voltas a cada um.',
+  'Stand the can in the middle while they are being turned.':
+    'Põe a lata de pé no meio enquanto eles estão a ser rodados.',
+  'On the signal, both players hunt for the can with their feet.':
+    'Ao sinal, os dois jogadores procuram a lata com os pés.',
+  'The group may shout "hotter" and "colder" — or say nothing at all, which is funnier.':
+    'O grupo pode gritar «quente» e «frio» — ou não dizer nada, que tem mais graça.',
+  'The first to flatten the can wins.': 'Ganha o primeiro a esmagar a lata.',
+  'If both find it at once, stand a fresh can up and go again.':
+    'Se os dois a encontrarem ao mesmo tempo, põe uma lata nova e repete.',
+  'Shoes on, always.': 'Sempre com sapatos.',
+  'Anyone who leaves the marked area is turned round and put back in the middle.':
+    'Quem sair da área marcada é rodado e posto outra vez no meio.',
+  'Tournament: the whole family in pairs, winner stays on.':
+    'Torneio: a família toda a pares, quem ganha continua.',
+  'Indoors, use a plastic cup instead of a can — it is quieter and nobody rolls an ankle.':
+    'Em casa, usa um copo de plástico em vez de uma lata — faz menos barulho e ninguém torce um pé.',
+  'Shoe as Far as You Can': 'O Ténis Mais Longe Possível',
+  'Outdoors (sand or grass)': 'Exterior (areia ou relva)',
+  'Reach out from the line and set a shoe down as far away as you can — then get back without falling.':
+    'Esticar-te a partir da linha e pousar um ténis o mais longe que conseguires — e voltar sem cair.',
+  '1 shoe': '1 ténis',
+  'A rope or a stick for the line': 'Uma corda ou um pau para a linha',
+  'Lay the rope on the ground as the line. Sand is kinder than grass for landing on.':
+    'Põe a corda no chão como linha. A areia é mais macia do que a relva para cair.',
+  'Players queue up behind the line, shoes off.':
+    'Os jogadores fazem fila atrás da linha, descalços.',
+  'Nothing but your hands and feet may touch the ground beyond the line.':
+    'Nada além das mãos e dos pés pode tocar no chão para lá da linha.',
+  'Stretch out — on your hands, in a lunge, however you like — and place the shoe standing on the ground.':
+    'Estica-te — sobre as mãos, em afundo, como quiseres — e pousa o ténis de pé no chão.',
+  'Then get back behind the line without any other part of you touching down.':
+    'Depois volta para trás da linha sem que mais nenhuma parte do corpo toque no chão.',
+  'Fall, knock the shoe over or fail to get back, and the attempt does not count.':
+    'Cair, derrubar o ténis ou não conseguir voltar anula a tentativa.',
+  'The shoe furthest from the line wins.': 'Ganha o ténis mais longe da linha.',
+  'Mark each attempt with a stick so everybody can see the record to beat.':
+    'Marca cada tentativa com um pau, para todos verem o recorde a bater.',
+  "In pairs: one holds the other's ankles, which adds about half a metre.":
+    'A pares: um segura os tornozelos do outro, o que acrescenta uns cinquenta centímetros.',
+  'On the beach it is the perfect late-afternoon game, with the whole group watching.':
+    'Na praia é o jogo perfeito para o fim da tarde, com o grupo todo a ver.',
+  "Don't Let the Pole Fall": 'Não Deixes o Cabo Cair',
+  '2 to 3 min per pair': '2 a 3 min por par',
+  'Indoors (a mat)': 'Interior (um colchão)',
+  'Hold a broom handle upright between you while you both do press-ups.':
+    'Manter um cabo de vassoura de pé entre vocês enquanto os dois fazem flexões.',
+  '1 broom handle or a long stick': '1 cabo de vassoura ou um pau comprido',
+  '2 exercise mats': '2 colchões de exercício',
+  'Put the two mats down facing each other, about two metres apart.':
+    'Põe os dois colchões frente a frente, a uns dois metros.',
+  'Both players get into a plank, facing each other, with the pole standing upright between them.':
+    'Os dois jogadores põem-se em prancha, virados um para o outro, com o cabo de pé entre eles.',
+  'Each player keeps one hand on the pole and the other on the floor.':
+    'Cada jogador mantém uma mão no cabo e a outra no chão.',
+  'Both lower into a press-up together and come back up together.':
+    'Os dois descem numa flexão ao mesmo tempo e sobem ao mesmo tempo.',
+  'The pole has to stay standing the whole time — you may let go to swap hands, but it may not fall.':
+    'O cabo tem de ficar de pé o tempo todo — podes largar para trocar de mão, mas não pode cair.',
+  'Count the press-ups. The pole falling ends the round.':
+    'Conta as flexões. O cabo a cair acaba a ronda.',
+  'The pair with the most press-ups wins.': 'Ganha o par com mais flexões.',
+  'Easier: do it on your knees.': 'Mais fácil: faz de joelhos.',
+  'Harder: swap the hand on the pole on every single press-up.':
+    'Mais difícil: troca a mão do cabo em cada flexão.',
+  'Smooth floor plus a rubber-tipped pole is the hardest combination of all.':
+    'Chão liso mais um cabo com ponteira de borracha é a combinação mais difícil de todas.',
 };

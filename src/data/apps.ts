@@ -428,7 +428,7 @@ const gameboxApp: AppListing = {
   title: 'GameBox',
   description: [
     'Game night, sorted: every game on this site in one app. ',
-    { label: '365 party games', href: '/games' },
+    { label: '385 party games', href: '/games' },
     ' for the room you are in, to search and filter by place, age, group size or materials, plus the web games below to play together on one screen. Works offline, in English and Portuguese.',
   ],
   image: gamebox,

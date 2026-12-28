@@ -12,6 +12,7 @@ import b11 from './scenes/b11.mjs';
 import b12 from './scenes/b12.mjs';
 import b13 from './scenes/b13.mjs';
 import b14 from './scenes/b14.mjs';
+import b15 from './scenes/b15.mjs';
 
 /** Every drawn-in-code illustration, by game id. */
 export const scenes = {
@@ -29,4 +30,5 @@ export const scenes = {
   ...b12,
   ...b13,
   ...b14,
+  ...b15,
 };
