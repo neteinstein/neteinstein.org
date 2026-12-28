@@ -146,7 +146,8 @@ original, except `/friend-apps`, `/my-games`, `/donate` and `/media-kit` (new, n
 `/privacy/<app>` (moved from the separate `neteinstein-privacy-policies` Google Site, same
 slugs; linked from each app's card, not the header), `/child-safety/<app>` (new: the child
 safety standards Google Play requires of social and dating apps, listed in `CHILD_SAFETY_STANDARDS`
-in `src/config/site.ts` and linked from the app's card) and `/games`, which replaced `/tools` (now a redirect; its twin
+in `src/config/site.ts` and linked from the app's card), `/adult-games` (new, no original; the bachelor-party chapter of the games guide, split off `/games` so that page stays all-ages — `adultGameCategories` in `src/data/games.ts`, the second entry of the "Games" menu; the games keep their own numbering on each page)
+and `/games`, which replaced `/tools` (now a redirect; its twin
 `tools/index.html` is written at build time so the static server finds it next to
 the `tools/` directory; `/tools/loopgain` redirects to `/my-apps#loopgain`). If a route must move, add
 an entry to `redirects` in `astro.config.mjs` in the same change. Each entry is served as a real
