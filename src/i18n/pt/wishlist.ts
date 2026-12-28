@@ -30,6 +30,9 @@ export const wishlist: Catalog = {
   'Worten (Portuguese edition)': 'Worten (edição portuguesa)',
   'Fnac (Portuguese edition)': 'Fnac (edição portuguesa)',
   'El Corte Inglés (Portuguese edition)': 'El Corte Inglés (edição portuguesa)',
+  'Amazon (option 1)': 'Amazon (opção 1)',
+  'Amazon (option 2)': 'Amazon (opção 2)',
+  'Amazon (option 3)': 'Amazon (opção 3)',
 
   // Pedro
   'Long Distance Running Socks (3-pack)': 'Meias de corrida de longa distância (pack de 3)',
@@ -68,6 +71,9 @@ export const wishlist: Catalog = {
     'Óculos de sol polarizados, preto e azul-gelo (Regular)',
   'Unisex polarised sunglasses with a black frame and ice-blue lenses.':
     'Óculos de sol polarizados unissexo, com armação preta e lentes azul-gelo.',
+  'Belt (black or brown)': 'Cinto (preto ou castanho)',
+  'A black or brown belt — any of the three below will do.':
+    'Um cinto preto ou castanho — qualquer um dos três abaixo serve.',
 
   // Maria
   'Keeps coffee at the temperature you choose, for up to an hour and a half.':
