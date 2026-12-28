@@ -197,6 +197,26 @@ export const people: WishlistPerson[] = [
           },
         ],
       },
+      {
+        title: 'Belt (black or brown)',
+        description: 'A black or brown belt — any of the three below will do.',
+        price: 20,
+        emoji: '👖',
+        links: [
+          {
+            label: 'Amazon (option 1)',
+            href: 'https://www.amazon.es/dp/B0DS4H7FQN',
+          },
+          {
+            label: 'Amazon (option 2)',
+            href: 'https://www.amazon.es/dp/B0DSBTNS64',
+          },
+          {
+            label: 'Amazon (option 3)',
+            href: 'https://www.amazon.es/dp/B0CKT1MRJM',
+          },
+        ],
+      },
     ],
   },
   {
