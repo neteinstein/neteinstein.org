@@ -7200,4 +7200,9 @@ export const games: Catalog = {
     'Mais difícil: troca a mão do cabo em cada flexão.',
   'Smooth floor plus a rubber-tipped pole is the hardest combination of all.':
     'Chão liso mais um cabo com ponteira de borracha é a combinação mais difícil de todas.',
+
+  // /adult-games — the bachelor-party chapter on its own page.
+  'Looking for games the whole family can play?': 'À procura de jogos para a família toda?',
+  'The family guide has 346 of them.': 'O guia de família tem 346.',
+  'adult-games': 'jogos-para-adultos',
 };

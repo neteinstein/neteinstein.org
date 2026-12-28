@@ -28,6 +28,8 @@ export const ui: Catalog = {
   'My Games': 'Os Meus Jogos',
   'Other Apps': 'Outras Apps',
   Games: 'Jogos',
+  'Family Games': 'Jogos de Família',
+  'Adult Games': 'Jogos para Adultos',
   LoopGain: 'LoopGain',
   'Summer Camp Games': 'Jogos de Campo de Férias',
   Hobbies: 'Passatempos',

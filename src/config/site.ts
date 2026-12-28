@@ -89,7 +89,14 @@ export const NAV: NavItem[] = [
       { label: 'Other Apps', href: '/friend-apps' },
     ],
   },
-  { label: 'Games', href: '/games' },
+  {
+    label: 'Games',
+    children: [
+      { label: 'Family Games', href: '/games' },
+      // The bachelor-party chapter, on its own page so /games stays all-ages.
+      { label: 'Adult Games', href: '/adult-games' },
+    ],
+  },
   {
     label: 'Hobbies',
     children: [

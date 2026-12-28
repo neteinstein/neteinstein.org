@@ -341,7 +341,7 @@ export const recent: Recent[] = [
     title: 'GameBox',
     href: '/my-games#gamebox',
     description:
-      'Game night, sorted: 385 party games for the room and web games to play together on one screen, in one app.',
+      'Game night, sorted: 346 party games for the room and web games to play together on one screen, in one app.',
     image: gamebox,
     imageAlt:
       'GameBox banner: a gift-box app icon with a balloon and a play button, the title, the tagline "Game night, sorted.", the chips In person and Digital, and two phones showing the home screen and the digital games',
