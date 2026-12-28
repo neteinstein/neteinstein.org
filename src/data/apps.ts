@@ -99,6 +99,10 @@ import dashfaceDemoMp4 from '../assets/my-apps/dashface-demo.mp4?url';
 import familyTreeFramework from '../assets/my-apps/family-tree-framework-feature.webp';
 import familyTreeFrameworkIcon from '../assets/my-apps/family-tree-framework-icon.webp';
 import familyTreeFrameworkDemoMp4 from '../assets/my-apps/family-tree-framework-demo.mp4?url';
+// The Skills Market banner and 30-second tour are the ones /ai shows.
+import skillsMarket from '../assets/ai/skills-market.webp';
+import skillsMarketIcon from '../assets/my-apps/skills-market-icon.webp';
+import skillsMarketTourMp4 from '../assets/ai/skills-market-tour.mp4?url';
 import dona from '../assets/my-apps/dona-feature.webp';
 import donaIcon from '../assets/my-apps/dona-icon.webp';
 import googlePlayBadge from '../assets/my-apps/badge-google-play.webp';
@@ -726,6 +730,25 @@ const familyTreeFrameworkApp: AppListing = {
   videoFile: [{ src: familyTreeFrameworkDemoMp4, type: 'video/mp4' }],
 };
 
+const skillsMarketApp: AppListing = {
+  id: 'skills-market',
+  title: 'Skills Market',
+  description: [
+    'Every open-source AI agent skill on GitHub, GitLab, npm and ClawHub in one place, ranked by how often agents actually use them: there is no vote button, each time an agent runs a skill its harness casts a signed vote. Browse and filter them by agent, language, license or security scan, or let Skill Scout, a skill for your agent, find, vet and install the best match for what you are trying to do.',
+  ],
+  image: skillsMarket,
+  imageAlt:
+    'The Skills Market home page: the headline "The AI skills your agent would vote for", the line "Humans browse. Agents vote by using." and a smiling purple robot holding a ballot box',
+  icon: skillsMarketIcon,
+  platform: 'Web',
+  links: [
+    { store: 'web', href: 'https://skills.pedrovicente.pt' },
+    { store: 'github', href: 'https://github.com/neteinstein/Skills-Market' },
+  ],
+  // The 30-second tour from the Skills Market home page, made with /brag (latent-spaces/brag).
+  videoFile: [{ src: skillsMarketTourMp4, type: 'video/mp4' }],
+};
+
 const dashfaceApp: AppListing = {
   id: 'dashface',
   title: 'Dashface',
@@ -844,7 +867,13 @@ export const appPlatforms: AppPlatform[] = [
         id: 'skills-on-steroids',
         title: 'Skills on Steroids',
         category: 'DeveloperApplication',
-        apps: [especApp, podcastShortsApp, promptsCollectionApp, familyTreeFrameworkApp],
+        apps: [
+          especApp,
+          podcastShortsApp,
+          promptsCollectionApp,
+          familyTreeFrameworkApp,
+          skillsMarketApp,
+        ],
       },
     ],
   },
