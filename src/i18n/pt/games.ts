@@ -4833,8 +4833,8 @@ export const games: Catalog = {
     'Só conta o que for comido; o que cair não conta.',
   'The pair with the least pudding left in the pot after 1 minute wins.':
     'Ganha o par com menos pudim no copo ao fim de 1 minuto.',
-  'Great for couples at stag and hen parties or weddings.':
-    'Ótimo para casais em despedidas ou casamentos.',
+  'Great for family parties, birthdays and Christmas get-togethers.':
+    'Ótimo para festas em família, aniversários e convívios de Natal.',
   'Check for allergies and avoid pointed metal spoons.':
     'Confirmar alergias e evitar colheres de metal pontiagudas.',
   'Drink If': 'Bebe Se…',
