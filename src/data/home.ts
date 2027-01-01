@@ -15,6 +15,7 @@ import bachelorPartyBox from '../assets/my-apps/bachelor-party-box-feature.webp'
 import pensatempo from '../assets/my-apps/pensatempo-feature.webp';
 import abecedario from '../assets/my-apps/abecedario-feature.webp';
 import desvioFatal from '../assets/my-apps/desvio-fatal-feature.webp';
+import multiversoDaLoucura from '../assets/my-apps/multiverso-da-loucura-feature.webp';
 import privateDnsMacos from '../assets/my-apps/private-dns-macos-feature.webp';
 import perfsentient from '../assets/my-apps/perfsentient-feature.webp';
 import dona from '../assets/my-apps/dona-feature.webp';
@@ -145,6 +146,18 @@ export const glimpses: Glimpse[] = [
  * so adding one pushes the oldest off — delete it here when that happens.
  */
 export const recent: Recent[] = [
+  {
+    kind: 'New game',
+    date: '2027-01',
+    title: 'Multiverso da Loucura',
+    href: '/my-games#multiverso-da-loucura',
+    description:
+      "A New Year's Eve game show for 2 to 10 families or teams, played on the TV from a computer: questions about each family, duels, chaos cards and a scoreboard.",
+    image: multiversoDaLoucura,
+    imageAlt:
+      'Multiverso da Loucura banner: a glowing portal app icon with an M, the title, the tagline "New Year\'s Eve, on the big screen.", the chips 2–10 families, 50 duels and On the TV, and two screens showing the standings after round 1 and a question about a family',
+    links: [{ store: 'web', href: 'https://neteinstein.github.io/NewYearGame/' }],
+  },
   {
     kind: 'New app',
     date: '2026-12',
