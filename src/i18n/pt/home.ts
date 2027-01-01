@@ -119,4 +119,6 @@ export const home: Catalog = {
     'A página inicial da Formação em IA: o título "Inteligência Artificial ao seu serviço", um botão Ver cursos e etiquetas de cursos para professores, advogados e IA generalista à volta de uma estrela azul',
   'A 3D, first-person board game in the labyrinth of the Minotaur, for 2 to 7 heroes on one device, with school questions that buy the powers of the gods.':
     'Um jogo de tabuleiro em 3D e na primeira pessoa no labirinto do Minotauro, para 2 a 7 heróis no mesmo dispositivo, com perguntas da escola que compram os poderes dos deuses.',
+  "A New Year's Eve game show for 2 to 10 families or teams, played on the TV from a computer: questions about each family, duels, chaos cards and a scoreboard.":
+    'Um concurso de passagem de ano para 2 a 10 famílias ou equipas, jogado na televisão a partir do computador: perguntas sobre cada família, duelos, cartas de caos e um placar.',
 };

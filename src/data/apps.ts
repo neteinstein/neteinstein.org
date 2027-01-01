@@ -62,6 +62,8 @@ import desvioFatal from '../assets/my-apps/desvio-fatal-feature.webp';
 import desvioFatalIcon from '../assets/my-apps/desvio-fatal-icon.webp';
 import halloweenMinder from '../assets/my-apps/halloween-minder-feature.webp';
 import halloweenMinderIcon from '../assets/my-apps/halloween-minder-icon.webp';
+import multiversoDaLoucura from '../assets/my-apps/multiverso-da-loucura-feature.webp';
+import multiversoDaLoucuraIcon from '../assets/my-apps/multiverso-da-loucura-icon.webp';
 import podcastShorts from '../assets/my-apps/podcast-shorts-feature.webp';
 import podcastShortsIcon from '../assets/my-apps/podcast-shorts-icon.webp';
 import calendarHub from '../assets/my-apps/calendar-hub-feature.webp';
@@ -579,6 +581,26 @@ const halloweenMinderApp: AppListing = {
   videoFile: [{ src: halloweenMinderDemoMp4, type: 'video/mp4' }],
 };
 
+const multiversoDaLoucuraApp: AppListing = {
+  id: 'multiverso-da-loucura',
+  title: 'Multiverso da Loucura',
+  description: [
+    "A New Year's Eve game show for 2 to 10 families or teams, played on the TV from a computer, like a slide deck: questions about each family, duels, chaos cards and a scoreboard across four universes, up to the podium and the countdown to midnight. Choose from 50 duels, most of them from ",
+    { label: 'my group games', href: '/games' },
+    '. In Portuguese.',
+  ],
+  image: multiversoDaLoucura,
+  imageAlt:
+    'Multiverso da Loucura banner: a glowing portal app icon with an M, the title, the tagline "New Year\'s Eve, on the big screen.", the chips 2–10 families, 50 duels and On the TV, and two screens showing the standings after round 1 and a question about a family',
+  icon: multiversoDaLoucuraIcon,
+  platform: 'Web',
+  // Not in GameBox's feed (no `showIn`): it is a 1920×1080 stage for a computer and a TV, not a phone.
+  links: [
+    { store: 'web', href: 'https://neteinstein.github.io/NewYearGame/' },
+    { store: 'github', href: 'https://github.com/neteinstein/NewYearGame' },
+  ],
+};
+
 const podcastShortsApp: AppListing = {
   id: 'podcast-shorts',
   title: 'AI Podcast Short Editor',
@@ -895,7 +917,7 @@ export const gameGroups: AppGroup[] = [
     id: 'age-3',
     title: 'From age 3',
     category: 'GameApplication',
-    apps: [memoryClashApp],
+    apps: [memoryClashApp, multiversoDaLoucuraApp],
   },
   {
     id: 'age-4',
